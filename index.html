@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل الميسّر التفاعلي · قيادة المنظمة</title>
+<meta name="claude:search" content="دليل تفاعلي للميسّر باللغة العربية بأسلوب الرسم اليدوي على خلفية بيضاء، يغطي حقيبتي المدرب 2.1 و2.2 لبرنامج قيادة المنظمة يومًا بيوم وجلسة بجلسة. يتنقل الميسّر بين الأنشطة عبر خط زمني تفاعلي، ويستخدم مؤقتات وبطاقات قابلة للقلب واختبارات قبلية وأنشطة ترتيب وتصنيف. يشبه دليل المدرب أو خطة الجلسات التدريبية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marhey:wght@400;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#14171d);--ink:light-dark(#262a31,#ece8df);--mut:light-dark(#5d646e,#a8adb6);
+--paper:light-dark(#ffffff,#1b1f27);--line:light-dark(#262a31,#d8d2c6);--soft:light-dark(#f4f2ee,#222731);
+--t:light-dark(#0f8b8d,#43c4c6);--t2:light-dark(#d7f0ee,#173b3c);
+--o:light-dark(#d96f14,#f2a65a);--o2:light-dark(#fde9d3,#45301b);
+--p:light-dark(#5b4bb7,#ab9ff2);--p2:light-dark(#e6e2fa,#2c2850);
+--r:light-dark(#c2365a,#f0809d);--r2:light-dark(#fbdde5,#46202b);
+--y:light-dark(#fff3b0,#4a4322);--ok:light-dark(#2d7a3e,#7fd18f);
+--hd:255px 15px 225px 15px/15px 225px 15px 255px;--hd2:15px 255px 15px 225px/225px 15px 255px 15px;
+--c:var(--t);--c2:var(--t2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:17px/1.75 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,.hand{font-family:Marhey,Tajawal,cursive;font-weight:600;line-height:1.3}
+button{font:inherit;color:inherit}
+a{color:var(--c)}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+.c0{--c:var(--ink);--c2:var(--soft)}.c1{--c:var(--t);--c2:var(--t2)}.c2{--c:var(--o);--c2:var(--o2)}.c3{--c:var(--p);--c2:var(--p2)}.c4{--c:var(--r);--c2:var(--r2)}
+
+/* top bar */
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:2px solid var(--line);}
+.bar{display:flex;align-items:center;gap:12px;padding:8px max(16px,3vw);min-height:60px}
+.bar h1{font-size:clamp(17px,2.4vw,22px);margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border:2px solid var(--line);border-radius:var(--hd);background:var(--paper);cursor:pointer;font-weight:700}
+.btn:hover{background:var(--c2)}
+.btn .ic{width:22px;height:22px}
+.prog{height:6px;background:var(--soft)}.prog i{display:block;height:100%;width:0;background:var(--c);transition:width .3s}
+.pgn{font-size:14px;color:var(--mut);white-space:nowrap}
+
+/* layout */
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1320px;margin:0 auto}
+nav.toc{position:fixed;inset:0 0 0 auto;width:min(340px,88vw);background:var(--paper);border-inline-start:2px solid var(--line);z-index:40;overflow:auto;padding:16px 16px 40px;transform:translateX(105%);transition:transform .25s}
+nav.toc.open{transform:none}
+.scrim{position:fixed;inset:0;background:#0006;z-index:30}
+@media(min-width:1100px){.wrap{grid-template-columns:300px minmax(0,1fr)}nav.toc{position:sticky;top:68px;height:calc(100vh - 68px);transform:none;width:auto;z-index:1;border-inline-start:0;border-inline-end:2px dashed var(--line);background:var(--bg)}#tocBtn,.scrim{display:none!important}}
+.toc h3{font-size:16px;margin:18px 0 6px;color:var(--c);display:flex;gap:8px;align-items:center}
+.toc h3 .ic{width:22px;height:22px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{display:block;padding:7px 12px;border-radius:var(--hd);text-decoration:none;color:var(--ink);font-size:15px;line-height:1.45}
+.toc a:hover{background:var(--c2)}
+.toc a[aria-current]{background:var(--c2);font-weight:800;box-shadow:inset -4px 0 0 var(--c)}
+
+main{padding:clamp(16px,3vw,40px) max(16px,4vw) 40px}
+.page{max-width:980px;margin:0 auto;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--c);background:var(--c2);padding:4px 14px;border-radius:var(--hd)}
+.chip .ic{width:20px;height:20px}
+.page h2{font-size:clamp(30px,5vw,46px);margin:12px 0 6px;line-height:1.15}
+.page h2 + .lead{margin-top:0}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--mut);max-width:62ch}
+.page h3{font-size:clamp(21px,2.8vw,26px);margin:34px 0 12px;display:flex;gap:10px;align-items:center}
+.page h3 .ic{width:30px;height:30px;color:var(--c)}
+.page h4{font-size:18px;margin:6px 0}
+p{margin:.5em 0 .9em;max-width:70ch}
+.hl{background:linear-gradient(transparent 55%,var(--c2) 55%);padding:0 2px;font-weight:700}
+.hly{background:linear-gradient(transparent 50%,var(--y) 50%);padding:0 2px}
+ul.dots{padding-inline-start:1.2em;margin:.4em 0 1em}
+ul.dots li{margin:.3em 0}
+ul.dots li::marker{color:var(--c);content:"✦  "}
+
+/* sketch components */
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.15em}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));margin:16px 0}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.card{border:2.5px solid var(--line);border-radius:var(--hd);padding:16px 18px;background:var(--paper);position:relative}
+.card:nth-child(even){border-radius:var(--hd2)}
+.card > .ic{width:40px;height:40px;color:var(--c);display:block;margin-bottom:4px}
+.card p{margin:.2em 0 0;font-size:16px}
+.card.fill{background:var(--c2)}
+.card.k1{--c:var(--t);--c2:var(--t2)}.card.k2{--c:var(--o);--c2:var(--o2)}.card.k3{--c:var(--p);--c2:var(--p2)}.card.k4{--c:var(--r);--c2:var(--r2)}
+.num{font-family:Marhey,cursive;font-size:22px;width:44px;height:44px;display:grid;place-items:center;border:2.5px solid var(--c);color:var(--c);border-radius:50% 45% 52% 48%/48% 52% 46% 54%;flex:none;background:var(--paper)}
+.chain{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:18px 0}
+.bub{border:2.5px solid var(--c);background:var(--c2);border-radius:var(--hd);padding:10px 16px;font-weight:700;text-align:center;flex:1 1 120px;font-size:16px}
+.bub:nth-of-type(even){border-radius:var(--hd2)}
+.arr{width:46px;height:20px;fill:none;stroke:var(--c);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media(max-width:640px){.chain{flex-direction:column;align-items:stretch}.chain .arr{transform:rotate(-90deg);align-self:center}}
+.note{background:var(--y);padding:16px 20px;margin:22px 0;border-radius:2px 2px 30px 2px;box-shadow:3px 4px 0 #0002;transform:rotate(-.6deg);max-width:720px}
+.note b:first-child{font-family:Marhey,cursive;display:block;margin-bottom:4px}
+.qt{margin:20px 0;padding:16px 22px;border:2.5px solid var(--c);border-radius:var(--hd);background:var(--paper);position:relative;max-width:760px}
+.qt::after{content:"";position:absolute;bottom:-14px;right:40px;width:22px;height:22px;background:var(--paper);border:2.5px solid var(--c);border-top:0;border-left:0;transform:rotate(45deg) skew(10deg,10deg)}
+.qt p{margin:0;font-size:18px}
+.qt cite{display:block;font-style:normal;color:var(--mut);font-size:14px;margin-top:6px}
+.src{font-size:14px;color:var(--mut);display:flex;gap:6px;align-items:baseline;margin-top:28px;border-top:2px dashed var(--soft);padding-top:12px;max-width:none}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:stretch;margin:18px 0}
+.vs .mid{font-family:Marhey,cursive;font-size:26px;align-self:center;color:var(--c)}
+@media(max-width:640px){.vs{grid-template-columns:minmax(0,1fr)}.vs .mid{text-align:center}}
+.bad{--c:var(--r);--c2:var(--r2)}.good{--c:var(--t);--c2:var(--t2)}
+.x{text-decoration:line-through;text-decoration-color:var(--r);text-decoration-thickness:3px;color:var(--mut)}
+figure{margin:20px 0}
+figure svg.ill{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:var(--mut);text-align:center}
+svg.ill text{font-family:Marhey,Tajawal,cursive;fill:var(--ink)}
+.sk{fill:none;stroke:var(--line);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* steps */
+ol.steps{list-style:none;padding:0;margin:18px 0;counter-reset:s;display:grid;gap:14px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 14px;align-items:start}
+ol.steps li::before{content:counter(s);grid-row:span 2;font-family:Marhey,cursive;font-size:22px;width:44px;height:44px;display:grid;place-items:center;border:2.5px solid var(--c);color:var(--c);border-radius:50% 45% 52% 48%/48% 52% 46% 54%;background:var(--c2)}
+ol.steps b{font-size:18px}
+ol.steps span{color:var(--ink)}
+.say{display:inline-block;background:var(--paper);border:2px dashed var(--c);border-radius:14px;padding:2px 12px;margin:4px 0;font-family:Marhey,cursive;font-size:15px}
+
+/* flip */
+.flip{display:flex;flex-direction:column;align-items:flex-start;text-align:start;gap:6px;min-height:170px;width:100%;border:2.5px solid var(--line);border-radius:var(--hd);background:var(--paper);padding:16px 18px;cursor:pointer;position:relative}
+.flip .ic{width:38px;height:38px;color:var(--c)}
+.flip .f{font-family:Marhey,cursive;font-size:19px;font-weight:600}
+.flip .b{display:none;font-size:16px}
+.flip .hint{margin-top:auto;font-size:13px;color:var(--mut)}
+.flip[aria-pressed=true]{background:var(--c2);border-color:var(--c)}
+.flip[aria-pressed=true] .b{display:block}
+.flip[aria-pressed=true] .hint{display:none}
+.flip[aria-pressed=true] .f{font-size:16px;color:var(--c)}
+
+/* tabs */
+.tabs{margin:18px 0}
+.tl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tl button{min-height:44px;padding:6px 16px;border:2px solid var(--line);border-radius:var(--hd);background:var(--paper);cursor:pointer;font-weight:700}
+.tl button[aria-selected=true]{background:var(--c);color:var(--bg);border-color:var(--c)}
+.tp{border:2.5px solid var(--c);border-radius:var(--hd2);padding:18px 20px;background:var(--paper)}
+.tp > :first-child{margin-top:0}
+
+/* quiz */
+.quiz{display:grid;gap:14px;margin:16px 0}
+.qi{border:2px solid var(--line);border-radius:var(--hd);padding:14px 16px;background:var(--paper)}
+.qi .s{font-family:Marhey,cursive;font-size:17px;margin:0 0 10px}
+.qi .o{display:flex;flex-wrap:wrap;gap:8px}
+.qi .o button{min-height:44px;padding:4px 14px;border:2px solid var(--line);border-radius:999px;background:var(--soft);cursor:pointer}
+.qi .fb{margin:10px 0 0;font-size:15px;font-weight:700}
+.qi.ok{border-color:var(--ok)}.qi.ok .fb{color:var(--ok)}
+.qi.no{border-color:var(--r)}.qi.no .fb{color:var(--r)}
+.score{font-family:Marhey,cursive;color:var(--c)}
+
+/* balance */
+.bal{border:2.5px solid var(--line);border-radius:var(--hd);padding:16px;background:var(--paper);margin:18px 0}
+.bal input{width:100%;accent-color:var(--o);height:44px}
+.bal .lbls{display:flex;justify-content:space-between;font-weight:800;font-size:15px}
+.bal .out{min-height:80px;margin-top:8px;padding:12px 16px;border-radius:var(--hd2);background:var(--c2)}
+#beam{transition:transform .2s;transform-origin:300px 70px}
+
+/* spectrum */
+.spec{margin:18px 0}
+.spec .track{height:14px;border-radius:10px;background:linear-gradient(to left,var(--r),var(--p) 50%,var(--t));margin:8px 0}
+.spec .ends{display:flex;justify-content:space-between;font-family:Marhey,cursive;font-size:16px}
+.spec .tags{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.spec .tags div{flex:1 1 220px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.spec .tags div:last-child{justify-content:flex-end}
+.tag{border:2px solid var(--line);border-radius:var(--hd);padding:2px 12px;font-size:15px;background:var(--paper)}
+
+/* pager */
+.pager{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:980px;margin:40px auto 0;padding-top:18px;border-top:2.5px dashed var(--line)}
+.pager .btn{font-family:Marhey,cursive}
+.pager .btn[disabled]{opacity:.35;cursor:default}
+.go{display:inline-flex;align-items:center;gap:6px;font-weight:800;text-decoration:none;border-bottom:2px dashed var(--c);color:var(--c)}
+.srcs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:18px 0}
+.srcs a{text-decoration:none;color:var(--ink)}
+.srcs .card:hover{background:var(--c2)}
+.tiny{font-size:14px;color:var(--mut)}
+table{border-collapse:collapse;width:100%}
+.scroll{overflow-x:auto}
+td,th{border:2px solid var(--line);padding:10px 12px;vertical-align:top;text-align:start}
+th{background:var(--c2);font-family:Marhey,cursive;font-weight:600}
+.cover{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.cover{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center}}
+.cover h2{font-size:clamp(36px,6vw,52px);line-height:1.1}
+
+/* ===== additions for trainer packs ===== */
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:14px 0}
+.meta div{border:2px dashed var(--line);border-radius:var(--hd2);padding:8px 12px;background:var(--paper)}
+.meta small{display:block;color:var(--mut);font-size:13px}
+.meta b{font-size:16px}
+.tline{display:flex;gap:4px;margin:14px 0 6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
+.tline button{flex:1 1 0;min-width:74px;min-height:64px;border:2.5px solid var(--line);border-radius:var(--hd);background:var(--paper);cursor:pointer;padding:6px 8px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:start;line-height:1.3}
+.tline button:nth-child(even){border-radius:var(--hd2)}
+.tline button .n{font-size:12px;color:var(--mut);font-weight:700}
+.tline button .tt{font-size:13.5px;font-weight:700}
+.tline button .mm{font-family:Marhey,cursive;font-size:13px;color:var(--c)}
+.tline button[aria-selected=true]{background:var(--c);border-color:var(--c);color:var(--bg)}
+.tline button[aria-selected=true] .n,.tline button[aria-selected=true] .mm{color:var(--bg)}
+.tscale{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-bottom:10px}
+.actp{border:3px solid var(--c);border-radius:var(--hd2);padding:clamp(14px,3vw,26px);background:var(--paper);margin:8px 0 10px;animation:fade .3s ease}
+.actp h3{margin:0 0 4px!important}
+.acthd{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.sec{margin:22px 0 8px;font-family:Marhey,cursive;font-size:19px;display:flex;gap:8px;align-items:center;color:var(--c)}
+.sec .ic{width:26px;height:26px}
+.goal{background:var(--c2);border-radius:var(--hd);padding:10px 16px;font-weight:700;margin:10px 0}
+.sayb{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.sayb .say{font-size:16px;line-height:1.6;padding:8px 14px;max-width:62ch}
+.flag{display:inline-flex;gap:6px;align-items:center;font-size:13.5px;color:var(--o);border:2px dashed var(--o);border-radius:14px;padding:2px 10px;background:var(--paper)}
+.adapt{border:2.5px dashed var(--p);border-radius:var(--hd);padding:12px 16px;margin:16px 0;background:var(--paper)}
+.adapt b:first-child{color:var(--p);font-family:Marhey,cursive}
+.actnav{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+/* timer */
+.tmr{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;border:2.5px solid var(--line);border-radius:var(--hd);padding:8px 14px;background:var(--soft);margin:12px 0}
+.tmr .clk{font-family:Marhey,cursive;font-size:28px;min-width:4.2ch;text-align:center;color:var(--c)}
+.tmr .lab{font-weight:800;flex:1 1 160px}
+.tmr .tbar{flex:1 1 100%;height:8px;border-radius:8px;background:var(--paper);overflow:hidden;border:1.5px solid var(--line)}
+.tmr .tbar i{display:block;height:100%;width:0;background:var(--c)}
+.tmr button{min-height:44px;min-width:44px;padding:4px 12px;border:2px solid var(--line);border-radius:999px;background:var(--paper);cursor:pointer;font-weight:700}
+.tmr.done .clk{color:var(--r)}
+.segs{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%}
+.segs span{font-size:12.5px;border:1.5px solid var(--line);border-radius:999px;padding:1px 10px;background:var(--paper)}
+.segs span.on{background:var(--c);color:var(--bg);border-color:var(--c)}
+/* widgets */
+.wbox{border:2.5px solid var(--line);border-radius:var(--hd);padding:14px 16px;background:var(--paper);margin:16px 0}
+.wbox > h4{display:flex;gap:8px;align-items:center;margin:0 0 8px;color:var(--c)}
+.wbox > h4 .ic{width:24px;height:24px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opts button{display:flex;gap:10px;align-items:flex-start;text-align:start;min-height:44px;padding:8px 14px;border:2px solid var(--line);border-radius:16px;background:var(--soft);cursor:pointer;line-height:1.5}
+.opts button[aria-pressed=true]{border-color:var(--c);background:var(--c2);font-weight:700}
+.opts button.ok{border-color:var(--ok);box-shadow:inset -5px 0 0 var(--ok)}
+.opts button.no{border-color:var(--r);box-shadow:inset -5px 0 0 var(--r)}
+.opts .L{font-family:Marhey,cursive;flex:none;width:26px}
+.act2{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.pill{min-height:44px;padding:6px 16px;border:2px solid var(--c);border-radius:var(--hd);background:var(--c2);cursor:pointer;font-weight:800}
+.pill.ghost{background:var(--paper);border-color:var(--line)}
+.fbk{margin-top:10px;padding:10px 14px;border-radius:var(--hd2);background:var(--soft);font-size:15.5px}
+.fbk.ok{background:light-dark(#e3f4e6,#1d3322)}.fbk.no{background:var(--r2)}
+.qnav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.qnav button{min-width:44px;min-height:44px;border:2px solid var(--line);border-radius:50%;background:var(--paper);cursor:pointer;font-family:Marhey,cursive}
+.qnav button[aria-current=true]{background:var(--c);color:var(--bg);border-color:var(--c)}
+.qnav button.d{border-color:var(--ok)}
+.rank{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:r}
+.rank li{counter-increment:r;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px;align-items:center;border:2px solid var(--line);border-radius:var(--hd);padding:6px 10px;background:var(--paper)}
+.rank li::before{content:counter(r);font-family:Marhey,cursive;font-size:18px;width:36px;height:36px;display:grid;place-items:center;border:2px solid var(--c);border-radius:50%;color:var(--c)}
+.rank .mv{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.rank .mv button{min-width:44px;min-height:40px;border:2px solid var(--line);border-radius:12px;background:var(--soft);cursor:pointer}
+.rank .mv button.lv{font-size:12.5px;min-width:96px}
+.lv[data-v="1"]{background:var(--t2)!important;border-color:var(--t)!important}
+.lv[data-v="2"]{background:var(--o2)!important;border-color:var(--o)!important}
+.lv[data-v="3"]{background:var(--r2)!important;border-color:var(--r)!important}
+.dia{display:grid;gap:8px;justify-items:center;margin:12px 0}
+.dia .row{display:flex;gap:8px;justify-content:center;width:100%}
+.dia .slot{flex:0 1 180px;min-height:66px;border:2.5px dashed var(--line);border-radius:var(--hd);background:var(--soft);cursor:pointer;padding:6px 8px;font-size:13.5px;line-height:1.35;font-weight:700}
+.dia .slot.full{border-style:solid;border-color:var(--c);background:var(--c2)}
+.dia .ends{font-family:Marhey,cursive;color:var(--c);font-size:15px}
+.pool{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pool button{min-height:44px;padding:6px 12px;border:2px solid var(--line);border-radius:var(--hd2);background:var(--y);cursor:pointer;text-align:start;font-size:14.5px;max-width:280px;line-height:1.4;box-shadow:2px 3px 0 #0002}
+.pool button[aria-pressed=true]{outline:3px solid var(--c);transform:rotate(-1.5deg)}
+.sorti{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.sorti .it{border:2px solid var(--line);border-radius:var(--hd);padding:8px 12px;background:var(--paper)}
+.sorti .it p{margin:0 0 6px;font-weight:700}
+.sorti .it .bt{display:flex;flex-wrap:wrap;gap:6px}
+.sorti .it .bt button{min-height:40px;padding:4px 12px;border:2px solid var(--line);border-radius:999px;background:var(--soft);cursor:pointer;font-size:14px}
+.sorti .it .bt button[aria-pressed=true]{background:var(--c);color:var(--bg);border-color:var(--c)}
+.sorti .it.ok{border-color:var(--ok)}.sorti .it.no{border-color:var(--r)}
+.sorti .it .why{font-size:14.5px;margin:6px 0 0;color:var(--mut)}
+.cont{margin:10px 0 16px}
+.cont .ends{display:flex;justify-content:space-between;gap:20px;font-weight:800;font-size:14.5px}
+.cont .ends span{max-width:42%}
+.cont input{width:100%;height:44px;accent-color:var(--c)}
+.cont .track{height:12px;border-radius:10px;background:linear-gradient(to left,var(--soft),var(--c));margin-top:4px}
+.board{display:flex;flex-wrap:wrap;gap:10px;min-height:90px;padding:12px;border:2.5px dashed var(--line);border-radius:var(--hd2);background:var(--soft);margin-top:10px}
+.board .st{background:var(--y);padding:10px 12px;width:min(100%,180px);min-height:70px;box-shadow:2px 3px 0 #0002;font-size:15px;border:0;text-align:start;cursor:pointer;color:var(--ink)}
+.board .st:nth-child(3n){transform:rotate(1.2deg)}.board .st:nth-child(3n+1){transform:rotate(-1deg)}
+.board:empty::before{content:"اكتب فكرة ثم أضفها إلى اللوحة…";color:var(--mut);font-size:14px}
+.inrow{display:flex;gap:8px;flex-wrap:wrap}
+.inrow input,.inrow textarea{flex:1 1 220px;min-height:44px;font:inherit;font-size:16px;padding:8px 12px;border:2px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink)}
+.bars{display:grid;gap:8px;margin:10px 0}
+.bars .r{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14.5px}
+.bars .t{height:22px;border:2px solid var(--line);border-radius:8px 14px 8px 12px;background:var(--soft);overflow:hidden}
+.bars .t i{display:block;height:100%;background:var(--c2);border-inline-end:3px solid var(--c)}
+.bars .r.low .t i{background:var(--o2);border-color:var(--o)}
+.bars .r b{font-family:Marhey,cursive}
+@media(max-width:560px){.bars .r{grid-template-columns:minmax(0,1fr) 3em}.bars .r .t{grid-column:1/-1;grid-row:2}}
+.stat{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.stat .big{font-family:Marhey,cursive;font-size:clamp(40px,7vw,60px);color:var(--c);line-height:1}
+.ring{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:center}
+@media(min-width:760px){.ring{grid-template-columns:minmax(0,300px) minmax(0,1fr)}}
+.ring svg{width:100%;max-width:300px;margin:auto;display:block}
+.ring svg text{font-family:Marhey,Tajawal,cursive;fill:var(--ink)}
+.cyc{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cyc button{flex:1 1 140px;min-height:60px;border:2.5px solid var(--c);background:var(--paper);border-radius:var(--hd);cursor:pointer;font-weight:800;padding:6px 10px;font-size:15px}
+.cyc button:nth-of-type(even){border-radius:var(--hd2)}
+.cyc button[aria-pressed=true]{background:var(--c2)}
+.cyc .back{flex:1 1 100%;text-align:center;font-family:Marhey,cursive;color:var(--c)}
+.cycout{margin-top:10px;padding:12px 16px;border-radius:var(--hd2);background:var(--c2);min-height:60px}
+.plan td{min-width:120px;height:44px}
+.plan td[contenteditable]{background:var(--paper)}
+.plan td[contenteditable]:focus{outline:3px solid var(--o)}
+.dyn{display:grid;gap:10px}
+.dyn .q{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.dyn input[type=range]{width:100%;height:40px;accent-color:var(--c)}
+.dyn .q div{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+.seg3{display:flex;flex-wrap:wrap;gap:6px}
+.seg3 button{min-height:40px;padding:4px 12px;border:2px solid var(--line);border-radius:999px;background:var(--soft);cursor:pointer;font-size:14px}
+.seg3 button[aria-pressed=true]{background:var(--c);color:var(--bg);border-color:var(--c)}
+.sched{display:grid;gap:10px;margin:14px 0}
+.sched .day{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr);gap:10px;align-items:center}
+.sched .day > b{font-family:Marhey,cursive}
+.sched .rowb{display:flex;gap:3px}
+.sched .rowb a,.sched .rowb span{display:flex;flex-direction:column;justify-content:center;min-height:62px;padding:4px 6px;border:2.5px solid var(--c);background:var(--c2);border-radius:var(--hd);text-decoration:none;color:var(--ink);font-size:12.5px;line-height:1.25;font-weight:800;overflow:hidden}
+.sched .rowb a:hover{background:var(--c);color:var(--bg)}
+.sched .rowb span{border:2px dashed var(--line);background:var(--paper);color:var(--mut);font-weight:500;align-items:center}
+.sched small{font-family:Marhey,cursive;font-weight:400;font-size:12px}
+@media(max-width:640px){.sched .day{grid-template-columns:minmax(0,1fr)}.sched .rowb{flex-direction:column}.sched .rowb a,.sched .rowb span{min-height:44px;flex:none!important}}
+.packs{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));margin:20px 0}
+.pk{border:3px solid var(--c);border-radius:var(--hd);padding:18px 20px;background:var(--paper);text-decoration:none;color:var(--ink);display:block}
+.pk:nth-child(even){border-radius:var(--hd2)}
+.pk:hover{background:var(--c2)}
+.pk .code{font-family:Marhey,cursive;font-size:44px;color:var(--c);line-height:1}
+.pk h3{margin:6px 0!important;font-size:22px!important}
+.pk ul{margin:6px 0 0;padding-inline-start:1.1em;font-size:15px}
+details.ref{border:2px dashed var(--line);border-radius:var(--hd2);padding:10px 16px;margin:16px 0;background:var(--paper)}
+details.ref summary{cursor:pointer;font-family:Marhey,cursive;font-size:17px;min-height:32px}
+details.ref li{font-size:14px;direction:ltr;text-align:left;margin:6px 0;color:var(--mut)}
+.seesaw{width:100%;max-width:520px;display:block;margin:auto}
+.seesaw text{font-family:Marhey,Tajawal,cursive;fill:var(--ink)}
+#beam2{transition:transform .2s;transform-origin:260px 92px}
+.side2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.k1{--c:var(--t);--c2:var(--t2)}.k2{--c:var(--o);--c2:var(--o2)}.k3{--c:var(--p);--c2:var(--p2)}.k4{--c:var(--r);--c2:var(--r2)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+<symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11.5 12 3.5l9 8M5.5 10v10.5h13V10M10 20.5v-5.5h4v5.5"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20c-7-5-9.5-9-7.6-12.6C6.2 4 10 4.4 12 7.3c2-2.9 5.8-3.3 7.6.1C21.5 11 19 15 12 20z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4-3.8 7.4-8 9-4.2-1.6-8-5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9.5C7 5.5 10 3 13.5 3S20 5.5 20 9c0 4-4.5 4.6-4.5 8.4 0 2.7-2.7 4.2-5 3.1"/><path d="M10.5 9.5c0-1.6 1.4-2.8 3-2.6 1.8.2 2.6 2.2 1.4 3.7"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4.5h16v10.5h-8.5L6.5 19.5V15H4z"/><path d="M8 9h8M8 12h5"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3c-4 0-6.5 3-6.5 6.5 0 2.5 1.5 4 3 5.5v1.5h7V15c1.5-1.5 3-3 3-5.5C18.5 6 16 3 12 3z"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-4.5 3-7 6-7s6 2.5 6 7"/><circle cx="17" cy="9" r="2.5"/><path d="M16.3 13.2c3-.3 4.9 2.3 4.9 5.8"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 6h5zM20 7l-2.5 6h5z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.6 6 6.4.5-5 4.1 1.6 6.4-5.6-3.5L6.4 20 8 13.6 3 9.5 9.4 9z"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/></symbol>
+<symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M9 3h6v3H9zM8.5 11h7M8.5 15h4.5"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12c3-5.5 7-7 10-7s7 1.5 10 7c-3 5.5-7 7-10 7s-7-1.5-10-7z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="8" r="4.5"/><path d="M11.3 11.3 20 20M16.5 16.5l2-2M18.5 18.5l2-2"/></symbol>
+<symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 10v4h3l9 5V5L6 10zM18.5 9c1.5 1.5 1.5 4.5 0 6"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="11" height="7" rx="3.5"/><rect x="10.5" y="8.5" width="11" height="7" rx="3.5"/></symbol>
+<symbol id="i-ladder" viewBox="0 0 24 24"><path d="M7 3v18M17 3v18M7 7.5h10M7 12h10M7 16.5h10"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 6.5v11M14.5 9.5c0-1.6-5-1.6-5 .6s5 1.6 5 4c0 2-5 2-5 .4"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V3M5 4h13l-3 4 3 4H5"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10.5 21 7.5v9L16 13.5"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-q" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5c0-2.5 5-2.5 5 .5 0 2-2.5 2-2.5 4.5M12 17.5v.1"/></symbol>
+<symbol id="i-cycle" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 4v4.5h-4.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h11"/></symbol>
+<symbol id="i-seed" viewBox="0 0 24 24"><path d="M12 21v-8M12 13C12 8 8 6 4 6c0 4 3 7 8 7zM12 11c0-4 3-6.5 8-6.5 0 4-3.5 6.5-8 6.5"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M3 13l4-4 3 1 4-3 3 1 4 4M6 12l4 4c1 1 2.5 1 3.5 0l4-4M9 15l2 2M11.5 13.5l2 2"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 3h6"/></symbol>
+</defs>
+</svg>
+<header class="c2" id="hdr">
+<div class="bar">
+<button class="btn" id="tocBtn" type="button" aria-controls="toc" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><use href="#i-menu"/></svg>الفهرس</button>
+<h1>قيادة المنظمة · دليل الميسّر التفاعلي</h1>
+<span class="pgn" id="pgn"></span>
+</div>
+<div class="prog"><i id="progBar"></i></div>
+</header>
+<div class="wrap">
+<nav class="toc" id="toc" aria-label="فهرس الحقيبتين"></nav>
+<main id="main"><div class="page"><h2>جارٍ فتح الدليل…</h2></div></main>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<script>
+{
+const ic=(n,c='')=>`<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const AR='<svg class="arr" viewBox="0 0 60 24" aria-hidden="true"><path d="M56 13C40 5 22 19 6 11M14 4 5 11l8 7"/></svg>';
+const ul=a=>`<ul class="dots">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+const note=(h,b)=>`<div class="note"><b>${h}</b>${b}</div>`;
+const chain=a=>`<div class="chain">${a.map(x=>`<div class="bub">${x}</div>`).join(AR)}</div>`;
+const qt=(t,c)=>`<div class="qt"><p>${t}</p>${c?`<cite>${c}</cite>`:''}</div>`;
+const cards=(a,cl='')=>`<div class="grid ${cl}">${a.map(([i,h,p],k)=>`<div class="card k${k%4+1}">${i?ic(i):''}<h4>${h}</h4>${p?`<p>${p}</p>`:''}</div>`).join('')}</div>`;
+const flips=(a,cl='')=>`<div class="grid ${cl}">${a.map(([i,f,b],k)=>`<div class="k${k%4+1}"><button type="button" class="flip" aria-pressed="false">${ic(i)}<span class="f">${f}</span><span class="b">${b}</span><span class="hint">اضغط لقلب البطاقة ↺</span></button></div>`).join('')}</div>`;
+const tabs=a=>`<div class="tabs"><div class="tl" role="tablist">${a.map(([t],k)=>`<button type="button" role="tab" data-tab="${k}" aria-selected="${!k}">${t}</button>`).join('')}</div>${a.map(([,h],k)=>`<div class="tp" role="tabpanel" ${k?'hidden':''}>${h}</div>`).join('')}</div>`;
+const W=(name,h='',i='gear')=>`<div class="wbox" data-w="${name}">${h?`<h4>${ic(i)}${h}</h4>`:''}<div class="wb"></div></div>`;
+const tmr=(seq,rounds=1,roles)=>`<div class="tmr" data-seq='${JSON.stringify(seq)}' data-rounds="${rounds}" ${roles?`data-roles='${JSON.stringify(roles)}'`:''}><span class="clk">--:--</span><span class="lab"></span><button type="button" data-t="go" aria-label="تشغيل أو إيقاف مؤقت">▶</button><button type="button" data-t="skip" aria-label="المقطع التالي">⏭</button><button type="button" data-t="reset" aria-label="إعادة الضبط">↺</button><div class="segs"></div><div class="tbar"><i></i></div></div>`;
+const ringSvg=(n,label)=>{const R=110,cx=150,cy=150;let s=`<svg viewBox="0 0 300 300" aria-hidden="true"><path class="sk" d="M150 38c64 -2 114 48 112 112s-50 112-114 110S36 212 38 148 88 40 150 38z"/>`;for(let k=0;k<n;k++){const a=-Math.PI/2-k*2*Math.PI/n,x=cx+R*Math.cos(a),y=cy+R*Math.sin(a),a2=a-Math.PI/n,x2=cx+R*Math.cos(a2),y2=cy+R*Math.sin(a2);s+=`<path d="M${(x2-6).toFixed(1)} ${(y2-6).toFixed(1)}l6 6-8 3" class="sk" transform="rotate(${(a2*180/Math.PI+90).toFixed(0)} ${x2.toFixed(1)} ${y2.toFixed(1)})"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="22" fill="var(--c2)" stroke="var(--c)" stroke-width="2.6"/><text x="${x.toFixed(1)}" y="${(y+7).toFixed(1)}" text-anchor="middle" font-size="20">${k+1}</text>`}return s+`<text x="150" y="146" text-anchor="middle" font-size="17">${label[0]}</text><text x="150" y="170" text-anchor="middle" font-size="17">${label[1]}</text></svg>`};
+const ring=(items,label)=>`<div class="ring">${ringSvg(items.length,label)}<ol class="steps">${items.map(x=>`<li><b>${x[0]}</b><span>${x[1]||''}</span></li>`).join('')}</ol></div>`;
+/* ================= الحقيبة 2.1 ================= */
+const QP1=[
+{q:'أيٌّ من العبارات الآتية يُعد من خصائص البيئة المدرسية الآمنة نفسيًا؟',o:['يستطيع أعضاء الهيئة التعليمية طرح المخاوف أو الاعتراف بالأخطاء دون الخوف من عواقب سلبية.','يتجنب أعضاء الهيئة التعليمية الاختلاف في الرأي حفاظًا على الانسجام.','توجد أنظمة تتيح لأعضاء الهيئة التعليمية التساؤل حول القرارات أو الممارسات.','لا تُعد أنظمة مشاركة الملاحظات ضرورية عندما يكون أعضاء الهيئة التعليمية راضين.'],a:[0,2],
+e:'العبارتان (أ) و(ج) تعكسان بيئة آمنة نفسيًا؛ فالأمان النفسي يرتكز على الثقة العلائقية والشفافية وغياب الخوف من العواقب السلبية للتعبير عن الرأي. أما (ب) فمؤشر على انخفاض الأمان النفسي، إذ قد يعكس القلق من عواقب طرح وجهات نظر مخالفة. و(د) غير صحيحة؛ فلا بد من أنظمة وإجراءات واضحة تمكّن من مشاركة الآراء والمخاوف، وغيابها مؤشر على انخفاض الأمان النفسي حتى لو قلّت حالات عدم الرضا.'},
+{q:'أيٌّ من الخيارات الآتية يعكس الإنصاف في التقدير والخبرة بين أعضاء الهيئة التعليمية؟',o:['يراعي التقدير الإسهامات المحددة التي يقدمها أعضاء الهيئة التعليمية باختلاف أدوارهم.','تُوجَّه الإشادة العامة بصورة متكررة إلى أعضاء الهيئة التعليمية في الأدوار الأكثر ظهورًا بحيث يلاحظها الجميع.','تراعي توقعات أعباء العمل اختلاف المسؤوليات والسياقات.','يُفترض أن جميع أعضاء الهيئة التعليمية لديهم الاحتياجات والخبرات نفسها.','يتحقق القادة مما إذا كانت هناك فئات من أعضاء الهيئة التعليمية لا تشعر بأن صوتها مسموع أو تشعر بالتهميش.'],a:[0,2,4],
+e:'التقدير الفعّال فردي ومنصف ويرتبط مباشرة بالعمل الفعلي، والتوزيع المنصف لأعباء العمل يدعم الرفاه، وينبغي للقادة السعي استباقيًا إلى تحديد من لا يعيش التجربة المدرسية بإنصاف. (ب) تقدير غير منصف يعزز عدم التوازن ويؤدي إلى الاستياء، والثناء غير الصادق أو المفرط يفقد أثره. (د) تتجاهل الفروق الموثقة في أعباء العمل والسياقات ومساحة التأثير والخبرات.'},
+{q:'أيٌّ من العبارات التالية يُعد صحيحًا بشأن رفاه أعضاء الهيئة التعليمية؟',o:['يرتبط رفاه أعضاء الهيئة التعليمية ارتباطًا وثيقًا بالمناخ الصفي وسلوك الطلاب.','يُسهم تحسين رفاه أعضاء الهيئة التعليمية في تعزيز استمرارهم في العمل، لكنه ذو أثر محدود على تعلّم الطلاب.','يكون رفاه أعضاء الهيئة التعليمية أكثر ارتباطًا بفترات التغيير أو الأزمات.','يمكن أن يؤثر رفاه أعضاء الهيئة التعليمية في معدلات حضور الطلاب.'],a:[0,3],
+e:'الرفاه يؤثر في نبرة التفاعل والتوافر الانفعالي والاتساق في الممارسة، والقيادة المستندة إلى العلاقات المهنية أساس مهم لدعمه؛ وعندما يتحسن المناخ الصفي يتحسن شعور الطلاب بالانتماء. (ب) غير صحيحة لأن قاعدة الأدلة تشير إلى أن الرفاه يؤثر في جودة التدريس. (ج) غير صحيحة لأن الرفاه مؤشر ثابت لفاعلية المعلمين وخبرة الطلاب، وليس مرتبطًا فقط بفترات التغيير.'},
+{q:'أيٌّ من ممارسات التواصل مع الأسر يعزز فاعلية التواصل وسهولة الوصول إليه؟',o:['إرسال التواصل إلى ولي أمر واحد أو مقدم رعاية واحد فقط بصورة ثابتة.','استخدام لغة واضحة تراعي تفاوت مستويات إتقان العربية لدى الأسر.','توفير المعلومات عبر قنوات متنوعة وفقًا للحاجة بدلًا من الاعتماد على وسيلة واحدة ثابتة.','إرسال تحديثات طويلة ومتكررة إلى جميع أولياء الأمور.','تركيز التواصل على الإجراءات المرتبطة بتعلّم الطلاب.'],a:[1,2,4],
+e:'التواصل الفعّال يبدأ بإتاحة الوصول إلى المعلومات بصورة عادلة وواضحة؛ والتواصل المخطط والمنتظم أكثر فاعلية من الرسائل العارضة، وينبغي أن تكون الرسائل قابلة للتنفيذ ومرتبطة بالتعلّم. (أ) قد تستبعد أطرافًا مؤثرة في دعم تعلّم الطالب. (د) قد تربك الأسر أو تثقلها ولا تراعي أولويات التعلّم.'},
+{q:'أيٌّ من العبارات الآتية يُعد من المبادئ الصحيحة للشراكة الأسرية الفاعلة؟',o:['يُتوقع من جميع الأسر إظهار المستوى نفسه من المشاركة العالية.','تركز الشراكة الأسرية على تعلّم الطلاب، ولا تقتصر على حضور الفعاليات المدرسية.','ينبغي أن تعني مشاركة الأسرة دائمًا تقديم دعم مباشر في الواجبات المنزلية.','تتحسن الشراكة عندما تبني المدرسة الثقة وتفعّل التواصل المتبادل.','تساعد الإرشادات المختصرة والعملية الأسر على دعم التعلّم في المنزل.'],a:[1,3,4],
+e:'الشراكة الأسرية عالية الجودة تركز على تعلّم الطفل، بما في ذلك تقديم استراتيجيات عملية تساعد الأسر على دعمه. (أ) غير صحيحة لأن الشراكة تتحسن عندما تُقدَّم للأسر أساليب مصممة وفق احتياجاتها وسياقها. (ج) غير صحيحة لأن الأدلة تُظهر أن المساعدة المباشرة في الواجبات ليست مفيدة دائمًا، وقد يكون أثرها عكسيًا أحيانًا.'}
+];
+const RK6=['رفاه أعضاء الهيئة التعليمية','الشراكة الأسرية في تعلّم أبنائهم','أعباء العمل وظروف العمل','التواصل بين المدرسة والأسرة','إتاحة الموارد وأوجه الدعم','توقعات المعلمين'];
+const RK6E=[['توقعات المعلمين','من أقوى المتنبئات بتقدم الطلاب عبر مختلف السياقات.'],['الشراكة الأسرية في التعلّم','لأثرها في العادات اليومية والطموحات والقدرة على التنظيم الذاتي.'],['رفاه أعضاء الهيئة التعليمية','لأثره في المناخ الصفي والعلاقات داخل المدرسة.'],['أعباء العمل وظروفه','لأثرها في فاعلية المعلمين واستقرارهم المهني.'],['التواصل بين المدرسة والأسرة','يهيئ فرص الانخراط والمشاركة، لكنه لا يُعد كافيًا بمفرده.'],['إتاحة الموارد وأوجه الدعم','عوامل مهمة، إلا أن أثرها يختلف تبعًا لجودة التدريس.']];
+const F8=['العلاقات المهنية والتعاون بين الزملاء','التقدير والتغذية الراجعة','أنظمة السلوك والمناخ الصفي','الوصول إلى تعلّم مهني عالي الجودة','الأمان النفسي وإتاحة الفرصة لإبداء الرأي','إتاحة وقت انصراف مبكر لأعضاء الهيئة التعليمية ذوي الإسهامات الإيجابية','الفعاليات الاجتماعية التي تنظمها المدرسة وتمولها','الشراكة مع الأسر'];
+const D8=['الإقرار بالخطأ ومشاركة ما تعلّمته منه','الوفاء بالوعود الصغيرة باستمرار','سؤال المعلمين عن الدعم الذي يحتاجون إليه لتجربة نهج جديد','مشاركة الأدلة مع المعلمين ودعوتهم إلى تفسيرها','الإنصات أولًا ثم تلخيص وجهة نظر المعلم','دعوة المعلمين للمشاركة في صنع القرارات','توضيح سبب حدوث التغيير وتقليل حالة عدم اليقين','تجسيد التعلّم علنًا (مثل مشاركة أهدافك الخاصة في التعلّم)'];
+const NOUF=[['التجربة العامة',3.1],['أعباء العمل',2.8],['تنظيم الوقت',3.0],['التواصل',2.7],['الاتساق في تطبيق الإجراءات',3.3],['التطوير المهني',3.2],['القدرة على طرح المخاوف أو التساؤلات',3.3],['التقدير والاعتراف بالمساهمات',3.5]];
+const WB5=[['رفاه المعلم','يشكّل القادة دافعية أعضاء الهيئة التعليمية من خلال البيئة التي يهيئونها والسلوكيات التي يجسدونها؛ فالقيادة التي تعطي الأولوية للدعم والانفتاح والاحترام تحسّن الروح المعنوية والدافعية (Robinson & Gray, 2019).'],['ممارسات المعلم','شعور المعلمين بفاعلية الذات والإنجاز يؤثر في استجابتهم للتحديات وتنظيم انفعالاتهم واستمرارهم في تدريس عالي الجودة؛ فيصبحون أكثر استعدادًا للمخاطرة التعليمية وانخراطًا في التخطيط وقدرة على التعافي من الإخفاقات (Song et al., 2020).'],['العلاقات والمناخ الصفي','الوضوح والدفء والضبط السلوكي والاتساق تشكّل المناخ الاجتماعي الانفعالي مباشرة؛ والرفاه يدعم السلوكيات العلائقية التي تخلق صفوفًا آمنة انفعاليًا ومنظمة، فيقل الصراع ويزيد الانخراط (Wubbels et al., 2014).'],['انخراط الطلاب في التعلّم','يزداد انخراط الطلاب عندما يكون المعلمون حاضرين انفعاليًا ومتسقين ومنتبهين لاحتياجاتهم، وهي شروط تعتمد على رفاه أعضاء الهيئة التعليمية.'],['مخرجات التعلّم ورضا المعلمين','ارتفاع الانخراط يقود إلى مخرجات أكاديمية أعلى وعلاقات أفضل بين الأقران وانخفاض المشكلات السلوكية. وتحسّن المخرجات يعزز شعور المعلمين بالغاية والإنجاز فينعكس على رفاههم: <b>الرفاه ليس عنصرًا إضافيًا، بل محرّك لنجاح الطلاب.</b>']];
+
+const P1={id:'p1',c:'c1',code:'2.1',t:'رفاه الهيئة التعليمية والشراكة مع الأسر',full:'قيادة المنظمة: بناء بيئة عمل منتجة والشراكة المجتمعية · حقيبة المدرب 2.1',
+goal:'بناء خبرات مديري المدارس في كيفية تطوير بيئة تعلّم منتج.',
+objs:['توضيح المعرفة المستندة إلى قاعدة الأدلة.','تمثّل ممارسات قيادية تعزز بيئة عمل منفتحة على التعلّم.','تقييم أهمية رفاه أعضاء الهيئة التعليمية في المدارس.','تحليل البيانات لتوجيه الإجراءات المتعلقة برفاه أعضاء الهيئة التعليمية والإدارية.','توظيف الشراكة الفاعلة مع أولياء الأمور والتواصل معهم لتوجيه التعلّم ودعمه.','إعداد عرض لمشروع قائم على التعلّم بالمشاريع لأغراض التقويم.'],
+comp:[['7ب','بناء بيئة مدرسية تدعم نمو أعضاء الهيئة التعليمية والإدارية ورفاههم.'],['8أ','إشراك الأسر بوصفها شريكًا في تعلّم الطلاب.']],
+concepts:[['scale','القيادة المستندة إلى الأدلة','توظيف أدلة موثوقة ومتنوعة، مثل الأبحاث، وآراء منسوبي المدرسة، ومرئيات أولياء الأمور، وبيانات المدرسة، والملاحظات الميدانية؛ لتوجيه القرارات، وتحديد الأولويات، وتقويم الأثر.'],['shield','الأمان النفسي','شعور أعضاء الهيئة التعليمية بالثقة في قدرتهم على التعبير عن آرائهم، وطرح الأسئلة، والإقرار بالأخطاء، وتحدي الأفكار، ومشاركة المخاوف المهنية دون خوف من الإحراج أو اللوم أو العواقب السلبية.'],['heart','رفاه أعضاء الهيئة التعليمية','حالة متعددة الأبعاد تشمل السلامة النفسية والانفعالية، والشعور بالغاية، وفاعلية الذات، والتوازن في أعباء العمل، وجودة العلاقات داخل المدرسة.'],['bulb','الانفتاح على التعلّم','نهج قيادي يُظهر فيه القادة استعدادهم للاعتراف بجوانب التحسين، ومشاركة مبررات قراراتهم، والتعامل مع آرائهم بوصفها فرضيات قابلة للمراجعة، وطلب التغذية الراجعة، وتشجيع حل المشكلات تعاونيًا؛ ويرتكز على بناء فهم موثوق، والاحترام المتبادل، والالتزام المشترك.'],['house','إشراك الأسر في دعم التعلّم','الطريقة التي تسهم بها الأسر في دعم تعلّم أبنائها داخل المنزل وبالتكامل مع المدرسة، من خلال الروتين اليومي، والتوقعات المرتفعة، وعادات القراءة، وحوارات التعلّم.'],['people','الإنصاف في خبرات أعضاء الهيئة التعليمية','الإقرار بأن أعضاء الهيئة التعليمية يؤدون أدوارًا مختلفة ويتحملون مسؤوليات متنوعة في سياقات متعددة؛ ومن ثم ضمان أن يكون التقدير، وأعباء العمل، والدعم والفرص منصفة، وإن لم تكن متطابقة.']],
+sched:[[['s',1,60],['b',15],['s',2,95],['b',30],['s',3,75],['s',4,65]],[['s',1,85],['b',15],['s',2,80],['b',30],['s',3,60],['s',4,90]]],
+refs:['AlFahal, S. M. (2026). The relationship between partnership with families and early childhood centres’ leadership on children’s development and learning. Journal of Childhood Studies and Family Sciences, 1(1), 162–180.','Bryk, A. S., & Schneider, B. (2003). Trust in schools: A core resource for school reform. Educational Leadership, 60(6), 40–45.','Coleman, A. (2007). Leaders as researchers: Supporting practitioner enquiry through the NCSL Research Associate Programme. EMAL, 35(4), 479–497.','Education Endowment Foundation. (2018). Working with parents to support children’s learning: Guidance report.','Estyn. (2018). Involving parents: Communication between schools and parents of school-aged children.','Goodall, J. (2017). Narrowing the achievement gap: Parental engagement with children’s learning. Routledge.','Greany, T., & Maxwell, B. (2017). Evidence-informed innovation in schools. International Journal of Innovation in Education, 4(2/3), 147–170.','Li, J., Liu, X., Zhu, D., & Jiang, H. (2024). Effects of parent involvement in homework on students’ negative emotions. Behavioral Sciences, 14(12), 1139.','Peng, S., Li, H., Xu, L., Chen, J., & Cai, S. (2024). Burden or empowerment? Current Psychology, 43(4), 3786–3797.','Proff, A., Musalam, R., & Matar, F. (2025). Lessons learned for leaders: Parent-school communication in post-pandemic learning environments. Frontiers in Education, 10.','Raczynski, D., Sebring, P. B., Weinstein, J., & Gordon, M. F. (2022). Relational trust in Valparaíso, Chile and Illinois schools. IJLE, 25(1), 66–87.','Robinson, V. M. J. (2021). Open-to-learning conversations: Background paper. The University of Auckland.','Song, H., Gu, Q., & Zhang, Z. (2020). An exploratory study of teachers’ subjective wellbeing. Teachers and Teaching, 26(1), 3–31.','Tschannen-Moran, M. (2014). Trust matters: Leadership for successful schools (2nd ed.). Jossey-Bass.','Wubbels, T., et al. (2014). Teacher-student relationships and classroom management. In Handbook of classroom management (2nd ed., pp. 363–386). Routledge.'],
+days:[
+/* ---------- اليوم الأول ---------- */
+[
+{t:'المقدمة',k:'الترحيب، والنشاط التمهيدي، وقاعدة الأدلة (التقويم القبلي)',i:'flag',
+goals:['يحدد المتدرب أهداف الجلسة التدريبية ومتطلبات المشاركة فيها.','تقويم المعرفة الأولية بقاعدة الأدلة التي تستند إليها الجدارتان 7ب و8أ ضمن إطار جدارات القيادات التعليمية في المملكة العربية السعودية.'],
+acts:[
+{n:'1-1-1',t:'الترحيب بالمتدربين',ty:'فردي',md:'بتيسير من المدرب',m:10,sl:'الشرائح 4–6',hw:'مقدمة',g:'يحدد المتدرب أهداف الجلسة التدريبية ومتطلبات المشاركة فيها.',
+st:['<b>قبل بدء الجلسة:</b> رتّب القاعة بطاولات تتسع كل منها لـ 4–6 متدربين، وتأكد من توفر جميع الموارد والأدوات، وضع بطاقات الأسماء لتوضيح أماكن الجلوس.','<b>عند وصول المتدربين:</b> استقبلهم بحفاوة، ووضّح ترتيبات الجلوس، وتأكد من تسجيل الحضور.','<b>قدّم نفسك والبرنامج:</b> ذكّر بالشراكة بين جامعة كلية لندن (UCL) والمعهد الوطني للتطوير المهني التعليمي (NIEPD)، ووضّح أهداف الجلسة.','ذكّر المتدربين بهدف تحقيق تعلّم عميق، وناقش الآليات والممارسات التي ستدعم تحقيق ذلك.'],
+say:['«اذكر هدفين للجلسة، ومتطلبًا واحدًا للمشاركة فيها.»'],
+tip:['تحقّق من مطابقة الإجابات للأهداف والمتطلبات التي عُرضت، وصحّح أي التباس.','لتوزيع المتدربين في مجموعات دور مهم خلال اليومين؛ ومع تشكّل علاقات إيجابية بينهم قد يكون من المناسب توزيعهم بصورة مقصودة وفق المرحلة التعليمية أو مستوى الخبرة. التفكير في ذلك مسبقًا جزء مهم من التحضير.'],
+x:note('سؤال تأملي للميسّر','تأمل الجلسات السابقة: كيف نجحت في بناء بيئة تتيح حدوث تعلّم عميق؟ وما الجوانب الإضافية التي ينبغي مراعاتها في هذه الجلسة لتنمية تعلّم المتدربين بأكبر قدر ممكن من الفاعلية؟')},
+{n:'1-1-2',t:'نشاط تمهيدي: فكّر، تجوّل، شارك',ty:'جماعي',md:'بتيسير من المدرب',m:20,sl:'الشريحة 7',hw:'فكّر، تجوّل، شارك',g:'تبادل الخبرات والأفكار المرتبطة بالتعلّم السابق بما يعزز إعادة التواصل بين المتدربين.',
+x:`<p class="sec">${ic('q')}محفزات المقدمة (الشكل 1)</p>`+cards([['flag','تحدٍّ قيادي','تواجهه حاليًا.'],['star','نجاح قيادي','حققته مؤخرًا.'],['bulb','أمر تتطلع','إلى تعلّمه اليوم.']])+chain(['5 دقائق<br>تفكير فردي','10 دقائق<br>تجوّل وحوار','2–3 متطوعين<br>يشاركون فكرة ملهمة'])+tmr([['تفكير فردي',5],['تجوّل وحوار مع الزملاء',10],['مشاركات المتطوعين',5]]),
+st:['وضّح للمتدربين أن هذا النشاط صُمم لمساعدتهم على إعادة التواصل فيما بينهم.','اطلب منهم تخصيص 5 دقائق للتفكير في إجاباتهم عن المحفزات الثلاثة.','وجّههم إلى قضاء 10 دقائق في التجوّل داخل القاعة والتحدث مع أكبر عدد ممكن من الزملاء.','اختتم بدعوة 2–3 مشاركين للتطوع بمشاركة فكرة أو تجربة ملهمة استمعوا إليها خلال الحوار.'],
+tip:['يكون المتدربون أكثر استعدادًا لمشاركة أفكارهم بصراحة، وطرح الأسئلة، وحل المشكلات جماعيًا عندما يشعرون بالترابط. وانسجامًا مع التزام وزارة التعليم بتعزيز الثقة وروح الفريق، يتيح النشاط إعادة بناء التواصل بطريقة منخفضة المخاطر.'],
+ad:'لأن النشاط يتضمن التحرك داخل القاعة، يمكن للمدرب مواءمته بما يراعي الاعتبارات الثقافية للمجموعة المستهدفة.'},
+{n:'1-1-3',t:'قاعدة الأدلة: التقويم القبلي',ty:'فردي',md:'اختبار',m:10,sl:'الشرائح 8–18',hw:'تمرين كتابي',g:'تقويم المعرفة الأولية بقاعدة الأدلة التي تستند إليها الجدارتان 7ب و8أ.',
+st:['اطلب من المتدربين إكمال التقويم القبلي (أسئلة اختيار من متعدد) بصورة فردية.'],
+tip:['صُمم الاختبار للكشف عن المفاهيم الخاطئة الشائعة. والأهمية الكبرى ليست في الاختبار نفسه، بل في النشاط اللاحق وما يتيحه من تعميق التفكير حول قاعدة الأدلة وتعزيز الدافعية تجاه الأيام التدريبية التالية.'],
+x:`<p>الأسئلة الستة وإجاباتها النموذجية متاحة تفاعليًا في النشاط التالي (1-1-4)؛ يمكنك عرضها على الشاشة بعد أن ينهي المتدربون الإجابة فرديًا.</p>`},
+{n:'1-1-4',t:'قاعدة الأدلة: المناقشة والإجابات',ty:'جماعي',md:'بتيسير من المدرب',m:20,sl:'الشرائح 8–18',hw:'شرح ومناقشة جماعية',g:'يحلل قاعدة الأدلة المرتبطة بالجدارتين (7ب) و(8أ) من خلال المناقشة وربطها بالممارسة القيادية.',
+x:W('mq1','التقويم القبلي: اختر كل الإجابات التي تنطبق ثم تحقّق','check')+W('rk6','السؤال 6: رتّب العوامل وفق حجم تأثيرها في مخرجات الطلاب','ladder'),
+st:['ادعم المتدربين في مقارنة إجاباتهم بنتائج الدراسات والأبحاث التربوية.','في سؤال الترتيب: اطلب التطوع بمشاركة الإجابات، وأتح مناقشة مبررات الاختيارات، وشجّع مساءلة إجابات الزملاء بطرح الأسئلة.'],
+tip:['أكّد أنه لا توجد إجابة صحيحة واحدة معتمدة في سؤال الترتيب، إلا أن قاعدة الأدلة تشير إلى أن أقوى الإسهامات ترتبط عادةً بالترتيب الذي يظهر عند الكشف.']}
+]},
+{t:'الرؤية البحثية الأولى: لماذا يُعد رفاه أعضاء الهيئة التعليمية مهمًا؟',k:'تعريف الرفاه الإيجابي، والعوامل المؤثرة فيه، وآثاره في الحياة المدرسية',i:'heart',
+goals:['يناقش أهمية رفاه أعضاء الهيئة التعليمية.','يفسر أثر رفاه أعضاء الهيئة التعليمية في البيئة التعليمية ونواتج تعلّم الطلاب.','تعريف الرفاه الإيجابي لدى أعضاء الهيئة التعليمية.','تحديد العوامل التي تؤثر في رفاه أعضاء الهيئة التعليمية.','التأمل في واقع رفاه أعضاء الهيئة التعليمية ضمن السياق المدرسي.'],
+acts:[
+{n:'1-2-1',t:'لماذا يُعد الرفاه مهمًا؟',ty:'جماعي',md:'بتيسير من المدرب',m:15,sl:'الشريحة 21',hw:'مناقشة جماعية',g:'يناقش أهمية رفاه أعضاء الهيئة التعليمية.',
+say:['«لماذا يُعد رفاه أعضاء الهيئة التعليمية مهمًا؟»'],
+st:['ادعُ المتدربين إلى التأمل في السؤال التحفيزي المعروض في الشريحة.','اطلب منهم تدوين استجاباتهم على أوراق ملاحظات لاصقة وتثبيتها على اللوحة.','لخّص المحاور والأفكار الرئيسة التي ظهرت.'],
+x:W('board','لوحة الملاحظات اللاصقة (للعرض أمام المجموعة)','clip'),
+tip:['توقف في نهاية النشاط لتلخيص المحاور الرئيسة، وحدّد ما إذا ظهرت أي تصورات أو مفاهيم غير دقيقة أثناء النقاش.']},
+{n:'1-2-2',t:'رؤية بحثية: أثر الرفاه بوصفه منظومة',ty:'فردي',md:'بتيسير من المدرب',m:15,sl:'الشرائح 22–23',hw:'الشرح التوضيحي',g:'يفسر أثر رفاه أعضاء الهيئة التعليمية في البيئة التعليمية ونواتج تعلّم الطلاب.',
+x:`<div class="grid g2">${qt('عندما يشعر المعلمون بالدعم ويتمتعون بقدر جيد من الرفاه العاطفي، فإنهم يصبحون أكثر ثقة في قدرتهم على التدريس بفاعلية والتعامل مع التحديات الصفية.','Song et al., 2020')}${qt('يسهم تحسّن رفاه المعلمين في تعزيز العلاقات بين المعلمين والطلاب، مما يدعم تحسين المناخ الصفي.','Wubbels et al., 2014')}</div><p class="sec">${ic('cycle')}دورة الرفاه (الشكل 3): اضغط على كل حلقة</p>${W('cyc5')}`,
+st:['ابدأ بشرح أن الاستثمار في رفاه أعضاء الهيئة التعليمية ودعمه يعزز العلاقات والسلوكيات الإيجابية التي تجعل التعلّم الفعّال ممكنًا.','انتقل إلى دراسة Song وGu وZhang (2020): الرفاه يتجاوز «الشعور بالسعادة»؛ فهو يشمل الخبرات الانفعالية، والشعور بالغاية، والرضا عن العمل، وفاعلية الذات. وذوو فاعلية الذات العالية أكثر رضا وأقل عرضة للاحتراق المهني.','انتقل إلى دراسة Wubbels وآخرين (2014): التفاعلات اللحظية اليومية تبني المناخ الانفعالي، والمخرجات تتحسن حين يبني المعلمون علاقات دافئة وواضحة تمنح الطلاب مساحة للمشاركة والتأثير.','وضّح كيف يعمل الرفاه بوصفه منظومة تؤثر في طبقات متعددة من الحياة المدرسية (الشكل 3).'],
+tip:['اربط البحث بممارسات المتدربين: سلوكياتهم القيادية تشكّل كل مرحلة في السلسلة؛ بناء الثقة، وتخفيف أعباء العمل غير الضرورية، وتوفير الأمان النفسي، ودعم فاعلية الذات بالتوجيه والتغذية الراجعة، وتجسيد الدفء في العلاقات المهنية.','يمكنك تخصيص الشرح بمثال من ممارستك المهنية يوضح كيفية دعم الرفاه في المدرسة.','توقف بعد كل جزء من الشرح لإجراء تقويم تكويني، واختم بأنك ستنتقل إلى العوامل المؤثرة في الرفاه.']},
+{n:'1-2-3',t:'الرفاه الإيجابي',ty:'جماعي',md:'بتيسير من المدرب',m:30,sl:'الشريحة 24',hw:'ناقش مع زميلك وشارك',g:'تعريف الرفاه الإيجابي لدى أعضاء الهيئة التعليمية.',
+x:cards([['eye','كيف يبدو؟','ما الذي نراه في المدرسة حين يكون الرفاه إيجابيًا؟'],['ear','ماذا يُسمع؟','العبارات والحوارات التي نسمعها.'],['heart','بماذا يُشعر؟','ما يشعر به أعضاء الهيئة التعليمية في سياقاتهم المهنية.']]),
+st:['اطلب من المتدربين التأمل في أسئلة الشريحة حول الكيفية التي يبدو بها الرفاه الإيجابي، وما يُسمع، وما يُشعر به في سياقاتهم المهنية، ومناقشتها في ثنائيات.','بعد انتهاء الثنائيات، يسّر نقاشًا جماعيًا يتيح المشاركة لأكبر عدد ممكن من الثنائيات.'],
+say:['«ما الإجراءات التي اتخذتها أنت أو اتخذها قادة آخرون في مدرستك للمساعدة في تهيئة هذه الظروف؟»','«أيٌّ من هذه المؤشرات يظهر بالفعل في مدرستك؟ وأيٌّ منها لا يزال غائبًا؟»'],
+tip:['تنقّل بين المجموعات واطرح أسئلة تعمّق التفكير، ويمكنك عند الحاجة تقديم ملخص لأبرز ما وجدته مثيرًا للاهتمام في مناقشاتهم.']},
+{n:'1-2-4',t:'العوامل المؤثرة في رفاه أعضاء الهيئة التعليمية',ty:'جماعي',md:'بتيسير من المدرب',m:25,sl:'الشريحة 25',hw:'نشاط ترتيب العوامل',g:'تحديد العوامل التي تؤثر في رفاه أعضاء الهيئة التعليمية.',
+x:W('rk8','رتّب العوامل (الشكل 4) ثم حدّد مدى تأثير القيادة في كل عامل','ladder'),
+st:['اطلب من المتدربين التأمل في العوامل الواردة في الشريحة.','تناقش كل مجموعة العوامل الأكثر تأثيرًا في الرفاه مع توضيح أسباب اختياراتها.','شجّع طرح الأسئلة ومناقشة وجهات النظر المختلفة.','تواصل كل مجموعة النقاش حتى تتوافق على ترتيب العوامل بحسب درجة تأثيرها.','إذا سمح الوقت: اطلب تحديد مدى تأثير القيادة في كل عامل.'],
+say:['«ما العوامل التي يمكن للقادة التأثير فيها بصورة مباشرة أو غير مباشرة؟»','«ما العوامل التي تقع إلى حد كبير خارج نطاق سيطرتهم؟»','«لماذا قد تُعد هذه الممارسات رمزية؟ وكيف يمكن تحسينها؟»'],
+tip:['تنقّل بين المجموعات واطرح أسئلة تزيد النقد والتحليل، وقدّم في النهاية ملخصًا لأبرز الأفكار.','نوّه إلى أن الانصراف المبكر والفعاليات التي تمولها المدرسة قد تُعد ممارسات رمزية إذا لم تُحدث أثرًا جوهريًا في الرفاه؛ وإن ظهرت هذه التصورات فاطرح أسئلة استقصائية أعمق.']},
+{n:'1-2-5',t:'سياقك المدرسي',ty:'فردي',md:'تأمل فردي',m:10,sl:'الشريحة 26',hw:'تأملات كتابية',g:'التأمل في واقع رفاه أعضاء الهيئة التعليمية ضمن السياق المدرسي.',
+st:['وضّح للمتدربين أن المطلوب هو إكمال مهمة تأمل كتابية استجابةً لأسئلة الشريحة.'],
+tip:['تأكّد من التزام المتدربين بالعمل بصمت خلال هذا الجزء.']}
+]},
+{t:'الرؤية البحثية الثانية: الانفتاح على التعلّم',k:'أهمية الثقة، وتجسيد القيادة المنفتحة على التعلّم، والعوائق التي تحد من الشعور بالأمان',i:'bulb',
+goals:['يحلل أثر اعتراف القائد بالأخطاء في بناء الثقة وتعزيز التعلّم داخل بيئة العمل.','تقويم دور الثقة في تمكين أعضاء الهيئة التعليمية من الانفتاح على التعلّم.','تحديد السلوكيات القيادية التي تجسد الانفتاح على التعلّم.','تحديد بعض العوائق التي قد يشعر بها أعضاء الهيئة التعليمية تجاه التعلّم.','يطبق خصائص حوارات الانفتاح على التعلّم لتجسيد الانفتاح في ممارساته القيادية.','يتأمل واقع الممارسات القيادية الحالية.'],
+acts:[
+{n:'1-3-1',t:'الإقرار بالأخطاء',ty:'جماعي',md:'بتيسير من المدرب',m:15,sl:'الشريحة 29',hw:'فكّر وشارك',g:'يحلل أثر اعتراف القائد بالأخطاء في بناء الثقة وتعزيز التعلّم داخل بيئة العمل.',
+x:`<p>في مجموعات ثلاثية، يشارك كل متدرب موقفًا وفق التسلسل الآتي:</p>`+chain(['ما الذي قام به القائد؟','كيف استجاب أعضاء الهيئة التعليمية؟','ما الذي تم تعلّمه من الموقف؟']),
+st:['اطلب من المتدربين، ضمن مجموعات ثلاثية، التأمل في الأسئلة ومشاركة ما تعلّموه من مواقف أظهر فيها القادة الاعتراف بالأخطاء.','خلال المناقشات اللاحقة، استخلص ما توصلوا إليه حول دور الثقة.'],
+tip:['تنقّل في القاعة واطرح أسئلة تعمّق التفكير، وقدّم في النهاية ملخصًا لأبرز ما وجدته مثيرًا للاهتمام.'],
+ad:'راعِ طبيعة المجموعة ومعرفتك بالمتدربين؛ فقد تكون مشاركة مواقف الإقرار بالأخطاء أمرًا حساسًا لبعضهم. يمكنك تحويل النشاط إلى تأمل فردي إذا رأيت ذلك أنسب لاحتياجاتهم.'},
+{n:'1-3-2',t:'دور الثقة',ty:'فردي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 30',hw:'الاستماع وتدوين الملاحظات',g:'تقويم دور الثقة في تمكين أعضاء الهيئة التعليمية من الانفتاح على التعلّم.',
+x:`<div class="grid g2">${qt('إن الحاجة إلى الشفافية، ومشاركة مبررات التفكير، والدعوة إلى الحوار، والإصغاء دون موقف دفاعي، والاستعداد للكشف عن طريقة تفكيرنا؛ كلها تسهم في بناء الثقة مع الآخرين.','Raczynski et al., 2022')}${qt('تُعد الثقة أساسًا لاستعداد المعلمين للمشاركة في عمليات التغيير والابتكار والتعاون والإسهام في التحسين المدرسي.','Raczynski et al., 2022')}</div><p class="sec">${ic('key')}سلوكيات القادة التي تبني الثقة (Bryk & Schneider, 2003؛ Tschannen-Moran)</p>`+cards([['hand','الاحترام'],['star','الكفاءة'],['shield','النزاهة'],['heart','الاهتمام الشخصي']]),
+st:['ذكّر المتدربين بأنهم تعرفوا إلى مفهوم الثقة في العلاقات المهنية خلال الأيام الأولى من رحلتهم، وانسجامًا مع التزام وزارة التعليم بتعزيز الثقة، ذكّرهم بأبحاث Bryk وSchneider وTschannen-Moran.','يعرّف Raczynski وآخرون الثقة تعريفًا يشمل انفتاح القائد واستعداده لمشاركة المعلومات دون حجب؛ فعندما يجسد القادة الانفتاح المهني ويُظهرون أنهم متعلمون، يشعر أعضاء الهيئة التعليمية بالأمان لاتخاذ المخاطر المهنية المناسبة.','ينبغي أن يبدأ القادة بذلك أولًا؛ لترسيخ معيار مهني مفاده أن لدى الجميع جوانب ضعف، وأن الجميع قد يخطئون، وأن طلب المساعدة أمر مقبول.','تستند الدراسة إلى بيانات من الولايات المتحدة وتشيلي، ما يشير إلى أن تجسيد الانفتاح ليس مرتبطًا بثقافة معينة، بل ممارسة قيادية ذات أهمية عالمية.'],
+say:['«ما الذي تعنيه نتائج هذه الدراسة، والبحوث الداعمة لها حول الثقة، لممارسات مديري المدارس؟»']},
+{n:'1-3-3',t:'تجسيد الانفتاح على التعلّم: الماسة التساعية',ty:'جماعي',md:'بتيسير من المدرب',m:30,sl:'الشريحة 31',hw:'الماسة 9',g:'تحديد السلوكيات القيادية التي تجسد الانفتاح على التعلّم.',
+x:W('dia9','الماسة التساعية: اختر بطاقة ثم اضغط على خانة في الماسة','target'),
+st:['زوّد كل ثنائي أو مجموعة صغيرة بأوراق ملاحظات لاصقة، واطلب كتابة السلوكيات القيادية الثمانية الواردة في الشريحة.','اطلب منهم، بوصفهم مديري مدارس، ترتيبها في نموذج الماسة: الأكثر أهمية في الأعلى والأقل أهمية في الأسفل (الشكل 7).','اطلب مناقشة الأسباب التي استندوا إليها في الترتيب.','تضيف كل مجموعة سلوكًا قياديًا تاسعًا من اختيارها يُتفق عليه جماعيًا.','بعد الانتهاء، ادعُ المتدربين إلى التجول للاطلاع على ترتيبات المجموعات الأخرى.'],
+tip:['تنقّل بين المجموعات واطرح أسئلة تعمّق التفكير. وبعد الاطلاع على نماذج المجموعات الأخرى، يسّر نقاشًا جماعيًا لاستخلاص أوجه التشابه والاختلاف والمحاور الرئيسة.']},
+{n:'1-3-4',t:'التغلب على العوائق',ty:'جماعي',md:'بتيسير من المدرب',m:20,sl:'الشريحة 32',hw:'نقاش جماعي وعرض تقديمي',g:'تحديد بعض العوائق التي قد يشعر بها أعضاء الهيئة التعليمية تجاه التعلّم.',
+st:['ادعُ كل متدرب إلى تدوين عائق واحد على الأقل قد يؤثر في شعور أعضاء الهيئة التعليمية بالأمان اللازم للتعلّم (مثل: الخوف من إصدار الأحكام، أو الضغوط القادمة من الأسر، أو ثقافة المدرسة).','تخصص كل مجموعة بضع دقائق لتصنيف الأفكار المتشابهة وتجميعها في محاور مشتركة.','قُد نقاشًا جماعيًا حول ما توصلت إليه المجموعات.'],
+x:W('board','لوحة العوائق: أضف عائقًا لكل ملاحظة','clip'),
+say:['«ما المحاور التي ظهرت؟»','«أيٌّ من هذه المحاور يقع ضمن نطاق تأثير مدير المدرسة؟»']},
+{n:'1-3-5',t:'القيادة المنفتحة على التعلّم',ty:'فردي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 33',hw:'الاستماع وتدوين الملاحظات',g:'يطبق خصائص حوارات الانفتاح على التعلّم لتجسيد الانفتاح في ممارساته القيادية.',
+x:`<p class="sec">${ic('chat')}الحوارات المنفتحة على التعلّم (Robinson, 2021) · الشكل 8</p>`+tabs([['تعزيز صدق المعلومات',ul(['الإفصاح عن المبررات التي قادت إلى آرائك.','تقديم أمثلة وتوضيحات.','التعامل مع آرائك بوصفها فرضيات لا مسلّمات.','طلب التغذية الراجعة.'])+'<p>يفصح القائد عن طريقة تفكيره والأدلة التي استند إليها؛ لبناء فهم واضح ودقيق ومشترك للمشكلة، ما يؤدي إلى قرارات أفضل ويحد من النزعة الدفاعية أو اللوم.</p>'],['تعزيز الاحترام',ul(['الإصغاء بعمق، خاصة عندما تختلف الآراء عن رأيك.','توقّع معايير عالية واشرح كيف ستساعد على الوصول إليها.','مشاركة إدارة الحوار مع الآخرين، بما في ذلك جوانبه الانفعالية.'])+'<p>الاحترام يعني افتراض أن الآخرين أصحاب نوايا حسنة وقادرون على الإسهام، ولا يعني خفض سقف التوقعات.</p>'],['تعزيز الالتزام',ul(['مشاركة المشكلات وعمليات حلها.','تحمّل المسؤولية عن القرارات الجماعية.','تعزيز المتابعة ومراجعة القرارات.'])+'<p>ينمو الالتزام عندما يشعر الأفراد بامتلاكهم للقرارات، عبر الحل المشترك للمشكلات والشفافية بشأن التوقعات.</p>']])+`<p class="sec">${ic('ladder')}خطوات الحوار عمليًا</p><ol class="steps">${[['صف مصدر قلقك بوصفه وجهة نظر','«قد أكون مخطئًا، لكنني أشعر بالقلق بشأن…»'],['أوضح الأساس الذي استند إليه قلقك','شارك الأدلة والمبررات التي بنيت عليها رأيك.'],['اطلب وجهة نظر الطرف الآخر','«كيف ترى الأمر من وجهة نظرك؟»'],['أعد صياغة ما سمعته وتحقق من فهمك','«هل فهمت ما تقصده بصورة صحيحة؟»'],['اكتشف الافتراضات وتحقق منها','«ما الذي يجعلنا نفكر بهذه الطريقة؟ وهل يمكن أن نكون مخطئين؟»'],['حدّد نقاط الاتفاق المشتركة','«كلانا يسعى إلى…»'],['ضع خطة يلتزم بها الطرفان','شاركا في بناء الخطوات التالية وتحديد المسؤوليات.']].map(([a,b])=>`<li><b>${a}</b><span class="say">${b}</span></li>`).join('')}</ol>`,
+st:['قدّم نموذج Robinson بوصفه نموذجًا عمليًا يمكن تبنّيه أو تكييفه بما يتلاءم مع سياقات المتدربين.','ذكّر بأن القادة الذين يقدّرون خبرات الآخرين ويسعون إلى الاستفادة منها يقدمون نموذجًا يُحتذى به.','وضّح أن الحوارات ترتكز على ثلاثة مبادئ موجهة، وأنها مفيدة عند معالجة ممارسات تدريسية غير فعّالة، أو الاستجابة للأسر، أو قيادة هيئة تعليمية متنوعة.','وضّح عمليًا خطوات الحوار.'],
+say:['«كيف يمكن أن يظهر ذلك في سياقك المدرسي؟»','«كيف يمكن أن يكون هذا النموذج مفيدًا لك؟»'],
+tip:['يمكن للمدربين المركزيين في هذه المرحلة تقديم مثال من خبراتهم المهنية لتوضيح التطبيق العملي للنموذج.']},
+{n:'1-3-6',t:'واقعك الحالي',ty:'فردي',md:'بتيسير من المدرب',m:10,sl:'صفحة الملاحظات',hw:'تأمل فردي',g:'يتأمل واقع الممارسات القيادية الحالية.',
+st:['وضّح للمتدربين أن المطلوب هو إكمال مهمة التأمل الكتابي.'],
+x:`<p class="sec">${ic('q')}إطار داعم لمن يحتاج</p>`+cards([['gear','الإجراءات','ما الإجراءات القيادية التي يمكن للقائد أن يقوم بها ليجسد الانفتاح على التعلّم؟'],['chat','العبارات','ما العبارات التي يمكن أن يستخدمها القائد في المواقف المهنية؟'],['flag','المعايير','ما المعايير الجديدة التي يمكن ترسيخها في السياق المدرسي؟']]),
+tip:['شجّع المتدربين على الإجابة باستقلالية وعلى الاستفادة من نموذج Robinson، وتأكّد من العمل بصمت.']}
+]},
+{t:'من النظرية إلى الممارسة: دراسة حالة',k:'استخدام البيانات لتوجيه القيادة المتعلقة برفاه أعضاء الهيئة التعليمية',i:'chart',
+goals:['تحليل دراسة الحالة باستخدام المفاهيم النظرية والبيانات لتوجيه إجراءات دعم رفاه أعضاء الهيئة التعليمية.','يتأمل ما تعلّمه خلال اليوم التدريبي.'],
+acts:[
+{n:'1-4-1',t:'الاستماع إلى أعضاء الهيئة التعليمية والاستفادة من رأيهم',ty:'فردي',md:'بتيسير من المدرب',m:50,sl:'الشريحة 36',hw:'القراءة والتعليق التوضيحي',g:'تحليل دراسة الحالة باستخدام المفاهيم النظرية والبيانات لتوجيه إجراءات دعم رفاه أعضاء الهيئة التعليمية.',
+x:tmr([['قراءة دراسة الحالة والإجابة فرديًا',30],['مناقشة الاستجابات',15]])+tabs([['القصة','<p>في الفصل الدراسي الأول لها مديرةً للمدرسة، تسلّمت <b>نوف</b> مدرسة هادئة، ذات نتائج اختبارات مستقرة، وعلاقات إيجابية عمومًا بين أعضاء الهيئة التعليمية. ومع ذلك، أشارت الأحاديث غير الرسمية إلى احتمال وجود ضغوط في أعباء العمل في بعض الفترات، وإلى قدر محدود من الشفافية في اتخاذ القرار، مما كان يمثل تحديًا للروح المعنوية.</p><p>قررت نوف أن تكوّن فهمًا أفضل لما يشعر به الزملاء فعليًا. فطلبت إكمال استبانة مجهولة تستغرق 10 دقائق، أعدّتها بمشاركة عدد من أعضاء الهيئة التعليمية، والتزمت بمشاركة النتائج واتخاذ إجراءات بشأن الأولويات الرئيسة خلال أربعة أسابيع.</p>'],['الاستبانة',`<p>مقياس من 1 (لا أوافق بشدة / سلبية جدًا) إلى 4 (أوافق بشدة / إيجابية جدًا):</p><ol>${['بوجه عام، كانت تجربتي في العمل في المدرسة خلال هذا الفصل الدراسي…','حجم العمل المتوقع مني معقول.','طريقة تنظيم الوقت في المدرسة تساعدني على أداء عملي جيدًا.','تُشارك المعلومات التي أحتاج إليها لأداء عملي بوضوح وفي الوقت المناسب.','تُطبَّق إجراءات المدرسة بصورة متسقة.','تتاح لي فرص مفيدة للتطوير المهني.','أستطيع طرح الأسئلة أو التعبير عن المخاوف عند الحاجة.','تحظى إسهاماتي بالتقدير والاعتراف.'].map(x=>`<li>${x}</li>`).join('')}</ol><p><b>سؤالان مفتوحان (اختياريان):</b> أمر واحد ينبغي أن نحافظ عليه في الفصل القادم… / أمر واحد ينبغي أن نغيّره في الفصل القادم…</p>`],['النتائج',`<div class="stat"><span class="big">66٪</span><span>معدل الاستجابة: <b>21</b> عضوة من أصل <b>32</b> موظفة.</span></div><div class="bars">${NOUF.map(([a,v])=>`<div class="r ${v<2.9?'low':''}"><span>${a}</span><div class="t"><i style="width:${v/4*100}%"></i></div><b>${v.toFixed(1)}</b></div>`).join('')}</div><p class="tiny">متوسط الدرجة من 4. البندان الأدنى مظللان بلون مختلف.</p>`+qt('يتحسن التواصل، لكن التغييرات تصل أحيانًا في وقت متأخر، مما يجعل التخطيط أكثر صعوبة.','تعليق من الاستبانة')+qt('يوجد دعم جيد بين الزملاء، إلا أن الأشخاص أنفسهم غالبًا ما تُسند إليهم مهام إضافية قرب أسابيع الاختبارات.','تعليق من الاستبانة')],['إجراءات نوف','<ol class="steps"><li><b>نشرة الخميس</b><span>نشرة من صفحة واحدة كل يوم خميس تتضمن الفعاليات القادمة، والمهام المرتبطة بأسابيع الاختبارات، والمواعيد النهائية، وأي تغييرات غير متوقعة؛ مع تجنب التغييرات خلال خمسة أيام عمل إلا عند الضرورة وتوضيح المبررات.</span></li><li><b>توزيع عادل في فترات الضغط</b><span>مراجعة آلية توزيع المسؤوليات في فترات مثل الاختبارات لضمان توزيع عادل للمهام.</span></li><li><b>مراجعة أساليب التواصل</b><span>طلبت من وكيلات المدرسة مراجعة أساليب التواصل وتقديم تقرير بالتغييرات المقترحة قبل نهاية الشهر.</span></li><li><b>قياس الأثر بعد ستة أسابيع</b><span>استطلاع آراء أعضاء الهيئة التعليمية حول التغييرات، ومشاركتهم بوضوح بما تغيّر وما لم يتغيّر.</span></li></ol>'],['الأسئلة',`<ol class="steps">${['كيف يسهم نهج نوف في تطوير رفاه أعضاء الهيئة التعليمية؟','هل توجد تعديلات يمكن إدخالها على هذا النهج؟','ما الأولويات التي ستحددها؟ وما الإجراءات التي قد تتخذها؟ وكيف ستقيس الأثر؟','كيف يمكن لنوف زيادة معدل الاستجابة في الاستبانة القادمة؟','ما إجراءات المتابعة الأخرى التي قد تعكس التزامها بالاستماع إلى أعضاء الهيئة التعليمية؟'].map(x=>`<li><b>${x}</b></li>`).join('')}</ol>`]]),
+st:['وضّح أن عليهم تخصيص 30 دقيقة لقراءة دراسة الحالة وتدوين ملاحظاتهم والإجابة عن الأسئلة الخمسة.','بعد ذلك يخصص المشاركون 15 دقيقة لمناقشة استجاباتهم.'],
+say:['«ما الأسئلة المناسبة لاستبانة في سياقك المدرسي؟ ما الذي تريد معرفته؟»','«ما العبارة الافتتاحية التي يمكن استخدامها لإطلاق الاستبانة؟»'],
+tip:['احرص على أن ينجز المشاركون النشاط فرديًا في حقيبة المتدرب قبل مناقشة إجاباتهم، وشجّعهم على الرجوع إلى البحوث التي استُعرضت في الجلسة.']},
+{n:'1-4-2',t:'ختام اليوم التدريبي الأول',ty:'فردي',md:'بتيسير من المدرب',m:15,sl:'الشريحة 37',hw:'تأملات كتابية وملاحظات لاصقة',g:'يتأمل ما تعلّمه خلال اليوم التدريبي.',
+say:['«هل تغيّر تفكيرك حول أي موضوع؟»','«هل قررت أن تفعل شيئًا بطريقة مختلفة؟»','«هل لديك أي أسئلة إضافية؟»'],
+st:['اطلب من المتدربين التأمل في كل سؤال من الأسئلة الثلاثة.','اطلب تدوين أبرز أفكارهم على أوراق لاصقة، وتثبيتها على اللوحة، وتجميعها في محاور رئيسة، ثم لخّص ما ظهر من تعلّم واحتفِ به.'],
+x:W('board','لوحة ختام اليوم','clip'),
+tip:['احرص على تدوين أي أسئلة أو مفاهيم غير دقيقة تظهر أثناء النشاط لمعالجتها في جلسة اليوم التالي.']}
+]}
+],
+/* ---------- اليوم الثاني ---------- */
+[
+{t:'الرؤية البحثية الثالثة: إشراك الأسر',k:'تعريف إشراك الأسر عالي الجودة، وتحسين أنشطته، والتأمل في نقاط القوة وجوانب التطوير',i:'house',
+goals:['تحديد الفهم الحالي للشراكة الفعّالة بين الأسرة والمدرسة.','تحليل ومقارنة الرؤى البحثية حول إشراك الأسر بالسياق المدرسي.','تفسير سبب كون الشراكة الأسرية المرتبطة بالتعلّم أكثر فاعلية.','التأمل في ممارسات إشراك الأسر عالي الجودة.','تحديد نقاط القوة والجوانب التي تحتاج إلى تطوير ضمن السياق المدرسي.'],
+acts:[
+{n:'2-1-1',t:'تعريف مفهوم إشراك الأسر',ty:'جماعي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 41',hw:'فكّر وشارك',g:'تحديد الفهم الحالي للشراكة الفعّالة بين الأسرة والمدرسة.',
+st:['اطلب من المتدربين تعريف إشراك الأسر في مدارسهم، والتفكير في الشكل الأمثل لهذا الإشراك.','يخصصون بضع دقائق للتفكير في سياقاتهم قبل المشاركة في نقاش جماعي ميسّر.'],
+say:['«كيف تعرّف إشراك الأسر في مدرستك؟ وكيف يبدو في أفضل صوره؟»'],
+tip:['استخلص المحاور الرئيسة، واستخدم التغذية الراجعة لتقدير مدى فهم المتدربين الحالي لمفهوم إشراك الأسر الفعّال.']},
+{n:'2-1-2',t:'تعريفات إشراك الأسر عالي الجودة: اتفق، وأضف، وتحدَّ',ty:'جماعي',md:'بتيسير من المدرب',m:15,sl:'الشريحة 42',hw:'مناقشة جماعية',g:'تحليل ومقارنة الرؤى البحثية حول إشراك الأسر بالسياق المدرسي.',
+x:`<p class="sec">${ic('book')}الشكل 9: رؤى بحثية من مناطق وسياقات مختلفة (اقلب البطاقة)</p>`+flips([['book','Goodall, 2017','مشاركة الأسر في تعلّم أبنائهم لها أثر أكبر في التحصيل الدراسي من جودة المدرسة نفسها.'],['chart','EEF, 2021','ترتبط مشاركة الأسر في تعلّم أبنائهم بمخرجات إيجابية لدى الطلاب في جميع المراحل العمرية.'],['scale','Peng et al., 2024','قد تؤدي المبالغة في مشاركة أولياء الأمور في الواجبات المنزلية لأبنائهم إلى خفض مستوى الكفاءة الذاتية لديهم، من خلال الحد من فرص التعلّم الذاتي.'],['heart','Li et al., 2024','قد تؤدي المستويات العالية من تدخل الأسر وإشرافها على التعلّم إلى مشاعر مثل القلق والتوتر.'],['flag','AlFahal, 2026','يرتبط إشراك الأسر عالي الجودة بقيادة المدرسة بدرجة أكبر من ارتباطه باستعداد الأسر للمشاركة.']]),
+st:['وضّح أن هناك طرقًا متعددة للتفكير في إشراك الأسر، وأن البحوث المعروضة تمثل مناطق وسياقات مختلفة.','اطلب مناقشة كل تعريف داخل المجموعات والإجابة عن الأسئلة الثلاثة.','اطلب من ممثل عن كل مجموعة تقديم تغذية راجعة حول ما توصلت إليه.'],
+say:['«أي التعريفات يتوافق أكثر مع فهمكم الحالي لإشراك أولياء الأمور في سياق مدرستكم؟ ولماذا؟»','«أي التعريفات ترون ضرورة تحدّيها أو مناقشتها؟ ولماذا؟»','«هل ترغبون في إضافة تعريف آخر؟ ما هو؟ ولماذا؟»'],
+tip:['شجّع المتدربين على توضيح أسباب اختياراتهم، واطرح أسئلة تعمّق فهمهم.']},
+{n:'2-1-3',t:'سياقك المدرسي الحالي: نشاط المتصل',ty:'جماعي',md:'بتيسير من المدرب',m:5,sl:'الشريحة 43',hw:'مناقشة جماعية',g:'يعبّر بوضوح عن واقع ممارساته الحالية.',
+x:W('cont1','خط الاستمرارية (الشكل 10): أين تقف مدرستك؟','scale'),
+st:['اطلب من المتدربين التحرك في القاعة لتحديد موقعهم على خط الاستمرارية وفق مستوى إشراك الأسر الحالي في مدارسهم.'],
+say:['«لماذا اخترت هذا الموقع على خط الاستمرارية؟»']},
+{n:'2-1-4',t:'رؤية بحثية: إشراك الأسر في التعلّم',ty:'فردي ثم جماعي',md:'بتيسير من المدرب',m:15,sl:'الشرائح 44–45',hw:'قراءة فردية ومناقشة جماعية',g:'يفسر سبب كون الشراكة الأسرية المرتبطة بالتعلّم أكثر فاعلية.',
+x:`<p class="sec">${ic('chart')}الشكل 11: إشراك الأسر في التعلّم (EEF, 2021)</p><div class="card fill"><h4>الأدلة البحثية</h4><p>يرتبط إشراك الأسر في التعلّم وجودة بيئة التعلّم المنزلية بتحسن المخرجات الأكاديمية في جميع المراحل العمرية.</p></div>`+cards([['target','التوقعات العالية','دعم التوقعات الأكاديمية العالية لأبنائهم.'],['chat','التواصل','تطوير التواصل والمحافظة عليه بشأن أنشطة المدرسة والواجبات المدرسية.'],['book','عادات القراءة','تعزيز تطوير عادات القراءة لدى الطلاب.']])+note('ومع ذلك…','قد يكون التنفيذ بفاعلية أمرًا صعبًا، ولا سيما بسبب المتطلبات الواقعة على وقت الأسر؛ لذا تحتاج المدارس إلى التخطيط بعناية لكيفية دعم الأسر ومتابعة العمل معها.')+qt('هناك فرق بين التواصل مع الأسر (وهو إجراء يتعلق بطبيعة العلاقة بين المدرسة والأسرة) وبين إشراك الأسر في تعلّم أبنائهم، وهو ما يحدث غالبًا خارج المدرسة، ويُعد عاملًا أكثر تأثيرًا في تحسين التحصيل الدراسي.','الشكل 12 · Goodall, 2017, p. 79')+chain(['التواصل مع الأسر<br><small>علاقة المدرسة بالأسرة</small>','إشراك الأسر في التعلّم<br><small>الأكثر تأثيرًا في التحصيل</small>']),
+st:['اعرض النتائج البحثية، واطلب من المتدربين قراءة الشريحة.','يسّر نقاشًا جماعيًا حول أثر اختلاف السياق.','انتقل إلى عرض نتائج دراسة Goodall، واطلب تحديد المفاهيم الرئيسة التي تتضمنها، ثم مداخلات موجزة حولها.'],
+say:['«كيف يؤثر اختلاف السياق بين إنجلترا، حيث أُجري هذا البحث، والمملكة العربية السعودية في إمكانية تطبيقه في سياقك المدرسي؟»','«إلى أي مدى ترون أن تطبيق هذه الفكرة ممكن في سياقاتكم المدرسية؟»']},
+{n:'2-1-5',t:'مراجعة الممارسة الحالية: نشاط المتصل',ty:'جماعي',md:'بتيسير من المدرب',m:5,sl:'الشريحة 46',hw:'مناقشة جماعية',g:'إعادة توضيح الموقف الحالي.',
+x:W('cont2','خط الاستمرارية (الشكل 13): إشراك الأسر في تعلّم الأبناء','scale'),
+st:['كرّر نشاط خط الاستمرارية، واطلب من المتدربين تحديد موقعهم الآن بعد أن أصبح المقصود هو إشراك الأسر في التعلّم.','استقصِ آراء من غيّروا مواقعهم، واطلب منهم توضيح أسباب اختيارهم.'],
+say:['«ما الذي جعلك تغيّر موقعك على الخط؟»']},
+{n:'2-1-6',t:'سيناريوهات إشراك الأسر',ty:'جماعي',md:'بتيسير من المدرب',m:20,sl:'الشريحة 47',hw:'مناقشة جماعية',g:'التأمل في ممارسات إشراك الأسر عالي الجودة.',
+x:`<p class="sec">${ic('q')}الشكل 14: هل هو إشراك اجتماعي فقط أم إشراك في التعلّم؟ (اقلب لترى إرشادات الميسّر)</p>`+flips([['people','السيناريو (أ)','<b>بصفتك مديرًا للمدرسة، تعقد لقاءً صباحيًا منتظمًا مع الأسر، ويحظى بحضور جيد دائمًا، لكن النقاشات تتركز غالبًا على قضايا ساحة المدرسة والفعاليات المحتملة.</b><br><br>رغم الحضور والتفاعل الاجتماعي الجيد، فمن المرجح ألا يعزز فهم الأسر لما يتعلمه الأبناء أو كيفية دعمهم. يمكن تحسينه بـ: فقرة تعليمية قصيرة لمدة خمس دقائق مثل «كيف نُدرّس… هذا الأسبوع؟»، واستراتيجية منزلية بسيطة كسؤال موجّه للقراءة المشتركة، ودعوة الأسر لتجربة نشاط قصير مشابه لما سيقوم به أبناؤهم.'],['chat','السيناريو (ب)','<b>تتأكد من إرسال رسائل نصية أسبوعية لتذكير الأسر بمواعيد تسليم الواجبات. يتحسن معدل التسليم، لكن الأسر لا تزال غير متأكدة من كيفية المساعدة، خاصة في الرياضيات.</b><br><br>مثال جيد على التواصل العملي لكنه لا يركز كاملًا على دعم التعلّم. يمكن تحسينه بـ: مقطع فيديو قصير لا يتجاوز ثلاثين ثانية من معلم الصف يوضح الطريقة التعليمية، وإتاحة لقاءات اختيارية قصيرة للأسر الراغبة في دعم إضافي.'],['book','السيناريو (ج)','<b>تشرف على ورش قراءة عالية الجودة تتضمن نمذجة ومصادر للاستخدام المنزلي. تبدي الأسر الحاضرة انطباعات إيجابية جدًا، لكن مجموعة صغيرة فقط تحضر بانتظام.</b><br><br>مثال واضح على إشراك مرتكز على التعلّم، لكن نطاق الوصول محدود. يمكن دعمه بـ: دعوات حساسة ومقصودة بالتواصل الشخصي أو المكالمات، وأوقات مختلفة أو نسخ إلكترونية من الورش، والاستفادة من سفراء من الأسر لتشجيع الحضور.'],['bulb','السيناريو (د)','<b>تُدعى الأسر للاحتفاء بمشروعات العلوم الخاصة بأبنائها ويستمتعون بذلك، ثم تشعر بعض الأسر بوضوح أكبر حول دعم التفكير العلمي في المنزل.</b><br><br>إشراك إيجابي جدًا في التعلّم لكنه يفتقر إلى الأثر المستمر. يمكن تحسينه بـ: ورشة مصغّرة في ختام كل جلسة تدعم المفاهيم العلمية، وورقة من صفحة واحدة بأفكار بسيطة بأدوات منزلية، ومطالبة الطلاب بتعليم أسرهم استراتيجية واحدة.']],'g2')+tmr([['نقاش السيناريوهات في مجموعات صغيرة',15],['عرض الاستجابات والأفكار',5]]),
+st:['يخصص المتدربون 15 دقيقة لمناقشة السيناريوهات في مجموعات صغيرة: هل الإشراك اجتماعي فقط أم يمثل إشراكًا للأسر في التعلّم؟','تنظر كل مجموعة في كل سيناريو وتناقش كيف يمكن جعله أكثر ارتباطًا بتعلّم الأبناء.','يُخصص نقاش جماعي في آخر 5 دقائق لعرض الاستجابات والأفكار.'],
+tip:['تنقّل بين المجموعات لتحديد مستوى الفهم وعمقه. وإرشادات ظهر البطاقات للاسترشاد لا الحصر، ووفق احتياجات المجموعة.','لا يُعد تقديم هذه الإرشادات ضروريًا إذا أظهرت المجموعات فهمًا قويًا، لكنها قد تساعد المجموعات غير الواثقة تمامًا من الاستراتيجيات الممكنة في سياقاتها.']},
+{n:'2-1-7',t:'الخطوات التالية',ty:'فردي',md:'تأمل فردي',m:15,sl:'الشريحة 48',hw:'تأمل فردي',g:'تحديد نقاط القوة والجوانب التي تحتاج إلى تطوير ضمن السياقات المدرسية.',
+st:['وضّح أن المطلوب هو إكمال مهمة تأمل كتابية.'],
+tip:['تأكّد من التزام المتدربين بالعمل بصمت وبصورة فردية.']}
+]},
+{t:'الرؤية البحثية الرابعة: التواصل الفعّال والميسّر مع الأسر',k:'التواصل الحالي، وخصائص التواصل الفعّال، ومراجعة الممارسات، ودراسات حالة',i:'chat',
+goals:['تحديد أساليب التواصل الفعّال مع الأسر.','تحديد خصائص التواصل الفعّال مع الأسر ودوره في دعم تعلّم الطلاب.','تحديد جوانب القوة والضعف في الثقة العلائقية داخل السياق المدرسي.','التأمل في خصائص التواصل عالي الجودة مع الأسر.','التأمل في دراسات حالة تمثل نماذج للتواصل الفعّال مع الأسر.'],
+acts:[
+{n:'2-2-1',t:'التواصل الحالي: عصف ذهني',ty:'جماعي',md:'بتيسير من المدرب',m:15,sl:'—',hw:'العمل ضمن مجموعات بأوراق ملاحظات لاصقة',g:'تحديد أساليب التواصل الفعّال مع الأسر.',
+say:['«دوّنوا جميع الطرق التي تتواصلون بها حاليًا مع الأسر.»','«ما مدى تكرار استخدام كل نوع من هذه الأنواع؟»','«هل يكون استخدام قنوات تواصل أكثر أو أقل ممارسةً أكثر فاعلية؟»'],
+x:W('board','لوحة قنوات التواصل','clip'),
+st:['امنح المتدربين وقتًا للعصف الذهني، ثم اطلب منهم مشاركة ما توصلوا إليه.','استخلص قائمة بجميع الطرق التي تتواصل بها المدارس مع الأسر، ولا سيما المختلفة عن المنصات المعتادة.','اطلب التفكير في عدد القنوات الأمثل.'],
+tip:['تنقّل بين المجموعات واطرح أسئلة تعمّق التفكير وتعزز التحليل النقدي، ثم لخّص أبرز الأفكار ويسّر نقاشًا جماعيًا حولها.']},
+{n:'2-2-2',t:'رؤية بحثية: التواصل الفعّال',ty:'فردي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 52',hw:'الاستماع وتدوين الملاحظات',g:'يحدد خصائص التواصل الفعّال مع الأسر ودوره في دعم تعلّم الطلاب.',
+x:`<p class="sec">${ic('mega')}الشكل 15: التواصل مع الأسر (EEF, 2021؛ Proff et al., 2025)</p>`+cards([['target','مخصص ومرتبط بالتعلّم','تزداد فاعلية التواصل عندما يكون مخصصًا، ومرتبطًا بتعلّم الأبناء، ومصاغًا بطريقة إيجابية.'],['seed','مناسب للمرحلة','ينبغي تكييف الرسائل وفق المرحلة العمرية للمتعلمين.'],['clip','مخطط ومُراجع','ينبغي التخطيط للتواصل بصورة استراتيجية، ومراجعته بانتظام.'],['cycle','ثنائي الاتجاه','تبادل المعلومات في الاتجاهين، مع سؤال الأسر عما يجدونه مفيدًا لدعم تعلّم أبنائهم.']])+tabs([['رياض الأطفال والابتدائية','<p>التركيز بدرجة أكبر على الأنشطة التي يمكن أن يشارك فيها الأسر مع أطفالهم، مثل تقديم نصائح عملية أو أمثلة على أنشطة وألعاب تعليمية.</p>'],['المرحلة الثانوية','<p>تشير الأدلة بقوة أكبر إلى أهمية مشاركة المعلومات المرتبطة بتقدم الطلاب، مثل إنجاز الواجبات والدرجات، والأنشطة القادمة كالاختبارات والتقويمات.</p>']])+`<div class="card fill"><div class="stat"><span class="big">72٪</span><span>من أسر الطلاب ذوي معدلات الغياب الأعلى من المتوسط لم يكونوا يعلمون أن أبناءهم تغيبوا أكثر من زملائهم. وعندما أُبلغوا بإجمالي الغياب بذلوا جهودًا إضافية لتحسين الانتظام (دراسة EEF).</span></div></div><p class="sec">${ic('check')}ما تحتاج إليه المدارس</p>`+ul(['تطوير خطة استراتيجية واضحة تحدد ما تسعى إلى تحقيقه من الشراكة مع الأسر في التعلّم.','مراجعة الممارسات الحالية لتحديد ما يعمل بفاعلية وما لا يعمل.','الاستماع إلى الأسر الأقل مشاركة لمعرفة ما قد يكون مفيدًا لها.','التوقف عن تنفيذ الأنشطة التي لا تتضمن فوائد واضحة.']),
+st:['وضّح أن تطوير التواصل مع الأسر بشأن الأنشطة والأعمال الدراسية حُدد مجالًا رئيسًا لدعم الشراكة (EEF, 2021)، وأكدته دراسة Proff وآخرين (2025) حول التواصل بعد جائحة كورونا في مدارس الإمارات.','أكّد أن التواصل المصمم بعناية يمكن أن يحسّن التحصيل والحضور في جميع المراحل، ويؤثر إيجابيًا في معتقدات الأسر وكفاءتها الذاتية الوالدية.','نبّه إلى أن التعليمات أو الأنشطة المعقدة التي تتطلب جهدًا أكبر من ولي الأمر أقل احتمالًا لتحقيق الأثر؛ والأهم تحديد ما يحتاج إليه مجتمع الأسر بدقة والتشاور معه.','معظم المدارس لا تمتلك حاليًا خطة واضحة لرصد أثر الشراكة الأسرية، وهذا تحديدًا ما تحتاج إليه.'],
+say:['«ما الجانب المألوف لديك مسبقًا مما طُرح؟ وما الجانب الجديد عليك؟»']},
+{n:'2-2-3',t:'مراجعة الممارسات الحالية',ty:'فردي',md:'تأمل فردي',m:20,sl:'الشريحة 53',hw:'مراجعة وتحليل',g:'تحديد جوانب القوة والضعف في الثقة العلائقية داخل السياق المدرسي.',
+st:['اطلب من المتدربين استخدام أداة المراجعة لتحديد جوانب القوة في ممارساتهم الحالية، والجوانب التي تحتاج إلى تفكير أعمق.','يكمل المتدربون الأداة باستقلالية، مع تقديم أدلة تدعم اختياراتهم.','بعد الانتهاء، يتحركون داخل القاعة لمشاركة أقرانهم ما يؤدونه جيدًا وما يرغبون في تطويره في التواصل مع الأسر.'],
+tip:['تنقّل بين المجموعات، وفي النهاية اطلب من متدرب أو اثنين تلخيص الجوانب المشتركة ونقاط الاختلاف.']},
+{n:'2-2-4',t:'دراسات الحالة',ty:'جماعي',md:'بتيسير من المدرب',m:25,sl:'الشريحة 54',hw:'مناقشة جماعية',g:'التأمل في خصائص التواصل عالي الجودة مع الأسر.',
+x:tabs([['(1) الأستاذ أحمد','<p>مدرسة تضم 230 طالبًا، نحو 4٪ منهم من أسر تعيش ظروفًا اقتصادية صعبة. أظهرت المشاورات مع الأسر والتغذية الراجعة من الهيئة التعليمية ومراجعة الشكاوى أن التواصل كان تحديًا، وتصعّدت بعض القضايا إلى إدارة التعليم. استنتج الأستاذ أحمد أن المدرسة تفتقر إلى نظام متماسك وسياسات واضحة للتواصل.</p><p><b>ما الذي فعله؟</b> وضع مع أحد المشرفين نظامًا للاستجابة للشكاوى المصعّدة يهدف إلى تجنب تدهور العلاقات، ويتضمن:</p>'+ul(['وصفًا للحادثة أو المشكلة.','توضيحًا لكيفية التعامل معها في البداية.','المشورة والاتفاق على المحافظة على العلاقات أثناء النظر في الشكوى.','إبداء التعاطف مع مخاوف فرد الأسرة.','وصفًا لإجراءات ضمان الجودة ذات الصلة.','إطارًا زمنيًا واضحًا للرد.'])+'<p><b>النتيجة:</b> انخفضت الشكاوى المصعّدة بصورة ملحوظة، وأكدت الاستبانات رضا الأسر عن طريقة تواصل المدرسة.</p>'],['(2) الأستاذة عائشة','<p>أدركت حاجة مدرستها إلى تحسين قنوات التواصل، ووجدت الأسر متحمسة لوسائل جديدة؛ فاعتمدت تطبيقًا رقميًا يتيح تواصلًا مباشرًا وثنائي الاتجاه وخاصًا مع كل أسرة، تستخدمه المدرسة من أجل:</p>'+ul(['إبلاغ الأسر بالفعاليات والأعمال التعليمية داخل الصفوف وعلى مستوى المدرسة.','الاحتفاء بالنجاحات والإنجازات.','مشاركة أعمال الطلاب.','إرشاد الأسر إلى دعم أبنائهم في الجوانب الفردية التي تحتاج إلى تطوير.','الإبلاغ بالتغييرات والمستجدات.','إتاحة طرح الاستفسارات والمخاوف.','دعوة الأسر إلى التغذية الراجعة حول السياسات (السلوك، مكافحة التنمر، الزي المدرسي).'])+'<p><b>النتيجة:</b> خفّضت المدرسة اعتمادها على القنوات الأخرى، وأصبحت جميع الأسر تستخدم التطبيق (أعلى بكثير من استخدام منصة X وحدها)، وتراجع المدرسة تحليلات من يتلقى الرسائل، وتمنع استخدامه بعد السادسة مساءً، وتطوّر سياسة للاستخدام المقبول.</p>'],['(3) الأستاذ ناصر','<p>مدرسة ثانوية تضم 1030 طالبًا، نحو 40٪ منهم من أسر تواجه صعوبات اقتصادية. لاحظت المدرسة صعوبة الأسر في دعم أبنائها في فترة الاختبارات، فصممت أمسية حول مهارات الاستذكار للأسر والطلاب، حصلت فيها الأسر على إرشادات حول:</p>'+ul(['دعم الرفاه والتخفيف من التوتر.','تقديم التشجيع والحوافز.','المحافظة على اتجاه إيجابي.','إدارة الوقت بصورة مناسبة وفعّالة.','توفير روتين منزلي داعم للتعلّم.'])+'<p>كان الحضور منخفضًا في العام الأول مع أثر إيجابي على الحاضرين؛ فراجعت المدرسة استراتيجيتها: موعد أبكر في العام، وترويج داخل المدرسة وعبر التواصل الاجتماعي، ورسائل نصية، ولقاءات فردية مع الطلاب المستهدفين.</p><p><b>النتيجة:</b> ارتفع الحضور، وأفاد الطلاب والأسر بثقة أعلى قبيل الاختبارات، وارتفع أداء المدرسة في تقويمات نهاية العام بخمس نقاط مئوية.</p>']]),
+st:['اطلب من المتدربين قراءة دراسات الحالة، ثم تحديد الممارسات القوية فيها والتفكير في كيفية نقلها إلى سياقاتهم.','خصص خمس دقائق في نهاية النشاط لعرض أبرز الدروس والنقاط التي توصلت إليها المجموعات.'],
+say:['«ما جوانب أداة المراجعة التي تتناولها دراسات الحالة؟»','«ما الذي يمكنكم تعلّمه وتطبيقه في ممارساتكم؟»']},
+{n:'2-2-5',t:'الخطوات التالية: فكّر وشارك',ty:'جماعي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 55',hw:'تأملات كتابية ومناقشة ثنائية',g:'التأمل في الواقع الحالي في السياقات المدرسية وتحديد الخطوات التالية.',
+x:tmr([['إجابة فردية عن المحفزات',5],['نقاش مع الزميل (الصديق الناقد)',5]]),
+st:['يستفيد المتدربون من توصيات البحوث ودراسات الحالة وأفكار أقرانهم لتحديد خطواتهم التالية المناسبة لسياقاتهم.','يخصص كل متدرب خمس دقائق للإجابة فرديًا عن المحفزات، قبل مناقشة أسباب اختياره لإجراءات محددة مع زميله.','يؤدي الشركاء دور «الصديق الناقد» بطرح أسئلة تكشف جوانب غير ظاهرة أو لم تؤخذ في الحسبان.','شجّع المتدربين على تقويم ممارساتهم نقديًا بدل الاكتفاء بتحديد الخطوات التالية.']}
+]},
+{t:'من النظرية إلى التطبيق: توظيف التغذية الراجعة من الأسر لدعم التعلّم',k:'التقويم البعدي من خلال دراسة حالة وخطة عمل',i:'clip',
+goals:['تطبيق المفاهيم النظرية حول إشراك الأسر والتواصل الفعّال على موقف تطبيقي لدعم التعلّم.'],
+acts:[
+{n:'2-3-1 (أ)',t:'التقويم البعدي: دراسة حالة الأستاذ فهد',ty:'جماعي',md:'التقويم البعدي',m:30,sl:'الشرائح 58–59',hw:'القراءة والنقاش الجماعي',g:'تطبيق ما تعلّمه من مفاهيم نظرية على الممارسة العملية.',
+x:`<div class="card"><h4>${ic('doc')} مدرسة النهضة في جدة</h4><p>أثناء مراجعة بيانات التقويم في منتصف العام، تبيّن للأستاذ فهد القحطاني أن الطلاب الذكور يقعون ضمن الربع الأدنى في بيانات التقويم الوطني للقراءة، وأن عددًا ملحوظًا منهم يواجه صعوبات في الكتابة المطوّلة وفهم المقروء باللغتين العربية والإنجليزية.</p><p>وبالتعاون مع معلمي اللغتين، تبيّن ضعف إقبال كثير من الطلاب على القراءة من أجل المتعة؛ ففي فترات القراءة يختار عدد منهم عدم القراءة، وسجلات المكتبة تُظهر استعارة أقل من المتوقع لهذه الفئة العمرية.</p><p>تساءل: هل المشكلة في كتب المكتبة، أم في نصوص المنهج؟ أم أن الطلاب يستمتعون بالقراءة في المنزل أكثر؟ ويعتقد أن زيادة القراءة من أجل المتعة ستحسّن الكتابة والتفاعل مع المنهج بثقة؛ لكنه يدرك أنه يحتاج قبل أي قرار إلى <span class="hl">قاعدة أدلة قوية وعملية مناسبة لجمع البيانات</span>.</p></div><details class="ref"><summary>عناصر الاستجابة الجيدة (اكشفها بعد النقاش)</summary>`+ul(['إدراك أهمية الاعتماد على بيانات من المدرسة ومن الأسر معًا، وعدم الاعتماد على مصدر واحد.','إجراءات مرتبطة بالأسر تتضمن جمع بيانات، مثل مجموعة تركيز أو استبانة للأسر حول مقدار القراءة في المنزل ومدى استمتاع الطلاب بها.','إجراءات مرتبطة بالمدرسة، مثل استبانة لتصورات الطلاب حول القراءة، أو مراجعة بيانات الاستعارة، أو مراجعة المنهج وما يتيحه من فرص لتعزيز القراءة من أجل المتعة ونمذجتها.'])+'</details>',
+st:['وضّح أنهم سيقرؤون دراسة الحالة أولًا، ثم يعملون في مجموعات لمناقشة الخطوات التالية المناسبة.','عندما تقترب المناقشات من نهايتها، يسّر نقاشًا جماعيًا مختصرًا.','بعد التغذية الراجعة، شارك عناصر الاستجابة الجيدة مع إبراز ما لم يظهر في النقاش.'],
+tip:['شجّع المتدربين على العودة إلى البحوث التي تم تناولها وربط ما تعلّموه بها.']},
+{n:'2-3-1 (ب)',t:'التقويم البعدي: خطة العمل',ty:'فردي',md:'التقويم البعدي',m:30,sl:'الشريحة 59',hw:'تمرين كتابي',g:'تطبيق ما تعلّمه من مفاهيم نظرية على الممارسة العملية.',
+x:`<p class="sec">${ic('bulb')}الشكل 16: المحفّز الإضافي</p>`+chain(['يحدد الأستاذ القحطاني أن الأسر ملتزمة بدعم تعليم أبنائها','لكنه يكتشف أن معظم الدعم في المنزل ينصبّ على الرياضيات والعلوم','كيف يمكن أن يوجّه ذلك خطواتك التالية؟'])+`<p>أنشئ خطة عمل تتضمن: الإجراءات والمسؤوليات والجداول الزمنية؛ وأساليب التواصل مع الأسر وأوجه الدعم؛ ومراعاة الأعباء الإضافية على أعضاء الهيئة التعليمية. <b>وينبغي أن تستند الاستجابة إلى الأدلة البحثية وإلى سياق المدرسة.</b></p>`+W('plan','نموذج خطة عمل قابل للتعبئة (للعرض والنمذجة)','clip'),
+st:['شارك المتدربين المحفزات الإضافية، واطلب منهم الإجابة فرديًا.','يعدّ المتدربون خطة عمل تتضمن: الإجراءات والمسؤوليات والجداول الزمنية، والتواصل مع الأسر وتقديم الدعم لها، ومراعاة عبء العمل الإضافي على أعضاء الهيئة التعليمية.','شجّعهم على الاستناد إلى البحوث وسياق مدارسهم.','خصص 10 دقائق في نهاية الجلسة لنقاش جماعي حول الاستجابات.']}
+]},
+{t:'استقصاء الممارس',k:'أثر الاستقصاء المهني، ودعم المرحلة التالية، وأدلة الأثر، والاستعداد للعروض',i:'search',
+goals:['تحديد أثر الاستقصاء المهني في الممارسة.','تحديد كيفية توظيف الاستقصاء المهني لدعم المرحلة التالية من التعلّم المهني والتحسين المدرسي.','تحديد أدلة أثر الاستقصاء المهني في الممارسة ومخرجات التعلّم.','يعدّ المتدربون عرضًا يوضح أثر الاستقصاء المهني، والأدلة الداعمة له، والخطوات التالية.'],
+acts:[
+{n:'2-4-1',t:'أثر الاستقصاء المهني الممارس',ty:'فردي',md:'بتيسير من المدرب',m:10,sl:'الشرائح 61–62',hw:'الاستماع وتدوين الملاحظات',g:'يحدد أثر الاستقصاء المهني في تطوير الممارسة.',
+x:qt('يشجع البحث القائم على الممارسة المهنية الأفراد على فهم خبراتهم الخاصة وإضفاء المعنى عليها، وتحدي الافتراضات التي كانوا يتبنونها سابقًا، كما يدعم التطوير الإبداعي للمعرفة. وتشمل الفوائد الشخصية الإضافية زيادة الثقة بالنفس، وتعزيز الاستعداد لممارسة الحكم المهني، وتحسين القدرة على توظيف الأدلة البحثية.','Coleman, 2007')+`<p class="sec">${ic('cycle')}الشكل 17: دورة الاستقصاء المهني الممارس (مقتبس من Coleman, 2007)</p>`+ring([['تحديد المجال المراد استقصاؤه'],['صياغة سؤال للاستقصاء'],['جمع البيانات للإجابة عن السؤال'],['تحليل البيانات'],['التأمل واتخاذ قرار بشأن الخطوات التالية','مشاركة ما تم تعلّمه، وتوظيف المعرفة، وترسيخ الممارسات الجديدة، وطرح أسئلة جديدة.']],['الاستقصاء','المهني الممارس']),
+st:['ذكّر المتدربين بالعناصر الرئيسة التي يقوم عليها استقصاء الممارس.'],
+tip:['وضّح أن هذا الوقت مخصص لمساعدتهم على الاستعداد لتقديم عروضهم، واستقبل أي أسئلة تحتاج إلى توضيح.']},
+{n:'2-4-2',t:'دعم المرحلة التالية',ty:'فردي',md:'بتيسير من المدرب',m:5,sl:'الشريحة 63',hw:'الاستماع وتدوين الملاحظات',g:'تحديد كيفية توظيف الاستقصاء المهني لدعم المرحلة التالية من التعلّم المهني.',
+x:chain(['استقصاء القائد','معرفة جديدة','تطوير ممارسات الآخرين داخل المدرسة','أثر يمتد إلى جميع الطلاب']),
+st:['وضّح أن توبي غريني (Toby Greany) من معهد التعليم بجامعة UCL، وبرونوين ماكسويل (Bronwen Maxwell) من جامعة Sheffield Hallam نشرا دراسة عام 2017 حول العلاقة بين استقصاء القادة والتعلّم المهني عالي الجودة للمعلمين.','التحدي الحقيقي: ضمان أن تسهم المعرفة الجديدة المكتسبة من الاستقصاء في تطوير ممارسات الآخرين على نطاق أوسع داخل المدارس، بحيث يمتد الأثر في النهاية إلى جميع الطلاب.']},
+{n:'2-4-3',t:'أدلة الأثر',ty:'فردي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 64',hw:'الاستماع وتدوين الملاحظات',g:'تحديد أدلة أثر الاستقصاء المهني في الممارسة ومخرجات التعلّم.',
+x:`<p class="sec">${ic('search')}الشكل 18: أدلة الأثر</p><div class="side2"><div class="card k1"><h4>الأثر على…</h4>${ul(['ثقافة المدرسة وسياساتها وإجراءاتها','تعلّمك الشخصي حول القيادة','ممارساتك القيادية','اتجاهات أعضاء الهيئة التعليمية وثقتهم ودافعيتهم','ممارسات أعضاء الهيئة التعليمية','سلوكيات تعلّم الطلاب'])}</div><div class="card k2"><h4>أمثلة على صياغة الأدلة…</h4>${ul(['أصبحت سياسة (…) تعكس…','يناقش القادة بصورة منتظمة…','أصبحت القيادة موزعة فيما يتعلق بـ…','تشير استبيانات أعضاء الهيئة التعليمية / مجموعات التركيز إلى أن…','تشير الملاحظات الصفية إلى أن…'])}</div></div>`,
+st:['استخدم الشكل لتوضيح أنواع الأثر التي نبحث عنها، وكيف يمكن الاستدلال عليها وتقديم أدلة تدعمها.','أكّد أنه لا يُتوقع بالضرورة في هذه المرحلة ظهور أثر مباشر في مخرجات الطلاب.'],
+tip:['يمكن للمدربين، إذا رغبوا، تقديم أمثلة من ممارساتهم حول أنواع الأدلة المستخدمة.']},
+{n:'2-4-4',t:'الاستعداد للعروض النهائية',ty:'فردي',md:'بتيسير من المدرب',m:20,sl:'الشريحة 65',hw:'تدوين الملاحظات',g:'إعداد عرض يوضح أثر الاستقصاء المهني وأدلته والخطوات التالية.',
+say:['«ما أثر استقصاء الممارس الذي نفذته؟ وكيف توصلت إلى ذلك؟»','«ما الأدلة التي تمتلكها لدعم استنتاجاتك؟ وهل يمكن أن تكون هناك تفسيرات أخرى لها؟»','«ما الخطوات التالية التي تنوي اتخاذها؟»'],
+st:['اطلب من المتدربين تخصيص 20 دقيقة للإجابة فرديًا عن الأسئلة الثلاثة.'],
+tip:['تأكّد من التزام المتدربين بإكمال هذا الجزء بصورة فردية.']},
+{n:'2-4-5',t:'العرض التقديمي بين الأقران',ty:'جماعي',md:'بتيسير من المدرب',m:30,sl:'الشريحة 65',hw:'الاستماع وتقديم التغذية الراجعة',g:'إعداد عرض يوضح أثر الاستقصاء المهني وأدلته والخطوات التالية.',
+x:tmr([['العرض',6],['أسئلة الزملاء',4]],3,['المتدرب الأول','المتدرب الثاني','المتدرب الثالث'])+`<p class="sec">${ic('q')}محفزات التغذية الراجعة للزملاء</p>`+cards([['eye','هل الأثر واضح؟'],['scale','ما مدى قوة الأدلة؟'],['search','هل توجد افتراضات غير مدعومة بالأدلة؟']]),
+st:['قسّم المتدربين إلى مجموعات ثلاثية.','يتناوب أفراد كل مجموعة على عرض الأفكار التي أعدوها في النشاط السابق.','لكل متدرب ست دقائق للعرض وما يصل إلى أربع دقائق لأسئلة الزملاء.','يرجع الزملاء إلى المحفزات الواردة في أدلة المتدربين لتقديم تغذية راجعة ذات معنى.','بعد العروض، تقدم كل مجموعة ملخصًا لأبرز ما ناقشته وتوصلت إليه.'],
+tip:['وجّه المتدربين إلى استخدام وقت التخطيط والتغذية الراجعة في تحسين عروضهم المخصصة لليوم الأخير من التدريب.']}
+]}
+]]};
+/* ================= الحقيبة 2.2 ================= */
+const QP2=[
+{q:'ما الغرض الرئيسي من تقويم الأداء في المدرسة؟',o:['التأكد من أن المعلمين يحققون جميع مستهدفاتهم.','مساعدة المعلمين على النمو المهني وتحسين ممارساتهم التعليمية.','تحديد المعلمين الذين يكون أداؤهم دون المستوى المتوقع.','التأكد من التزام المعلمين بتوقعات المدرسة.'],a:[1],
+e:'الإجابتان (أ) و(د) تعكسان توجهًا يركز على الامتثال أكثر من الغرض من تقويم الأداء. أما (ج) فتعكس مخاوف مرتبطة بالأداء يمكن أن يكشفها التقويم، لكنها لا تمثل غرضه الرئيسي.'},
+{q:'ما العامل الأهم في نظام تقويم أداء فعّال؟',o:['أن يكون المعلمون شركاء فعّالين في عملية تقويم الأداء.','أن يتبع القادة سياسة تقويم الأداء بدقة.','عقد اجتماع تقويم الأداء مرة واحدة سنويًا.','استخدام تقويم الأداء للتحقق من استيفاء المعلمين لجميع المعايير المطلوبة.'],a:[0],
+e:'(ب) السياسة توفر إطارًا منظمًا، لكن الفاعلية تتحقق بمشاركة المعلمين وحوار مهني هادف. (ج) اجتماع سنوي واحد لا يكفي؛ فالتقويم الفعّال يتطلب حوارات مستمرة. (د) المعايير المهنية مهمة، لكن التركيز على التحقق منها فقط يحوّل التقويم إلى مساءلة لا إلى نمو مهني.'},
+{q:'أيٌّ من الآتي يُعد أفضل مثال على الأدلة المفيدة لفهم ممارسة المعلم المهنية؟',o:['بيانات تقويم الطلاب.','ملاحظة صفية رسمية واحدة أُجريت لاجتماع تقويم الأداء.','مجموعة متنوعة من الملاحظات الصفية، وأعمال الطلاب، والتأملات المهنية.','تغذية راجعة غير رسمية جُمعت خلال الجولات التعليمية.'],a:[2],
+e:'(ج) الأصح لأنها تعتمد على تنوع الأدلة، ما يتيح فهمًا أعمق وأكثر توازنًا. (ب) ملاحظة واحدة تقدم صورة محدودة. (أ) بيانات الطلاب مهمة لكنها لا تكفي وحدها لأنها تتأثر بعوامل خارج الصف. (د) قد تكون مفيدة لكنها ليست دائمًا موثوقة أو متوازنة إذا لم تُجمع بطريقة منظمة.'}
+];
+const CS11=[['ينبغي أن يسهم تقويم الأداء في تحديد احتياجات التطوير المهني.',1],['ينبغي أن يكون المعلمون شركاء فعّالين في عملية تقويم الأداء.',1],['يُستخدم تقويم الأداء لاستبعاد أعضاء الهيئة التعليمية الذين لا يحققون المستوى المطلوب من الأداء.',0,'يخلط بين تقويم الأداء وإجراءات التعامل مع ضعف الأداء أو ضعف الكفاءة.'],['يساعد تقويم الأداء المعلمين على النمو المهني وتحسين ممارساتهم المهنية.',1],['يقتصر تقويم الأداء في الغالب على الأعمال الورقية.',0,'الأعمال الورقية قد تدعم العملية لكنها لا تمثل الغرض منها.'],['ينبغي أن يتسم تقويم الأداء بالعدالة والشفافية والاتساق.',1],['ينبغي أن يربط تقويم الأداء بين النمو المهني وأولويات المدرسة.',1],['يُعد تقويم الأداء حدثًا يُنفذ مرة واحدة سنويًا.',0,'التقويم الفعّال حوار مهني مستمر، لا حدث سنوي منفصل.'],['تقويم الأداء أمر ينفذه مديرو المدارس على المعلمين.',0,'تصوّر هرمي قائم على الامتثال يُمارَس فيه التقويم على المعلمين بدلًا من إشراكهم؛ أما الصعوبات الواضحة فتُعالج بإجراءات الدعم وفق السياسات المعتمدة.'],['يُستخدم تقويم الأداء لتحديد حالات تدني الأداء.',0,'قد تظهر قضايا تدني الأداء أثناء التقويم، لكن غرضه الأساس التطوير المهني وتحسين الممارسة.'],['يتمحور تقويم الأداء حول إثبات أنك أنجزت عملك.',0,'يقدّم التقويم أداة مساءلة وإثبات إنجاز بدلًا من ممارسة داعمة للنمو المهني.']];
+const PR4=['مشاركة المعلمين في عملية تقويم الأداء','بناء لغة مشتركة حول جودة الأداء','إتاحة المجال للمعلمين للتعبير عن تصوراتهم ومخاوفهم','تعزيز ثقة المعلمين في عملية تقويم الأداء'];
+const P2={id:'p2',c:'c3',code:'2.2',t:'إدارة أداء المعلمين وحوارات الأداء',full:'قيادة المنظمة: بناء بيئة عمل منتجة والشراكة المجتمعية · حقيبة المدرب 2.2 (تدريب حضوري)',
+goal:'تنمية قدرة مديري المدارس على توظيف إدارة أداء المعلمين بوصفها عملية تطويرية مستمرة، تستند إلى الأدلة والحوار المهني، لدعم تحسين الممارسة التدريسية ونواتج تعلّم الطلاب.',
+objs:['تمييز المفاهيم الرئيسة المرتبطة بإدارة الأداء، وتقويم الأداء، وتقييم المعلم.','تحليل الغرض التطويري من إدارة أداء المعلمين وتطبيقاته في الحياة المدرسية اليومية.','تقويم جودة نظام تقويم الأداء في المدرسة في ضوء مبادئ تقويم الأداء الفعّال.','استخدام مصادر متعددة من الأدلة لبناء فهم عادل ومتوازن لممارسة المعلم.','تخطيط وقيادة محادثات أداء منفتحة على التعلّم، تدعم النمو المهني وتقلل النزعة الدفاعية.','تطبيق أدوات ونماذج حوارات الأداء على سيناريوهات واقعية مرتبطة بالسياق المدرسي.'],
+comp:[['9ب','إدارة أداء المعلمين.']],
+concepts:[['cycle','إدارة الأداء','عملية مستمرة يعمل من خلالها القادة التربويون على دعم الممارسة التعليمية ومتابعتها وتحسينها، من خلال ربط أولويات المدرسة بالتعلّم المهني، والأدلة، والحوار المهني.'],['chat','تقويم الأداء','محادثة مراجعة دورية (وغالبًا سنوية) ضمن إطار إدارة الأداء، تهدف إلى التأمل في ممارسة المعلم، ودعم نموه المهني، وتوجيه القرارات القيادية.'],['scale','تقييم المعلم','عملية الحكم على الممارسات التعليمية استنادًا إلى معايير أو مقاييس متفق عليها، وعادةً ما تُستخدم لأغراض المساءلة أو اتخاذ القرارات الرسمية.'],['search','الأدلة','المعلومات المستخدمة لفهم الممارسات التعليمية من مصادر متعددة (الملاحظات الصفية، وأعمال الطلاب، والحوار المهني، والاستماع إلى رأي الطلاب، ونواتج التعلم) بهدف تكوين صورة عادلة ومتوازنة.'],['bulb','محادثة منفتحة على التعلّم','نهج منظم لإدارة محادثات الأداء يحد من النزعة الدفاعية ويعزز دقة الفهم، من خلال التعامل مع المخاوف بوصفها فرضيات قابلة للنقاش، وافتراض حسن النية، والاتفاق المشترك على الخطوات التالية.']],
+sched:[[['s',1,60],['b',15],['s',2,90],['b',30],['s',3,90],['s',4,75]],[['s',1,60],['b',15],['s',2,115],['b',30],['s',3,110],['s',4,30]]],
+refs:['Avalos, B. (2011). Teacher professional development in Teaching and Teacher Education over ten years. TATE, 27(1), 10–20.','Bean, R. (2007). The promise and potential of literacy coaching.','Davies, B. (2004). Developing the strategically focused school. School Leadership & Management, 24(1), 11–27.','Elliott, K. (2015). Teacher performance appraisal: More about performance or development? AJTE, 40(9), 102–116.','Isoré, M. (2009). Teacher evaluation: Current practices in OECD countries and a literature review. OECD.','OECD. (2013). Teachers for the 21st century: Using evaluation to improve teaching.','Robinson, V. M. J. (n.d.). Open-to-learning conversations: Background paper. The University of Auckland.','Robinson, V., Meyer, F., Le Fevre, D., & Sinnema, C. (2021). The quality of leaders’ problem-solving conversations. Leadership and Policy in Schools, 20(4), 650–671.','Ross, J. A., & Bruce, C. D. (2007). Teacher self-assessment. TATE, 23(2), 146–159.','Steckel, B. (2009). Fulfilling the promise of literacy coaches in urban schools. The Reading Teacher, 63(1), 14–23.','Wang, W. (2007). Evaluation of 2+2 alternative teacher performance appraisal program in Shanxi. TATE, 23(7), 1012–1023.','Wiliam, D. (2023). Keynote presentation. SSAT National Conference, London.','Zhang, X.-F., & Ng, H.-M. (2017). An effective model of teacher appraisal: Evidence from secondary schools in Shanghai. EMAL, 45(2), 196–218.'],
+days:[
+[
+{t:'المقدمة',k:'نظرة عامة على البرنامج، والتقويم القبلي، والغرض من تقويم الأداء',i:'flag',
+goals:['تعرّف أهداف الجلسة والغرض التطويري من تقويم الأداء ضمن إدارة الأداء.','تمييز المصطلحات الرئيسة المرتبطة بإدارة الأداء وتقويم الأداء.','تحليل الأدلة والممارسات التي تدعم تقويم أداء فعّالًا.','تأمل واقع إدارة الأداء في المدرسة وتحديد جوانب القوة ومجالات التطوير.'],
+acts:[
+{n:'1-1-1',t:'الترحيب ونظرة عامة على البرنامج',ty:'فردي',md:'بتيسير من المدرب',m:5,sl:'الشرائح 2–6',hw:'مقدمة',g:'تعرّف أهداف الجلسة والغرض التطويري من تقويم الأداء ضمن إدارة الأداء.',
+st:['<b>قبل الجلسة:</b> جهّز طاولات تستوعب 4–6 متدربين، وتأكد من الموارد، ووزّع بطاقات الأسماء.','<b>عند الوصول:</b> رحّب بالمتدربين بحرارة، ووضّح ترتيبات الجلوس، وتأكد من تسجيل الحضور.','<b>تقديم يومي التدريب:</b> ذكّر بالشراكة بين جامعة كلية لندن (UCL) والمعهد الوطني للتطوير المهني التعليمي (NIEPD)، واستعرض الأهداف، ووضّح آليات التعلّم العميق.','<b>أهداف الجلسة الأولى:</b> فهم الغرض الجوهري من تقويم الأداء ولغته، واستكشاف الفهم الحالي والخبرات السابقة.'],
+x:cards([['target','توضيح الغرض','من إدارة الأداء.'],['gear','ما تتيحه للقادة','تحديد ما تتيحه إدارة الأداء الفعّالة من ممارسات عملية.'],['eye','التأمل','في الممارسات الحالية وتحديد جوانب القوة ومجالات التطوير.']])+note('سؤال تأملي للميسّر','كيف نجحت في الجلسات السابقة في تهيئة بيئة داعمة للتعلّم العميق؟ وما الاعتبارات الإضافية التي ينبغي مراعاتها في هذه الجلسة؟'),
+tip:['سيظل العمل في مجموعات مهمًا طوال يومي التدريب؛ وقد ترغب في توزيع المتدربين بصورة مقصودة وفق المرحلة الدراسية أو مستوى الخبرة، والتخطيط لذلك مسبقًا جزء مهم من الإعداد.']},
+{n:'1-1-2',t:'الغرض من تقويم الأداء',ty:'جماعي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 7',hw:'شرح ومناقشة',g:'توضيح الغرض من تقويم الأداء ضمن منظومة إدارة الأداء.',
+x:`<div class="vs"><div class="card good fill"><h4>${ic('seed')} الغرض الأول</h4><p>مساعدة أعضاء الهيئة التعليمية على تحسين ممارساتهم.</p></div><div class="mid">+</div><div class="card good fill"><h4>${ic('clip')} الغرض الثاني</h4><p>تزويد مديري المدارس بمعلومات تدعم قراراتهم.</p></div></div>`+note('انتبه للانزياح','قد تنزاح أنظمة تقويم الأداء في كثير من المدارس تدريجيًا نحو المساءلة، فتبدو للمعلمين إجراءات ورقية أكثر من كونها أداة داعمة للنمو المهني.'),
+st:['امنح المتدربين وقتًا كافيًا لقراءة الملخص البحثي في الشريحة.','أكّد أن تقويم الأداء، وفق قاعدة الأدلة، يخدم غرضين رئيسين.','أكّد أن الأنظمة قد تنزاح نحو المساءلة؛ وتوضيح ذلك يساعد على فهم الضغوط التي تشكل الممارسات الروتينية دون تحميل أحد مسؤولية مباشرة.'],
+say:['«إلى أي مدى تتفقون مع هذا الطرح؟»'],
+tip:['الرسالة الرئيسة: النُّهج التي تركز على التطوير المهني تُحدث الأثر الأقوى في جودة التدريس. ساعد المديرين على رؤية الصورة الأوسع مع إبقاء التركيز على الحياة المدرسية اليومية.','قد لا يتفق بعض المتدربين مع هذا التصور؛ فأتح الفرصة لسماع آرائهم.']},
+{n:'1-1-3',t:'تعريف المصطلحات',ty:'جماعي',md:'بتيسير من المدرب',m:5,sl:'الشريحة 8',hw:'شرح ومناقشة',g:'توضيح المصطلحات الرئيسة المستخدمة في الجلسة والتمييز بينها.',
+x:`<p class="sec">${ic('book')}الشكل 1: التعريفات (اقلب البطاقة)</p>`+flips([['scale','تقييم أداء المعلم','الحكم على الأداء وفق معايير أو محكات محددة.<br><small>التقييم: الحكم على الممارسة في ضوء التوقعات أو المعايير المحددة.</small>'],['chat','تقويم الأداء','مراجعة دورية لأداء المعلم وفق نهج تطويري.<br><small>حوار المراجعة السنوية الذي يأتي ضمن عملية إدارة الأداء.</small>'],['cycle','إدارة الأداء','دورة مستمرة تربط التحسين المدرسي بالتطوير المهني.<br><small>العملية المستمرة والمتواصلة لدعم الأداء وتطويره.</small>']]),
+st:['اعرض التعريفات بوضوح، موضحًا أنها المعاني المقصودة في جلسة اليوم، وأن المصطلحات الثلاثة ترتبط بفهم عملية التعليم وتحسينها.','اطلب من المتدربين، برفع الأيدي، تحديد مدى إلمامهم بهذه المصطلحات.','اطلب أمثلة على المصطلحات أو العبارات المستخدمة في مدارسهم.'],
+say:['«إلى أي مدى تتفق مع هذه التعريفات؟»'],
+tip:['في كثير من المدارس والأدبيات تُستخدم مصطلحات التقييم وتقويم الأداء وإدارة الأداء أحيانًا بصورة متبادلة أو غير دقيقة؛ الهدف فهم مشترك للمعاني.']},
+{n:'1-1-4',t:'التقويم القبلي',ty:'فردي',md:'اختبار',m:20,sl:'الشرائح 9–14',hw:'تمرين كتابي',g:'تقويم فهم المتدربين الحالي لقاعدة الأدلة البحثية التي تستند إليها الجدارة (9ب).',
+x:W('mq2','التقويم القبلي: اختر إجابة ثم تحقّق','check'),
+st:['اطلب من المتدربين الإجابة عن الأسئلة بصورة فردية.','بعد انتهاء الجميع، اعرض الإجابات الصحيحة.','لا تتطلب الإجابات مناقشة أو تصحيحًا تفصيليًا؛ الهدف تكوين تصور عن نقطة انطلاق المجموعة.'],
+tip:['صُمم التقويم للكشف عن الممارسات الحالية والمعارف والتصورات الشائعة غير الدقيقة؛ فلاحظها وعالجها مع تقدم اليوم التدريبي.']},
+{n:'1-1-5',t:'الغرض من تقويم الأداء: تصنيف البطاقات',ty:'جماعي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 15',hw:'نشاط تصنيف البطاقات',g:'توضيح الغرض من إدارة الأداء من خلال تصنيف ممارسات تقويم الأداء الفعّالة وغير الفعّالة.',
+x:W('sort','الجدول 1: صنّف كل عبارة ثم اكشف الإجابات','clip'),
+st:['عرّف المتدربين بالمهمة، واطلب تصنيف البطاقات بسرعة وتلقائية، مؤكدًا عدم وجود إجابات صحيحة أو خاطئة في هذه المرحلة (5 دقائق).','وزّعهم في مجموعات صغيرة من اثنين أو ثلاثة لمناقشة أفكارهم (5 دقائق).','في النقاش الجماعي ركّز على الأنماط العامة لا على كل بطاقة (5 دقائق).'],
+say:['«ما العبارات التي أثارت أكبر قدر من النقاش؟»','«ما العبارات التي بدت واضحة؟»','«أين اختلفت المجموعات؟»'],
+tip:['انتبه أثناء التجول إلى البطاقات التي تثير الجدل أو التردد؛ فهي مفيدة في النقاش الجماعي.','لا يهدف النشاط إلى تصحيح التصنيف، بل إلى مساعدة المتدربين على ملاحظة قناعاتهم وإدراك الفجوة بين ما يُمارس غالبًا وما يُفترض أن يحققه التقويم.']},
+{n:'1-1-6',t:'الدور الحالي لإدارة الأداء في مدرستك',ty:'جماعي',md:'بتيسير من المدرب',m:10,sl:'الشرائح 16–18',hw:'تأمل ومناقشة',g:'تأمل النهج الحالي لتقويم الأداء، وتحديد جوانب القوة ومجالات التطوير.',
+x:`<p class="sec">${ic('eye')}إذا كانت إدارة الأداء تعمل بأفضل صورة، ماذا سنلاحظ في…</p>`+cards([['people','ممارسات المعلمين'],['chat','الحوارات المهنية'],['house','الثقافة المدرسية']])+note('الدقائق الثلاث الأخيرة','خصصها للشريحة 18: اقرأ اقتباس Dylan Wiliam بصوت واضح وامنح المتدربين وقتًا قصيرًا للتأمل. الرسالة: التعليم عملية معقدة، وحتى المعلمون ذوو الكفاءة العالية يواصلون صقل ممارساتهم؛ فالتحسين جزء طبيعي ومتوقع من الحياة المهنية.'),
+st:['استنادًا إلى سؤال الشريحة 16، اطلب من المتدربين قضاء دقيقتين في تدوين الدور الحالي لإدارة الأداء في مدارسهم: ما الجوانب التي تؤثر فيها، وما لا تؤثر فيه، وكيف تؤثر في عمل المنسوبين.','اطلب مشاركة الأفكار في ثنائيات ومقارنة أوجه التشابه والاختلاف.','في النقاش الجماعي ساعد على استخلاص الموضوعات المشتركة وأبرز أوجه الاختلاف.','اعرض سؤال التأمل في الشريحة 17 حول ملامح إدارة الأداء الفعّالة ذات الطابع التطويري.'],
+tip:['اجعل نبرة الحوار قائمة على الاستقصاء وبعيدة عن الأحكام؛ فبعض المتدربين قد يشعرون بالحساسية عند الحديث عن ممارساتهم.','أبرز الأفكار المتكررة مثل: وضوح التوقعات، والعدالة، وزيادة الحوارات المهنية، وتحسين ممارسات التعليم.']}
+]},
+{t:'الرؤية البحثية الأولى: مبادئ تقويم الأداء الفعّال',k:'استكشاف ملامح تقويم الأداء الفعّال ومبادئه، وتطبيقها على سياق المتدربين',i:'scale',
+goals:['تطبيق مبادئ تقويم الأداء الفعّال لتقويم جودة النظام وتحديد مجالات التطوير.','تحليل دور مصادر الأدلة المتعددة في دعم حوارات تقويم أداء عادلة ومتوازنة.'],
+acts:[
+{n:'1-2-1',t:'مبادئ تقويم الأداء الفعّال',ty:'جماعي',md:'بتيسير من المدرب',m:70,sl:'الشرائح 21–23',hw:'شرح توضيحي وتطبيق',g:'تقويم جودة نظام تقويم الأداء في ضوء مبادئ تقويم الأداء الفعّال، وتحديد جوانب القوة ومجالات التطوير في السياق المدرسي.',
+x:tmr([['تقديم المبادئ الأربعة',10],['تطبيق المبادئ على دراسة الحالة',40],['تطبيق المبادئ على مدارس المتدربين',20]])+`<p class="sec">${ic('target')}الشكل 2: مبادئ تقويم الأداء الفعّال (OECD؛ Isoré)</p>`+flips([['people','مشاركة المعلمين في العملية','تعزز إحساسهم بالملكية، وتشجعهم على التأمل والمراجعة الذاتية.'],['chat','لغة مشتركة حول الجودة','يفهم أصحاب العلاقة العملية ويطورون لغة مشتركة حول جودة الأداء.'],['ear','التعبير عن التصورات والمخاوف','تُتاح للمعلمين فرص للتعبير عن تصوراتهم ومخاوفهم طوال العملية.'],['shield','الثقة في عملية التقويم','يشعر المعلمون بالثقة في العملية؛ ومشاركة مقوّمين متعددين ومصادر متعددة للأدلة أساس لمصداقية النظام.']],'g2')+`<p class="sec">${ic('doc')}دراسة حالة: دورة جديدة لإدارة الأداء في مدرسة النور</p>`+tabs([['البداية','<p>عندما تولّت الأستاذة عائشة منصب وكيلة مدرسة النور، أدركت أن تقويم الأداء تحوّل إلى إجراء ورقي يُنفذ مرة في العام؛ فقد وصفته المعلمات بأنه «إجراء شكلي لاستيفاء المتطلبات»، وأقرت القيادات الوسطى بأنهن لم يكنّ متأكدات مما يُعد دليلًا جيدًا على الأداء.</p>'],['ما الذي استحدثته؟','<p>عقدت لقاءات مع مجموعات مختلفة (معلمات في سنواتهن الأولى، وذوات خبرة، ورئيسات تخصصات). طلبت كثيرات توقعات أوضح وحوارات أكثر انتظامًا بدل مراجعة سنوية واحدة؛ فصممت دورة مبسطة من ثلاث مراحل:</p>'+chain(['التخطيط','المتابعة الدورية خلال العام','المراجعة'])+'<p>ونفّذت جلسات تعريفية قصيرة شرحت الآلية والمصطلحات ومعنى «الدليل الجيد»، وأعدّت دليلًا موجزًا من صفحة واحدة.</p>'],['كيف تعمل الدورة الآن؟','<p>في بداية العام تتفق كل معلمة مع المقوِّمة على هدفين أو ثلاثة أهداف مهنية؛ تحضر المعلمات تأملاتهن وأدلتهن، وتحضر المقوِّمات أولويات المدرسة وبيانات الطالبات. لكن بعض المعلمات يشعرن أن الأهداف تُصاغ انطلاقًا من أولويات المدرسة أكثر من احتياجاتهن.</p><p>خلال العام تُعقد لقاءات متابعة غير رسمية؛ بعض القيادات الوسطى تؤديها بكفاءة وأخريات يجدن صعوبة في إيجاد الوقت. وشُجعت المقوِّمات على تنويع الأدلة (زيارات صفية، دفاتر الطالبات وأعمالهن، خطط التدريس)، لكن بعضهن ما زلن يعتمدن على مصدر واحد.</p>'],['ماذا تقول المعلمات؟','<p>يقدّرن فرص الحوار الأكبر، ويجدن لقاءات المتابعة داعمة ومفيدة. لكن بعضهن قلقات من أن طابع المساءلة ما زال غالبًا، خاصة عند مشاركة أكثر من قائدة عليا في الملاحظات الصفية، ولا يدركن دائمًا ارتباط أهدافهن بخطة تطوير المدرسة.</p>'],['ما الذي تعمل على تطويره؟','<p>تعزيز ثقة المعلمات بعدالة العملية وتوازن الأدلة، وتحقيق اتساق أكبر بين المقوِّمات في إدارة الحوارات؛ وتفكر في تدريب قادة الوسط على تقديم تغذية راجعة بنّاءة واستخدام أسئلة تركز على الاستقصاء.</p>']])+W('audit','الجزء 3: حكم مبسّط على نظام تقويم الأداء في مدرستك','shield'),
+st:['<b>(10 دقائق)</b> قدّم المبادئ الأربعة في الشريحة 21 بوصفها دليلًا عمليًا، ووضّح أنهم سيستخدمونها لتحليل دراسة الحالة ثم للتأمل في مدارسهم، وادعهم إلى توضيح مدى اتفاقهم معها.','<b>(40 دقيقة)</b> قدّم دراسة الحالة في الشريحة 22: قراءة فردية (10 دقائق)، ثم مجموعات من 2–3 تناقش الأسئلة التحفيزية الثلاثة (15 دقيقة)، ثم مناقشة جماعية (10 دقائق) مع تدوين الأفكار على اللوح القلاب.','دوّن المواضع التي تتفق أو تختلف فيها المجموعات، وشجّعهم على استخدام أمثلة من الحالة بدل الآراء العامة.','<b>(20 دقيقة)</b> اطلب مراجعة كل مبدأ وإصدار حكم مبسّط حول واقع النظام في مدارسهم كما يعيشه المعلمون فعليًا (10–12 دقيقة)، ثم مناقشة ثنائية (3–4 دقائق)، ثم استخلاص الأنماط المشتركة والتوترات بين النية والممارسة (5–6 دقائق).'],
+say:['«ما الدليل الذي استندت إليه؟»','«أين ينجح هذا بشكل جيد؟»','«أين يظهر التفاوت أو عدم الاتساق؟»'],
+tip:['قد يشعر بعض المديرين بالحساسية عند مناقشة نظام مدارسهم؛ وجّه النقاش نحو التأمل المهني والتحسين لا نقد الأنظمة القائمة.','لا يهدف النشاط إلى الحكم على وكيلة المدرسة في الحالة، بل إلى ملاحظة ما يدعم التحسين وما يسبب التوتر والمواضع التي قد تنحرف فيها التغييرات عن غايتها.','<b>خلفية بحثية للميسّر:</b> التقويم أكثر أثرًا حين يشعر المعلمون بأنهم جزء من العملية ويفهمونها ويتحدثون بصراحة عن ممارساتهم؛ مع أهمية التأمل الذاتي وتحديد الأهداف (Ross & Bruce, 2007)، والملاحظة المنتظمة بتغذية راجعة بنّاءة (Avalos, 2011)، والحوار المستمر (Wang, 2007)، والتوجيه والتعلّم التعاوني (Steckel, 2009؛ Bean, 2007). وتؤكد OECD أن التقويم لا يحسّن التدريس إلا حين يرتبط بفرص التطوير المهني.']},
+{n:'1-2-2',t:'استخدام الأدلة بفاعلية في تقويم الأداء',ty:'جماعي',md:'بتيسير من المدرب',m:35,sl:'الشرائح 24–26',hw:'نشاط ترتيب المصادر وشرح توضيحي',g:'تحليل كيفية استخدام مصادر متعددة للأدلة لدعم حوارات تقويم أداء عادلة ومتوازنة.',
+x:tmr([['ترتيب مصادر الأدلة في مجموعات',20],['الملاحظات الجماعية',10],['الاقتباس والملخص البحثي والتأمل',5]])+`<p class="sec">${ic('search')}الشكل 3: الأدلة المستخدمة في تقويم الأداء (Zhang & Ng, 2017)</p><div class="grid g2">${qt('تعكس الملاحظات الصفية، والتغذية الراجعة، وملفات الإنجاز، ونواتج الطلاب جوانب مختلفة من ممارسة التعليم، لكنها لا تقدّم صورة كاملة عند الاعتماد على أيٍّ منها منفردًا.')}${qt('يساعد استخدام مصادر متعددة للأدلة مديري المدارس على بناء فهم متوازن لممارسة المعلم، ويحدّ من مخاطر الإفراط في الاعتماد على نواتج الطلاب وحدها، لأنها تتأثر بعوامل متعددة خارج نطاق تأثير المعلم.')}</div>`+note('تصورات غير دقيقة شائعة تظهر في هذه المرحلة','المبالغة في تقدير قيمة بيانات التحصيل الدراسي · افتراض أن الملاحظات الصفية موثوقة دائمًا · إغفال صوت الطالب والسلوكيات المهنية بوصفها مصادر مهمة للأدلة.'),
+st:['قسّم المتدربين إلى مجموعات من 4–5، واطلب ترتيب مصادر الأدلة في الشريحة 24 (20 دقيقة): ابدؤوا بمصدرين أو ثلاثة الأكثر فائدة، ثم مصدرين أو ثلاثة الأقل فائدة.','شجّعهم على التفكير فيما يكشفه كل مصدر عن أداء المعلم وما لا يكشفه، وهل تختلف أحكامهم في سياقات أخرى.','الملاحظات الجماعية (10 دقائق): ركّز على المصادر في المراتب العليا والدنيا، والمصادر التي اختلفت المجموعات في ترتيبها.','اعرض الاقتباس في الشريحة 25: لا مصدر منفرد يقدم صورة كاملة أو عادلة، ثم الملخص البحثي في الشريحة 26 حول خصائص الأدلة الموثوقة.','اطلب التأمل في البيانات المستخدمة حاليًا في مدارسهم، ثم مناقشة ثنائية حول توسيع مصادر الأدلة، ومشاركة بعض التأملات إن سمح الوقت.'],
+say:['«ما الذي يجعل هذا المصدر أكثر فائدة من المصدر الآخر؟»','«ما الذي تخبرنا به هذه الأدلة فعليًا؟»'],
+tip:['لا توجد اختيارات صحيحة أو خاطئة؛ ركّز على طريقة التفكير والمبررات.','<b>خلفية بحثية للميسّر:</b> يشير Zhang وNg إلى أن أكبر التحديات ثقافية غالبًا: مدى الارتياح لتقديم التغذية الراجعة وتلقيها، ووضوح معنى «التعليم الجيد»، وهل الغرض تطويري فعلًا؛ و«ثقافة المجاملة» تفسر عدم استخدام الأدلة جيدًا أحيانًا. وفي الجلسة التالية ستدعم القادة بنموذج لتقديم تغذية راجعة مهنية حتى في الحوارات الصعبة.']}
+]},
+{t:'الرؤية البحثية الثانية: التخطيط لمحادثات الأداء',k:'العقلية المنفتحة على التعلّم، والتغذية الراجعة المحددة، وأدوات عملية للتخطيط',i:'chat',
+goals:['تحليل شروط الحوارات الفعّالة ومعضلة المهمة والعلاقة في سياق حوارات الأداء.','تطبيق مبادئ الحوار المنفتح على التعلّم لتقليل الدفاعية وزيادة دقة الفهم.','استخدام بنية نموذجية لتخطيط حوار أداء صعب في السياق المدرسي.','تحديد كيفية توظيف نماذج حوارات الأداء في تطوير الممارسة القيادية.'],
+acts:[
+{n:'1-3-1',t:'شروط الحوارات الفعّالة',ty:'جماعي',md:'بتيسير من المدرب',m:20,sl:'الشرائح 29–30',hw:'نشاط ترتيب الأولويات',g:'ترتيب شروط الحوارات الفعّالة بحسب أهميتها، وتبرير الاختيارات في ضوء السياق المدرسي.',
+x:tmr([['اختيار الشروط الثلاثة الأهم فرديًا',7],['المشاركة مع زميل',7],['الختام والاقتباس',6]])+`<p class="sec">${ic('chat')}أمثلة على ما قد يشاركه المتدربون، وكيف تستجيب (اقلب البطاقة)</p>`+flips([['key','الثقة','<b>قد يقولون:</b> غياب الثقة يجعل المعلمين أقل ارتياحًا في مشاركة ما يحدث فعليًا في فصولهم أو آرائهم بصراحة.<br><b>استجابتك:</b> أكّد الفكرة، وأشر إلى أن البرنامج يرى أن الثقة تقلل النزعة الدفاعية.'],['search','الأدلة الموثوقة','<b>قد يقولون:</b> يحتاج الحوار إلى ما يستند إليه بما يتجاوز الرأي الشخصي.<br><b>استجابتك:</b> أكّد ذلك، ووضّح أن تعدد مصادر البيانات يقوّي العدالة والدقة.'],['seed','ثقافة التعلّم المهني','<b>قد يقولون:</b> المهم ثقافة يكون فيها التعلّم أمرًا طبيعيًا فيصبح التقويم أكثر من مساءلة.<br><b>استجابتك:</b> وافق، واربطه بتأكيد البرنامج على الاستقصاء والتحسين والمسؤولية المشتركة.']]),
+st:['اطلب من كل متدرب اختيار الشروط الثلاثة الأكثر أهمية فرديًا استنادًا إلى خبراته (7 دقائق).','اطلب مشاركة الاختيارات مع زميل مع شرح المبررات (7 دقائق).','لا توجد إجابات صحيحة أو خاطئة، ومن المحتمل أن تُختار جميع الشروط على مستوى المجموعة.','في الختام، اعرض الاقتباس في الشريحة 30، ووضّح كيف يعكس شروطًا أعطاها المتدربون أولوية مثل الثقة والوضوح والغاية المشتركة.'],
+tip:['إدارة الأداء أكثر فاعلية في ثقافة قائمة على الثقة؛ ويمكنك الربط بالوحدات السابقة أو بمشروع الاستقصاء في برنامج القيادة من أجل التعلّم.','أكّد أن جودة الحوار لا تحددها بنيته وحدها بل ثقافة المدرسة التي يُجرى فيها، وأن بناء الثقة يستغرق وقتًا وسيُتناول بعمق في برنامج التأهيل المهني لقيادة التحسين المدرسي.'],
+ad:'راعِ طبيعة مجموعتك واحتياجاتها؛ يمكنك تكييف النشاط ليصبح تأملًا فرديًا إذا رأيت ذلك أكثر ملاءمة.'},
+{n:'1-3-2',t:'معضلة الموازنة بين المهمة والعلاقة',ty:'جماعي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 31',hw:'شرح توضيحي',g:'تحديد أثر معضلة المهمة والعلاقة في حوارات الأداء الفعّالة.',
+x:W('bal2','حرّك المؤشر: أين يميل حوارك؟','scale'),
+st:['قدّم مفهوم «معضلة المهمة والعلاقة»: حوارات الأداء صعبة لأنها تجمع بين مناقشة عمل يحتاج إلى تحسين والحفاظ على علاقة مهنية يحرص القائد على حمايتها. هذا التوتر شائع، وليس علامة ضعف أو فشل.','تحدّث حول الاقتباس الوارد في الشريحة واربطه بالمواقف اليومية، ويمكنك مشاركة مثال من خبرتك إن كان مناسبًا.','اطلب التفكير في موقف تردّدوا فيه في إثارة قلق خشية تأثيره في العلاقة، ومشاركته بإيجاز مع زميل (5 دقائق).'],
+say:['«فكّر في موقف رغبت فيه في طرح ملاحظة أو إثارة قلق، لكنك ترددت خشية تأثير ذلك في العلاقة.»'],
+tip:['حافظ على نبرة مطمئنة؛ فتسمية المعضلة بوضوح تساعد القادة على الشعور بأنهم ليسوا وحدهم وتخفف النقد الذاتي، ومهّد بها إلى أن هناك مداخل تقلل الدفاعية وتحافظ على العلاقة وهدف التحسين معًا.','<b>خلفية بحثية للميسّر (Viviane Robinson):</b> حوارات الأداء تمس الهوية المهنية والشعور بالكفاءة؛ فحين يشعر المعلمون بأنهم موضع حكم يحمون أنفسهم، وقد يتجنب القادة المشكلة أو يخففون الرسالة. المهمة: طرح القلق وتسمية القضية بوضوح والسعي إلى التحسين؛ والعلاقة: الحفاظ على الثقة والاحترام والسلامة النفسية.']},
+{n:'1-3-3',t:'الحوار المنفتح على التعلّم',ty:'جماعي',md:'بتيسير من المدرب',m:35,sl:'الشرائح 32–34',hw:'شرح توضيحي وتطبيق',g:'تطبيق مبادئ المدخل المنفتح على التعلّم في سيناريو حوار أداء.',
+x:tmr([['المبادئ الثلاثة',5],['تحليل الحوار وكتابة افتتاحية أفضل',20],['مثال Robinson والسمات الأربع',10]])+`<p class="sec">${ic('bulb')}المبادئ الثلاثة (اقلب البطاقة)</p>`+flips([['search','الصدق','مسؤولية أخلاقية في بناء المخاوف على معلومات واستدلالات عالية الجودة، والتعامل مع وجهة نظرك بوصفها فرضية لا حقيقة مؤكدة؛ فيقل الدفاع لأن القائد لا يقدّم أفكاره أحكامًا نهائية.'],['hand','الاحترام','افتراض أن الطرف الآخر حسن النية، وقادر على الإسهام في الحل، ويمتلك القدرة على المشاركة في معالجة المشكلة.'],['link','الالتزام','ينمو حين يشعر الفريق بالمسؤولية تجاه العملية: الشفافية في عرض المخاوف، ومشاركة الأدلة، وإشراك المعلم في تحديد كيفية متابعة المشكلة والتحقق منها؛ فيصبح شريكًا في التفكير لا مجرد متلقٍ للحكم.']])+`<p class="sec">${ic('check')}السمات الأربع لمثال Robinson (الشريحة 34)</p>`+chain(['يصرّح القائد بموضع القلق','يبيّن الأسس التي يستند إليها','يعرضه فرضيةً تحتاج إلى تحقق لا حكمًا نهائيًا','يدعو المعلم إلى المشاركة في كيفية التحقق']),
+st:['عرّف المتدربين بالمبادئ الثلاثة في الشريحة 32، ووضّح أن الهدف بنية تقلل الدفاعية وتزيد دقة الفهم (5 دقائق).','امنحهم وقتًا لقراءة نص الشريحة 33 (20 دقيقة)، واطلب أن يتخيلوا أنهم المعلم الذي يتلقى هذه التغذية الراجعة، ثم مشاركة انطباعاتهم.','وجّه مجموعات الطاولات لمناقشة الموقف، ثم استمع إلى بعضها وأضف ما لم يُطرح.','اطلب مناقشة ما كان يمكن للقائد فعله بصورة مختلفة، ثم كتابة افتتاحية أفضل للحوار فرديًا أو في أزواج، ومشاركة أمثلة مع إبراز التغييرات المفيدة: لغة أكثر افتراضية، وأدلة أوضح، ومزيد من الاستقصاء.','اعرض مثال Robinson في الشريحة 34 (10 دقائق)، واطلب مقارنته بمسوداتهم، واستخلص السمات الأربع من تعليقاتهم ودوّنها على الأوراق اللاصقة.'],
+say:['«ما انطباعك الأول؟»','«أين بدأ الخلل في هذا الحوار؟»','«ماذا يفعل القائد في هذا الموقف؟ وما الافتراضات التي ينطلق منها؟»','«ما ردود الفعل التي قد يثيرها هذا الخطاب لدى المعلم؟»','«ما المخاطر على العلاقة المهنية وعلى مهمة التحسين؟»','«كيف تكون الافتتاحية أقل إثارة للدفاعية؟ أكثر دقة؟ أكثر تعاونًا؟»'],
+tip:['وضّح أن مثال Robinson ليس نصًا مثاليًا أو وصفة جاهزة، وقد لا يلائم تمامًا سياقات مدارسهم؛ وجّه الانتباه إلى المبادئ لا إلى الألفاظ.']},
+{n:'1-3-4',t:'هيكلة الحوار الصعب',ty:'جماعي',md:'بتيسير من المدرب',m:15,sl:'الشريحة 35',hw:'شرح توضيحي وتطبيق',g:'استخدام بنية نموذجية لتخطيط حوار أداء صعب.',
+st:['اطلب من المتدربين العودة إلى مسودة افتتاحية الحوار التي كتبوها في النشاط 1-3-3.','اطلب مراجعة المسودات باستخدام النموذج المتدرج خطوة بخطوة في الشريحة 35.','في ثنائيات: حددوا الخطوات التي ظهرت بالفعل، والمواضع التي يمكن تقويتها باستخدام البنية.','امنحهم بضع دقائق لتعديل المسودات أو توسيعها، ثم ادعُ بعضهم إلى مشاركة أبرز تأملاتهم.'],
+tip:['تقدم الشريحة نموذجًا بديلًا يمكن استخدامه إلى جانب نموذج Robinson؛ يتميز بأنه عملي ومنظم، وقد يكون أكثر ملاءمة لبعض المتدربين. ويشترك النموذجان في تقليل الدفاعية لدى متلقي التغذية الراجعة وزيادة وضوح الحوار.']},
+{n:'1-3-5',t:'دلالات حوارات الأداء في سياقك المهني',ty:'جماعي',md:'بتيسير من المدرب',m:10,sl:'الشريحة 36',hw:'نشاط تأملي',g:'تحديد كيفية تطبيق نماذج حوارات الأداء التي تناولتها الجلسة في السياق المدرسي.',
+st:['وضّح أن النشاط يربط بين منهج الحوار المنفتح على التعلّم والنموذج المرحلي للحوار.','وجّه المتدربين إلى التفكير في دلالات النموذجين لسياقاتهم.','اطلب تدوين التأملات في دليل المتدرب، ثم مشاركة بعضها لاختتام الجلسة.'],
+say:['«ما الممارسات التي ستستمر في تطبيقها خلال حوارات إدارة الأداء؟»','«ما الذي قد تفعله بصورة مختلفة بعد جلسة اليوم؟»','«كيف يمكن لمنهج الحوار المنفتح على التعلّم أن يؤثر في تعاملك مع المشكلات المرتبطة بممارسة المعلم؟»','«كيف يمكن أن تدعمك البنية المتدرجة عندما يكون الحوار صعبًا؟»']}
+]},
+{t:'من النظرية إلى التطبيق: ممارسة واقعية لمحادثات الأداء',k:'تطبيق العقلية المنفتحة على التعلّم وممارسة محادثة صعبة من واقعك المهني',i:'people',
+goals:['إعداد حوار أداء واقعي وممارسته باستخدام عقلية الانفتاح على التعلّم والبنية المتدرجة خطوة بخطوة.','تطوير حوار أداء يمثل تحديًا في السياق المهني من خلال الممارسة والتغذية الراجعة.','تقييم مستوى الفهم والثقة ذاتيًا في ضوء أهداف التعلّم لليوم التدريبي.'],
+acts:[
+{n:'1-4-1',t:'إعداد حوار الأداء وممارسته',ty:'جماعي',md:'بتيسير من المدرب',m:55,sl:'الشرائح 38–40',hw:'لعب الأدوار',g:'تطبيق عقلية الانفتاح على التعلّم وبنية الحوار في حوار أداء واقعي.',
+x:chain(['10 دقائق<br>تخطيط نص الحوار فرديًا','35 دقيقة<br>لعب أدوار في مجموعات ثلاثية','10 دقائق<br>تأمل ختامي'])+cards([['flag','قائد/قائدة المدرسة','يستخدم مسودة الحوار التي أعدها لقيادة حوار الأداء.'],['people','المعلم','يؤدي دور الزميل الوارد في السيناريو.'],['eye','الملاحظ','يراقب التفاعل ويقدم تغذية راجعة داعمة تستند إلى مواضع تطبيق النماذج جيدًا والمواضع الأكثر فاعلية.']])+`<p class="sec">${ic('cycle')}مؤقّت جولات لعب الأدوار (3 جولات)</p>`+tmr([['الحوار',7],['التغذية الراجعة',3],['تبديل الأدوار',1]],3,['الجولة الأولى','الجولة الثانية','الجولة الثالثة']),
+st:['اطلب من المتدربين التفكير في حوار أداء يحتاجون إلى إجرائه، أو حوار أجروه مؤخرًا لم يحقق ما أملوه، وتخطيطه فرديًا باستخدام نماذج الجلسة الثالثة (الشريحة 38، 10 دقائق).','قسّمهم إلى مجموعات ثلاثية يتناوب أفرادها على الأدوار الثلاثة.','زمن كل جولة: 7 دقائق للحوار، و3 دقائق للتغذية الراجعة، ودقيقة لتبديل الأدوار.','اعرض نشاط التأمل الختامي في الشريحة 40 (10 دقائق): يتأمل المتدربون تجربة الممارسة ويدوّنون في حقيبة المتدرب، ثم يشاركون فكرة أو فكرتين في مجموعات صغيرة، ثم مع المجموعة كاملة.'],
+tip:['تابع الوقت بدقة، وقدّم تنبيهات زمنية متكررة لضمان أن يجرّب كل متدرب الأدوار الثلاثة.']},
+{n:'1-4-2',t:'مراجعة تعلّمك',ty:'فردي',md:'تأمل فردي',m:20,sl:'الشرائح 41–42',hw:'تأملات كتابية وملاحظات لاصقة',g:'تقييم مستوى الفهم والثقة في ضوء أهداف التعلّم لليوم التدريبي.',
+x:W('conf','مقياس الثقة الذاتي: كيف تقيّم تقدمك في كل هدف؟','star'),
+st:['اطلب من المتدربين العودة إلى أهداف التعلّم التي عُرضت في بداية اليوم.','اطلب تقييم مستوى الثقة أو الإحساس بالتقدم فرديًا في ضوء كل هدف؛ وهذا تقويم بعدي مختصر لليوم، أما اليوم الثاني فسيُقوَّم المتدربون رسميًا من خلال عروض مشروعات الاستقصاء.','انتقل إلى الشريحة الأخيرة، واطلب تدوين أبرز ما خرجوا به على ملاحظات لاصقة وإضافتها إلى اللوح القلاب.','اقرأ بعض الملاحظات وسلّط الضوء على الموضوعات المشتركة لاختتام اليوم.'],
+say:['«في أي الجوانب تشعر الآن بثقة أكبر؟»','«ما الجوانب التي ما زلت تشعر فيها بعدم اليقين وتحتاج إلى مزيد من الممارسة؟»','«أي أهداف التعلّم يبدو أكثر ارتباطًا بدورك المهني الآن؟»'],
+tip:['ادعُ المتدربين إلى مشاركة المواضع التي شعروا فيها بأن تعلّمهم كان عميقًا، وما ينوون فعله بصورة مختلفة عند عودتهم إلى المدرسة.']}
+]}
+],
+[
+{t:'التدريب التجريبي',k:'التدرّب على العروض مع الزملاء، والتعلّم من الممارسات القيادية للآخرين',i:'video',
+goals:['تقديم عرض مصغّر لمشروع الاستقصاء المهني في مسار قيادة التعلّم أمام الزملاء.','توظيف التغذية الراجعة البنّاءة لتحسين العرض قبل التقويم النهائي.'],
+acts:[
+{n:'2-1-1',t:'الترحيب والتعريف باليوم التدريبي',ty:'جماعي',md:'بتيسير من المدرب',m:10,sl:'الشرائح 46–47',hw:'شرح توضيحي',g:'تعرّف أهداف التعلّم لليوم التدريبي وفهم بنية العروض التقديمية النهائية.',
+st:['اعرض أهداف التعلّم لليوم، ووضّح كيفية تنظيم العروض التقديمية.','في العروض النهائية، قسّم المتدربين إلى مجموعتين مع ميسّر لكل مجموعة؛ وتُقدَّم العروض في الجلستين الثانية والثالثة.','يستمع المتدربون إلى عروض زملائهم بهدف طرح أسئلة محفزة للتفكير، ويتولى المدربون التقييم بأداة التقييم المعيارية في الشريحة 46.','تُتاح في الفترة الصباحية فرصة التدرّب وتلقي تغذية راجعة موجزة من الزملاء.'],
+tip:['أجب عن أي أسئلة حول اليوم التدريبي، وذكّر المتدربين بمعايير تقويم العروض النهائية.']},
+{n:'2-1-2',t:'التدرّب على عرض مشروع الاستقصاء',ty:'جماعي',md:'بتيسير من المدرب',m:50,sl:'الشريحة 48',hw:'عروض تقديمية مصغّرة',g:'تقديم عرض مصغّر لمشروع الاستقصاء وتوظيف التغذية الراجعة من الزملاء لتحسينه قبل التقويم النهائي.',
+x:tmr([['العرض المصغّر',5],['التغذية الراجعة',5]],3,['المتدرب الأول','المتدرب الثاني','المتدرب الثالث']),
+st:['قسّم المتدربين إلى مجموعات ثلاثية.','يقدم كل متدرب نسخة مختصرة من مشروعه (5 دقائق)، ثم يتلقى تغذية راجعة من زملائه (5 دقائق).','يُكرَّر ذلك حتى يقدم جميع أعضاء المجموعة عروضهم.','قدّم تنبيهات زمنية طوال النشاط.','في الختام، خصص وقتًا للتأمل الفردي الصامت وتدوين التغذية الراجعة وإجراء التعديلات النهائية.'],
+tip:['يساعد النشاط على توضيح الرسائل الرئيسة وممارسة تقديمها بثقة، واليوم كله فرصة للتعلّم من خبرات الزملاء وطرقهم المختلفة في الاستقصاء.'],
+ad:'قد يجد بعض المتدربين صعوبة في التقديم أمام الجمهور؛ قدّم الدعم والتشجيع لهم عند الحاجة.'}
+]},
+{t:'العروض التقديمية: الجزء الأول',k:'عرض مشروعات استقصاء القيادة من أجل التعلّم',i:'mega',
+goals:['عرض مشروع الاستقصاء المهني في مسار قيادة التعلّم.','تقديم تغذية راجعة بنّاءة تدعم تعلّم الزملاء وتطويرهم القيادي.'],
+acts:[
+{n:'2-2-1',t:'العروض التقديمية وتقييم الزملاء',ty:'جماعي',md:'بتيسير من المدرب',m:115,sl:'الشريحة 51',hw:'عروض تقديمية',g:'عرض مشروع الاستقصاء المهني بما يوضح تعلّم المتدرب من البرنامج.',
+x:tmr([['العرض التقديمي',7],['أسئلة الحضور',3]],1)+note('تنظيم القاعات','المجموعة الأولى مع ميسّر في قاعة، والثانية مع ميسّر آخر في قاعة ثانية؛ وتُقدَّم العروض في جلستين منفصلتين تتخللهما استراحة.'),
+st:['يُمنح كل متدرب سبع دقائق للعرض وثلاث دقائق للإجابة عن أسئلة الحضور (أعد تشغيل المؤقت لكل متدرب).','بصفتك ميسّرًا، استخدم سلم التقدير لتقويم كل عرض.','شجّع المتدربين على طرح أسئلة على زملائهم بعد كل عرض بما يعمّق التعلّم.','قد يلزم تعديل الجدول الزمني لليوم وفق عدد المتدربين لديك.'],
+tip:['هيّئ بيئة هادئة ومحترمة، وشجّع الحاضرين على أسئلة داعمة تعمّق فهم مقدّم العرض.']}
+]},
+{t:'العروض التقديمية: الجزء الثاني',k:'عرض مشروعات استقصاء القيادة من أجل التعلّم',i:'mega',
+goals:['عرض أبرز جوانب التعلّم والأثر الناتج عن مشروع الاستقصاء حول قيادة التعلّم.','تقديم تغذية راجعة بنّاءة تدعم التطور القيادي للزملاء.'],
+acts:[
+{n:'2-3-1',t:'العروض التقديمية وتقييم الأقران',ty:'جماعي',md:'بتيسير من المدرب',m:110,sl:'الشريحة 54',hw:'عروض تقديمية',g:'توضيح التعلّم المتحقق من البرنامج من خلال عرض مشروع الاستقصاء المهني.',
+x:tmr([['العرض التقديمي',7],['أسئلة الحضور',3]],1),
+st:['كرّر إجراءات العروض نفسها مع النصف الثاني من المجموعة: 7 دقائق للعرض و3 دقائق للأسئلة.','استخدم سلم التقدير لتقويم كل عرض.','شجّع الأسئلة بعد كل عرض، وعدّل الجدول وفق عدد المتدربين.']}
+]},
+{t:'التأمل الختامي والاحتفاء',k:'الاحتفاء بإتمام البرنامج التدريبي والكلمات الختامية',i:'star',
+goals:['مراجعة التعلّم المتحقق من البرنامج، وتحديد أثره في الممارسة القيادية، وصياغة الخطوات التالية للتطوير المهني.'],
+acts:[
+{n:'2-4-1',t:'التأمل الختامي والاحتفاء بالإنجاز',ty:'جماعي',md:'بتيسير من المدرب',m:30,sl:'الشريحة 56',hw:'تأمل فردي وجماعي',g:'تحديد أثر البرنامج في التعلّم والممارسة القيادية، وصياغة الخطوات التالية للتطوير المهني.',
+x:chain(['الاحتفاء بالإنجاز','الكلمات الختامية','نموذج تقييم البرنامج']),
+st:['خصص وقتًا مناسبًا للاحتفاء بإنجاز المتدربين وتقدير جهدهم؛ فالانخراط في تعلّم مهني إلى جانب دور قيادي في المدرسة إنجاز يستحق التقدير.','ادعُ المشاركين إلى إلقاء الكلمات الختامية.','استكمل نموذج التقييم الخاص بالبرنامج.']}
+]}
+]]};
+/* ================= المحرّك ================= */
+const PACKS=[P1,P2];
+const DN=['اليوم الأول','اليوم الثاني'],SN=['الجلسة الأولى','الجلسة الثانية','الجلسة الثالثة','الجلسة الرابعة'];
+const NUM=n=>`<bdi dir="ltr">${n.replace(/^[\d-]+/,m=>m.split('-').reverse().join('-'))}</bdi>`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sum=a=>a.reduce((x,y)=>x+y,0);
+const PG=[{id:'home',t:'الصفحة الرئيسة',k:-1}];
+PACKS.forEach((p,pi)=>{PG.push({id:p.id,t:`نظرة عامة على الحقيبة ${p.code}`,k:pi,ov:1});p.days.forEach((d,di)=>d.forEach((s,si)=>PG.push({id:`${p.id}-d${di+1}s${si+1}`,t:`${DN[di]} · ${SN[si]}`,st:s.t,k:pi,p,di,si,s})))});
+
+const homeH=()=>`<div class="cover"><div><span class="chip">${ic('book')}مسار التطوير المهني لتمكين القيادة المدرسية</span>
+<h2>قيادة المنظمة<br>دليل الميسّر التفاعلي</h2>
+<p class="lead">حقيبتا المدرب 2.1 و2.2 في صفحة واحدة: كل يوم وجلسة ونشاط، مع خط زمني تفاعلي، ومؤقتات، وبطاقات قابلة للقلب، وتوجيهات الميسّر كما وردت في الحقيبتين.</p>
+<p class="tiny">برنامج «بناء بيئة عمل منتجة والشراكة المجتمعية» · الشراكة بين جامعة كلية لندن (UCL) والمعهد الوطني للتطوير المهني التعليمي (NIEPD) · الإصدار 2026 - V2</p></div>
+<figure><svg class="ill" viewBox="0 0 520 330" role="img" aria-label="رسم يدوي لمسار من يومين في كل حقيبة">
+<path class="sk" d="M30 270c60-40 90 10 150-30s70-90 140-80 110 40 170-20"/>
+${[[60,252,'1'],[150,238,'2'],[245,160,'3'],[330,155,'4'],[440,150,'★']].map(([x,y,t])=>`<circle cx="${x}" cy="${y}" r="20" fill="var(--paper)" stroke="var(--t)" stroke-width="2.8"/><text x="${x}" y="${y+7}" text-anchor="middle" font-size="18">${t}</text>`).join('')}
+<path class="sk" d="M40 110c40-30 80-30 120 0s80 30 120 0" stroke="var(--p)"/>
+<rect x="34" y="40" width="130" height="52" rx="10" fill="var(--t2)" stroke="var(--t)" stroke-width="2.5"/><text x="99" y="73" text-anchor="middle" font-size="18">الحقيبة 2.1</text>
+<rect x="210" y="40" width="130" height="52" rx="10" fill="var(--p2)" stroke="var(--p)" stroke-width="2.5"/><text x="275" y="73" text-anchor="middle" font-size="18">الحقيبة 2.2</text>
+<path class="sk" d="M380 60l20-14 20 14v34h-40z"/><path class="sk" d="M392 94v-16h16v16"/>
+<path d="M440 260c18-30 50-30 60 0" class="sk"/><text x="400" y="305" text-anchor="middle" font-size="15">يومان · 12 ساعة لكل حقيبة</text>
+</svg><figcaption>يومان تدريبيان · أربع جلسات في كل يوم</figcaption></figure></div>
+<h3>${ic('target')}اختر الحقيبة</h3>
+<div class="packs">${PACKS.map(p=>`<a class="pk ${p.c}" href="#${p.id}" data-go="${p.id}"><span class="code">${p.code}</span><h3>${p.t}</h3><p class="tiny">${p.comp.map(c=>'الجدارة '+c[0]).join(' · ')} · يومان · 12 ساعة</p><ul>${p.days.map((d,di)=>`<li><b>${DN[di]}:</b> ${d.map(s=>s.t.replace(/^.*?: /,'')).join('، ')}</li>`).join('')}</ul></a>`).join('')}</div>
+<h3>${ic('hand')}قبل أن تبدأ: مرجع الميسّر</h3>
+${tabs([['إرشادات للمدربين',`<ol class="steps">${['يُرفق بدليل المدرب بنك موارد يضم قراءات ومقاطع فيديو لدعم معرفة تفصيلية بقاعدة الأدلة.','يجب الإلمام التام بالدليل وبنك الموارد المصاحب قبل تنفيذ الجلسة.','تأكّد من توفر جميع الموارد اللازمة قبل بدء التدريب.','اطّلع على معايير إطار جدارات المدرب الخبير: عرض الرسائل البحثية بدقة، والتوازن الواعي بين البحث والخبرة الشخصية، وتكييف استراتيجيات الأسئلة والتيسير، وتنويع الأسئلة لتشجيع المتدربين على دعم إسهامات زملائهم والإضافة إليها وتحدّيها، والإصغاء للمجموعة والتدخل عند الحاجة، وإظهار نهج منفتح يؤكد أن جميع الأفكار بما فيها أفكار المدرب قابلة للنقد، والاهتمام الحقيقي بالمتدربين ورفاههم.','المشاركة الفاعلة في جميع الأنشطة.','تقدير الاختلافات بين المتدربين واحترام أفكار المدربين والزملاء.','مناقشة الأفكار ونقدها نقدًا بنّاءً مع المحافظة على اللباقة والاحترام.','الإصغاء بفاعلية إلى آراء الآخرين.','الالتزام ببروتوكول «صوت واحد»: يتحدث شخص واحد فقط في كل مرة.','بادر بالمشاركة حين تكون لديك أفكار مهمة، وتراجع قليلًا لإتاحة الفرصة للآخرين، ولا سيما الأقل ثقة.'].map(x=>`<li><span>${x}</span></li>`).join('')}</ol>`],['لوائح البرنامج',ul(['يحق لكل مشارك طلب توضيح حول أي موضوع أو مداخلة أو اعتراض.','يلتزم المدرب بالتعامل مع الأسئلة ذات الصلة بموضوع الحقيبة والإجابة عنها بما يخدم أهداف الجلسة.','يتعيّن على المتدربين الالتزام بالتعليمات الواردة ضمن البرنامج.','يحق للمدرب تنظيم الوقت المخصص للنقاش والحوار بما لا يتعارض مع أهداف البرنامج.','يحق للمشاركين التعبير بحرية عن آرائهم فيما يتعلق بتقويم البرنامج.','ينبغي على المدربين تكييف الأنشطة مع مراعاة الاعتبارات الثقافية للمجموعة.'])],['الأيقونات',cards([['hand','ملاحظة مهمة للميسّر','حول عملية التيسير.'],['key','مفهوم تأسيسي','في حال عدم استيعابه قد يتأثر التعلّم في الأنشطة اللاحقة.'],['check','إجابة نموذجية'],['bulb','مهارات التفكير العليا'],['star','فكرة إضافية','قد يرغب الميسّر في طرحها.'],['gear','تكييف النشاط','قابل للتكييف.']])+note('مهم','ما لم تظهر أيقونة «التكييف» بجانب الشريحة، يجب على المدربين تيسير الجلسة كما خُطط لها دون تعديل. في هذه الصفحة تظهر المواضع القابلة للتكييف في إطار بنفسجي بعنوان «تكييف النشاط».')],['معايير اختيار الميسّرين','<p>شهادة إتمام برنامج إعداد المدرب الخبير بجامعة كلية لندن، الأيام (1–5).</p>'],['كيف تستخدم الصفحة؟',ul(['اختر الجلسة من الفهرس أو من الجدول الزمني لكل حقيبة.','في كل جلسة، خط السير الزمني هو أزرار الأنشطة: اضغط على أي نشاط لعرض تفاصيله.','في كل نشاط: الهدف، وخطوات التنفيذ، وعبارات وأسئلة الميسّر، والإرشادات، والمكونات التفاعلية للعرض على الشاشة.','المؤقّت يعمل بتسلسل مقاطع النشاط، ويمكن إيقافه أو تخطي المقطع أو إعادة ضبطه.','التنقل بالأسهم ← → بين الصفحات.'])]])}`;
+
+const ovH=p=>{const pi=PACKS.indexOf(p);return `<span class="chip">${ic('book')}حقيبة المدرب ${p.code}</span><h2>${p.t}</h2><p class="lead">${p.full}</p>
+<div class="card fill"><h4>${ic('target')} الهدف العام</h4><p style="font-size:18px">${p.goal}</p></div>
+<h3>${ic('flag')}الأهداف التفصيلية للبرنامج</h3><ol class="steps">${p.objs.map(o=>`<li><b>${o}</b></li>`).join('')}</ol>
+<h3>${ic('star')}الجدارات الفرعية</h3>${cards(p.comp.map(c=>['ladder','الجدارة '+c[0],c[1]]),'g2')}
+<h3>${ic('clip')}الجدول الزمني للبرنامج (اضغط على أي جلسة)</h3>
+<div class="sched">${p.sched.map((d,di)=>`<div class="day"><b>${DN[di]}</b><div class="rowb">${d.map(x=>x[0]==='s'?`<a href="#${p.id}-d${di+1}s${x[1]}" data-go="${p.id}-d${di+1}s${x[1]}" style="flex:${x[2]} 1 0">${SN[x[1]-1]}<small>${x[2]} دقيقة</small></a>`:`<span style="flex:${x[1]} 1 0">استراحة<small>${x[1]} د</small></span>`).join('')}</div></div>`).join('')}</div>
+<p class="tiny">إجمالي مدة البرنامج: 12 ساعة · متوسط 6 ساعات يوميًا.</p>
+<h3>${ic('key')}المفاهيم الرئيسة (اقلب البطاقة)</h3>${flips(p.concepts.map(c=>[c[0],c[1],c[2]]),'g2')}
+<h3>${ic('gear')}البرنامج في لمحة</h3>
+${tabs([['الفئة والمدة','<p><b>الفئة المستهدفة:</b> قيادات المدارس في المستوى الأساسي ضمن إطار جدارات القيادات التعليمية في المملكة العربية السعودية.</p><p><b>مدة البرنامج:</b> يومان تدريبيان، بمتوسط 6 ساعات يوميًا.</p>'],['أساليب التيسير',ul(['الشرح التوضيحي','نصوص للقراءة','العصف الذهني','النقاش الموجّه فرديًا وجماعيًا','دراسات الحالة','التطبيق الفردي والجماعي'])],['الأدوات',ul(['حقيبة المتدرب','عرض تقديمي','جهاز عرض','أوراق اللوح القلاب','أوراق ملاحظات لاصقة'])],['تقويم المتدربين',chain(['التقويم القبلي','التقويم التكويني','التقويم البعدي'])],['نموذج التقييم','<p>يختتم البرنامج بنموذج تقييم يشمل: قدرة المدرب على تحقيق أهداف الجلسات، وإلمامه بالموضوعات، وتحفيز التفاعل، ووضوح العرض ودقته، والتعاون مع المتدربين، وتنوّع الأنشطة؛ وتقييم البرنامج (المحتوى، والمواد، والمدة، وتحقيق الأهداف، والتنظيم، والتجهيزات)؛ بمقياس: ممتاز، جيد جدًا، جيد، مقبول، ضعيف؛ وأسئلة نعم/لا، ومقترحات إضافية.</p>']])}
+<details class="ref"><summary>المراجع (${p.refs.length})</summary><ol>${p.refs.map(r=>`<li>${r}</li>`).join('')}</ol></details>`};
+
+const sesH=g=>{const s=g.s,p=g.p,tot=sum(s.acts.map(a=>a.m)),sch=p.sched[g.di].find(x=>x[0]==='s'&&x[1]===g.si+1)[2];
+return `<span class="chip">${ic(s.i)}حقيبة ${p.code} · ${DN[g.di]} · ${SN[g.si]}</span><h2>${s.t}</h2><p class="lead">${s.k}</p>
+<div class="meta"><div><small>مدة الأنشطة</small><b>${tot} دقيقة</b></div><div><small>عدد الأنشطة</small><b>${s.acts.length}</b></div><div><small>في الجدول الزمني العام</small><b>${sch} دقيقة</b></div></div>
+${tot!==sch?`<p><span class="flag">${ic('hand')}تنبيه: مجموع مدد الأنشطة في الحقيبة (${tot} د) يختلف عن الجدول الزمني العام (${sch} د)؛ خطّط للوقت مسبقًا.</span></p>`:''}
+<h3>${ic('target')}الأهداف الأدائية</h3>${ul(s.goals)}
+<h3>${ic('clip')}خط سير الجلسة: اضغط على النشاط</h3>
+<div class="tline" role="tablist">${s.acts.map((a,k)=>`<button type="button" role="tab" data-act="${k}" aria-selected="${!k}" style="flex-grow:${a.m}"><span class="n">${NUM(a.n)}</span><span class="tt">${a.t}</span><span class="mm">${a.m} د</span></button>`).join('')}</div>
+<div class="tscale"><span>البداية</span><span>${tot} دقيقة</span></div>
+<div id="actp"></div>`};
+
+const actH=(a,k,n)=>`<div class="actp"><div class="acthd"><div><span class="chip">النشاط ${NUM(a.n)}</span><h3>${a.t}</h3></div></div>
+<div class="meta"><div><small>نوع النشاط</small><b>${a.ty}</b></div><div><small>آلية التنفيذ</small><b>${a.md}</b></div><div><small>المدة الزمنية</small><b>${a.m} دقيقة</b></div><div><small>المواد المرجعية</small><b>${a.sl}</b></div><div><small>أساليب التنفيذ</small><b>${a.hw}</b></div></div>
+<p class="goal">${ic('target')} الهدف من الأداء: ${a.g}</p>
+${/class="tmr"/.test(a.x||'')?'':tmr([[a.t,a.m]])}
+${a.x?`<div>${a.x}</div>`:''}
+${a.st?`<p class="sec">${ic('ladder')}خطوات التنفيذ</p><ol class="steps">${a.st.map(x=>`<li><span>${x}</span></li>`).join('')}</ol>`:''}
+${a.say?`<p class="sec">${ic('chat')}يقول الميسّر / يسأل</p><div class="sayb">${a.say.map(x=>`<span class="say">${x}</span>`).join('')}</div>`:''}
+${a.tip?note('إرشادات للميسّر',ul(a.tip)):''}
+${a.ad?`<div class="adapt"><b>${ic('gear')} تكييف النشاط</b><p>${a.ad}</p></div>`:''}
+<div class="actnav"><button class="btn" type="button" data-act="${k-1}" ${k?'':'disabled'}>→ النشاط السابق</button><button class="btn" type="button" data-act="${k+1}" ${k<n-1?'':'disabled'}>النشاط التالي ←</button></div></div>`;
+
+/* ---------- الأدوات التفاعلية ---------- */
+const L='أبجدهـ';const LT=i=>['أ','ب','ج','د','هـ'][i];
+let C1=null;
+const WI={
+mq1:b=>quiz(b,QP1,true),
+mq2:b=>quiz(b,QP2,false),
+rk6:b=>{let o=RK6.slice();const r=()=>{b.innerHTML=`<ol class="rank">${o.map((x,i)=>`<li><span>${x}</span><span class="mv"><button type="button" data-u="${i}" aria-label="أعلى">▲</button><button type="button" data-d="${i}" aria-label="أسفل">▼</button></span></li>`).join('')}</ol><div class="act2"><button type="button" class="pill" data-x="rev">اكشف ما تشير إليه قاعدة الأدلة</button></div><div class="out"></div>`};r();
+ b.onclick=e=>{const u=e.target.closest('[data-u]'),d=e.target.closest('[data-d]');if(u){const i=+u.dataset.u;if(i){[o[i-1],o[i]]=[o[i],o[i-1]];r()}}if(d){const i=+d.dataset.d;if(i<o.length-1){[o[i+1],o[i]]=[o[i],o[i+1]];r()}}if(e.target.closest('[data-x=rev]'))b.querySelector('.out').innerHTML=`<div class="fbk ok"><b>أقوى الإسهامات عادةً (مع التأكيد على عدم وجود إجابة واحدة معتمدة):</b><ol>${RK6E.map(x=>`<li><b>${x[0]}:</b> ${x[1]}</li>`).join('')}</ol></div>`}},
+rk8:b=>{let o=F8.map(x=>[x,0]);const LV=['تأثير القيادة؟','مباشر','غير مباشر','خارج السيطرة'];const r=()=>{b.innerHTML=`<ol class="rank">${o.map((x,i)=>`<li><span>${x[0]}</span><span class="mv"><button type="button" class="lv" data-l="${i}" data-v="${x[1]}">${LV[x[1]]}</button><button type="button" data-u="${i}" aria-label="أعلى">▲</button><button type="button" data-d="${i}" aria-label="أسفل">▼</button></span></li>`).join('')}</ol><p class="tiny">الأعلى = الأكثر تأثيرًا في الرفاه. اضغط زر «تأثير القيادة؟» للتبديل بين: مباشر، غير مباشر، خارج السيطرة.</p>`};r();
+ b.onclick=e=>{const u=e.target.closest('[data-u]'),d=e.target.closest('[data-d]'),l=e.target.closest('[data-l]');if(u){const i=+u.dataset.u;if(i){[o[i-1],o[i]]=[o[i],o[i-1]];r()}}if(d){const i=+d.dataset.d;if(i<o.length-1){[o[i+1],o[i]]=[o[i],o[i+1]];r()}}if(l){const i=+l.dataset.l;o[i][1]=o[i][1]%3+1;r()}}},
+cyc5:b=>{b.innerHTML=`<div class="cyc">${WB5.map((x,i)=>`<button type="button" data-c="${i}" aria-pressed="${!i}">${i+1}. ${x[0]}</button>`).join('')}<span class="back">↺ وتعود الدورة إلى رفاه المعلم</span></div><div class="cycout">${WB5[0][1]}</div>`;
+ b.onclick=e=>{const c=e.target.closest('[data-c]');if(!c)return;b.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===c));b.querySelector('.cycout').innerHTML=WB5[+c.dataset.c][1]}},
+dia9:b=>{const items=D8.slice();let slots=Array(9).fill(null),sel=null;const rows=[[0],[1,2],[3,4,5],[6,7],[8]];
+ const r=()=>{const used=new Set(slots.filter(x=>x!==null));b.innerHTML=`<div class="pool">${items.map((x,i)=>used.has(i)?'':`<button type="button" data-p="${i}" aria-pressed="${sel===i}">${esc(x)}</button>`).join('')||'<span class="tiny">وُضعت كل البطاقات. اضغط على خانة لإعادتها.</span>'}</div><div class="inrow"><input id="d9in" placeholder="أضف السلوك التاسع الذي اتفقت عليه المجموعة" maxlength="80"><button type="button" class="pill ghost" data-x="add">إضافة</button></div><div class="dia"><span class="ends">الأكثر أهمية ▲</span>${rows.map(rw=>`<div class="row">${rw.map(s=>`<button type="button" class="slot ${slots[s]!==null?'full':''}" data-s="${s}">${slots[s]!==null?esc(items[slots[s]]):''}</button>`).join('')}</div>`).join('')}<span class="ends">▼ الأقل أهمية</span></div><div class="act2"><button type="button" class="pill ghost" data-x="clr">مسح الماسة</button></div>`};r();
+ b.onclick=e=>{const p=e.target.closest('[data-p]'),s=e.target.closest('[data-s]'),x=e.target.closest('[data-x]');
+  if(p){sel=+p.dataset.p===sel?null:+p.dataset.p;r();return}
+  if(s){const k=+s.dataset.s;if(sel!==null){slots=slots.map(v=>v===sel?null:v);slots[k]=sel;sel=null}else if(slots[k]!==null)slots[k]=null;r();return}
+  if(x&&x.dataset.x==='add'){const v=b.querySelector('#d9in').value.trim();if(v&&items.length<9){items.push(v);r()}return}
+  if(x&&x.dataset.x==='clr'){slots=Array(9).fill(null);sel=null;r()}}},
+board:b=>{b.innerHTML=`<div class="inrow"><input placeholder="اكتب فكرة قصيرة…" maxlength="120"><button type="button" class="pill" data-x="add">أضف إلى اللوحة</button></div><div class="board"></div><p class="tiny">للعرض أثناء الجلسة فقط؛ لا تُحفظ الملاحظات. اضغط على ملاحظة لحذفها.</p>`;const inp=b.querySelector('input'),bd=b.querySelector('.board');
+ const add=()=>{const v=inp.value.trim();if(!v)return;const n=document.createElement('button');n.type='button';n.className='st';n.textContent=v;bd.append(n);inp.value='';inp.focus()};
+ b.onclick=e=>{if(e.target.closest('[data-x=add]'))add();const st=e.target.closest('.st');if(st)st.remove()};inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();add()}}},
+cont1:b=>cont(b,['لا يوجد إشراك للأسر مع المدرسة','مستويات مرتفعة من إشراك الأسر في المدرسة'],1),
+cont2:b=>cont(b,['لا يوجد إشراك للأسر في تعلّم الأبناء','مستويات مرتفعة من إشراك الأسر في تعلّم الأبناء'],2),
+plan:b=>{b.innerHTML=`<div class="scroll"><table class="plan"><thead><tr><th>الإجراء</th><th>المسؤول</th><th>الإطار الزمني</th><th>التواصل مع الأسر والدعم</th><th>أثره في عبء عمل الهيئة التعليمية</th></tr></thead><tbody>${'<tr>'+'<td contenteditable="true"></td>'.repeat(5)+'</tr>'}</tbody></table></div><div class="act2"><button type="button" class="pill ghost" data-x="row">إضافة صف</button></div>`;b.onclick=e=>{if(e.target.closest('[data-x=row]'))b.querySelector('tbody').insertAdjacentHTML('beforeend','<tr>'+'<td contenteditable="true"></td>'.repeat(5)+'</tr>')}},
+sort:b=>{const ans=Array(CS11.length).fill(null);let shown=false;const r=()=>{b.innerHTML=`<div class="sorti">${CS11.map((c,i)=>{const st=shown&&ans[i]!==null?(ans[i]===c[1]?'ok':'no'):'';return `<div class="it ${st}"><p>${i+1}. ${c[0]}</p><div class="bt"><button type="button" data-i="${i}" data-v="1" aria-pressed="${ans[i]===1}">جزء من نظام فعّال</button><button type="button" data-i="${i}" data-v="0" aria-pressed="${ans[i]===0}">ليس جزءًا من نظام فعّال</button></div>${shown?`<p class="why">${c[1]?'✓ جزء من نظام تقويم أداء فعّال.':'✗ ليس جزءًا: '+c[2]}</p>`:''}</div>`}).join('')}</div><div class="act2"><button type="button" class="pill" data-x="rev">${shown?'إخفاء الإجابات':'اكشف الإجابات'}</button>${shown?`<span class="score">التطابق: ${ans.filter((v,i)=>v===CS11[i][1]).length} من ${CS11.length}</span>`:''}</div>`};r();
+ b.onclick=e=>{const t=e.target.closest('[data-i]');if(t){ans[+t.dataset.i]=+t.dataset.v;r();return}if(e.target.closest('[data-x=rev]')){shown=!shown;r()}}},
+audit:b=>{const v=Array(4).fill(null),O=['قوي','نامٍ','يحتاج إلى تطوير'];const r=()=>{b.innerHTML=`<div class="dyn">${PR4.map((p,i)=>`<div class="q"><b>${p}</b><div class="seg3">${O.map((o,j)=>`<button type="button" data-i="${i}" data-j="${j}" aria-pressed="${v[i]===j}">${o}</button>`).join('')}</div></div>`).join('')}</div>${v.every(x=>x!==null)?`<div class="fbk"><b>نقطة انطلاق للنقاش الثنائي:</b> أقوى جوانب نظامك: ${PR4.filter((p,i)=>v[i]===0).join('، ')||'لم يُحدد بعد'}. وأولوية التطوير: ${PR4.filter((p,i)=>v[i]===2).join('، ')||'لا يوجد مبدأ «يحتاج إلى تطوير»'}. فكّر: كيف يعيش المعلمون العملية فعليًا، لا كما تبدو على الورق؟</div>`:''}`};r();
+ b.onclick=e=>{const t=e.target.closest('[data-j]');if(t){v[+t.dataset.i]=+t.dataset.j;r()}}},
+bal2:b=>{b.innerHTML=`<svg class="seesaw" viewBox="0 0 520 150" aria-hidden="true"><path class="sk" d="M240 140l20-46 20 46z"/><g id="beam2"><path class="sk" d="M40 92h440"/><rect x="40" y="48" width="130" height="40" rx="10" fill="var(--r2)" stroke="var(--r)" stroke-width="2.5"/><text x="105" y="74" text-anchor="middle" font-size="17">المهمة</text><rect x="350" y="48" width="130" height="40" rx="10" fill="var(--t2)" stroke="var(--t)" stroke-width="2.5"/><text x="415" y="74" text-anchor="middle" font-size="17">العلاقة</text></g></svg><div class="cont"><div class="ends"><span>أولوية للعلاقة</span><span>أولوية للمهمة</span></div><input type="range" min="0" max="100" value="50" aria-label="الموازنة بين المهمة والعلاقة"></div><div class="cycout"></div>`;
+ const inp=b.querySelector('input'),out=b.querySelector('.cycout'),bm=b.querySelector('#beam2');const u=()=>{const x=+inp.value;bm.style.transform=`rotate(${(50-x)/50*-10}deg)`;out.innerHTML=x>65?'<b>المهمة تطغى:</b> قد تصبح الحوارات مباشرة بصورة مفرطة أو يغلب عليها الطابع التقييمي، فيشعر المعلم بأنه موضع حكم ويحمي نفسه.':x<35?'<b>العلاقة تطغى:</b> قد تصبح الحوارات غامضة أو مفرطة في الإيجابية أو قائمة على التجنب، فتتضاءل فرص التحسين.':'<b>الموازنة:</b> الحوار المنفتح على التعلّم هو استجابة Robinson للمعضلة؛ يعالج المهمة ويحافظ على العلاقة في الوقت نفسه عبر الصدق والاحترام والالتزام.'};inp.oninput=u;u()},
+conf:b=>{b.innerHTML=`<div class="dyn">${P2.objs.map((o,i)=>`<div class="q"><b>${o}</b><input type="range" min="1" max="5" value="3" aria-label="${esc(o)}"><div><span>1 · غير واثق</span><span>5 · واثق جدًا</span></div></div>`).join('')}</div><p class="tiny">الأهداف التفصيلية للبرنامج؛ استخدمها أو استبدلها بأهداف التعلّم المعروضة في بداية اليوم.</p>`}
+};
+function quiz(b,Q,multi){let cur=0;const sel=Q.map(()=>new Set()),chk=Q.map(()=>false);
+ const r=()=>{const q=Q[cur];b.innerHTML=`<div class="qnav">${Q.map((x,i)=>`<button type="button" data-q="${i}" aria-current="${i===cur}" class="${chk[i]?'d':''}">${i+1}</button>`).join('')}</div><p class="s" style="font-family:Marhey,cursive;font-size:18px;margin:4px 0 10px">${cur+1}. ${q.q}</p><div class="opts">${q.o.map((o,j)=>{const c=chk[cur]?(q.a.includes(j)?'ok':sel[cur].has(j)?'no':''):'';return `<button type="button" data-o="${j}" aria-pressed="${sel[cur].has(j)}" class="${c}"><span class="L">${LT(j)}</span><span>${o}</span></button>`}).join('')}</div><div class="act2"><button type="button" class="pill" data-x="chk">تحقّق</button><button type="button" class="pill ghost" data-x="nx">${cur<Q.length-1?'السؤال التالي ←':'العودة إلى الأول'}</button><span class="tiny">${multi?'ضع علامة على جميع الإجابات التي تنطبق.':''}</span></div>${chk[cur]?`<div class="fbk ${[...sel[cur]].sort().join()===q.a.slice().sort().join()?'ok':'no'}"><b>الإجابة الصحيحة: ${q.a.map(LT).join('، ')}.</b> ${q.e}</div>`:''}`};r();
+ b.onclick=e=>{const o=e.target.closest('[data-o]'),qn=e.target.closest('[data-q]'),x=e.target.closest('[data-x]');
+  if(o){const j=+o.dataset.o,s=sel[cur];if(multi){s.has(j)?s.delete(j):s.add(j)}else{s.clear();s.add(j)}chk[cur]=false;r();return}
+  if(qn){cur=+qn.dataset.q;r();return}
+  if(x&&x.dataset.x==='chk'){chk[cur]=true;r();return}
+  if(x&&x.dataset.x==='nx'){cur=(cur+1)%Q.length;r()}}}
+function cont(b,ends,n){b.innerHTML=`<div class="cont"><div class="ends"><span>${ends[0]}</span><span>${ends[1]}</span></div><input type="range" min="0" max="100" value="${n===2&&C1!==null?C1:50}" aria-label="موقع مدرستك على خط الاستمرارية"><div class="track"></div></div><div class="cycout"></div>`;
+ const inp=b.querySelector('input'),out=b.querySelector('.cycout');const u=()=>{const v=+inp.value;if(n===1){C1=v;out.innerHTML=`موقعك: <b>${v}٪</b> باتجاه الإشراك المرتفع. اشرح لزملائك لماذا اخترت هذا الموقع.`}else{out.innerHTML=`موقعك الآن: <b>${v}٪</b>${C1!==null?` · كان موقعك في نشاط الإشراك مع المدرسة: <b>${C1}٪</b>${v!==C1?` (${v<C1?'تحرّكت نحو الطرف الأدنى':'تحرّكت نحو الطرف الأعلى'})`:''}`:''}. ما الذي جعلك تغيّر موقعك أو تبقى فيه؟`}};inp.oninput=u;u()}
+
+/* ---------- المؤقّت ---------- */
+let TA=null,TI=null;const TS=new WeakMap();
+const fmt=s=>`${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+const tInit=el=>{const seq=JSON.parse(el.dataset.seq),R=+el.dataset.rounds||1,roles=el.dataset.roles?JSON.parse(el.dataset.roles):null;const st={seq,R,roles,r:0,i:0,left:seq[0][1]*60,run:false};TS.set(el,st);tDraw(el)};
+const tDraw=el=>{const s=TS.get(el);if(!s)return;const seg=s.seq[s.i];el.querySelector('.clk').textContent=fmt(s.left);el.querySelector('.lab').textContent=(s.roles?s.roles[s.r]+' · ':s.R>1?`الجولة ${s.r+1} من ${s.R} · `:'')+seg[0];el.querySelector('[data-t=go]').textContent=s.run?'⏸':'▶';el.querySelector('.segs').innerHTML=s.seq.length>1||s.R>1?s.seq.map((x,k)=>`<span class="${k===s.i?'on':''}">${x[0]} · ${x[1]} د</span>`).join(''):'';el.querySelector('.tbar i').style.width=(100-s.left/(seg[1]*60)*100)+'%';el.classList.toggle('done',s.left===0)};
+const tNext=el=>{const s=TS.get(el);if(s.i<s.seq.length-1)s.i++;else if(s.r<s.R-1){s.r++;s.i=0}else{s.run=false;s.left=0;tDraw(el);return}s.left=s.seq[s.i][1]*60;tDraw(el)};
+const tick=()=>{if(!TA||!document.contains(TA)){clearInterval(TI);TI=null;TA=null;return}const s=TS.get(TA);if(!s.run)return;if(s.left>0)s.left--;if(s.left===0){const was=TA;tNext(was);if(!TS.get(was).run){clearInterval(TI);TI=null}}else tDraw(TA)};
+
+/* ---------- التنقل ---------- */
+{
+const main=document.getElementById('main'),toc=document.getElementById('toc'),btn=document.getElementById('tocBtn'),scrim=document.getElementById('scrim'),hdr=document.getElementById('hdr');
+let cur=0;
+const grp=[{n:'البداية',c:'c2',i:'house',f:g=>g.k===-1}].concat(PACKS.map((p,pi)=>({n:`الحقيبة ${p.code}: ${p.t}`,c:p.c,i:'book',f:g=>g.k===pi})));
+toc.innerHTML=grp.map(G=>`<div class="${G.c}"><h3>${ic(G.i)}${G.n}</h3><ol>${PG.filter(G.f).map(g=>`<li><a href="#${g.id}" data-go="${g.id}">${g.st?`<b>${g.t}</b><br><span class="tiny">${g.st}</span>`:g.t}</a></li>`).join('')}</ol></div>`).join('');
+const setToc=o=>{toc.classList.toggle('open',o);scrim.hidden=!o;btn.setAttribute('aria-expanded',o)};
+const showAct=k=>{const g=PG[cur];if(!g.s)return;const n=g.s.acts.length;k=Math.max(0,Math.min(n-1,k));document.querySelectorAll('.tline [data-act]').forEach((b,j)=>b.setAttribute('aria-selected',j===k));const box=document.getElementById('actp');box.innerHTML=actH(g.s.acts[k],k,n);initW(box)};
+const initW=root=>{root.querySelectorAll('[data-w]').forEach(w=>{const f=WI[w.dataset.w];if(f)f(w.querySelector('.wb'))});root.querySelectorAll('.tmr').forEach(tInit)};
+const show=(i,push)=>{
+ i=Math.max(0,Math.min(PG.length-1,i));cur=i;const g=PG[i],c=g.k<0?'c2':PACKS[g.k].c;
+ main.className=c;hdr.className=c;
+ main.innerHTML=`<article class="page">${g.k<0?homeH():g.ov?ovH(PACKS[g.k]):sesH(g)}</article>
+ <div class="pager"><button class="btn" type="button" id="prev" ${i?'':'disabled'}>→ السابق</button><span class="pgn">${i+1} / ${PG.length}</span><button class="btn" type="button" id="next" ${i<PG.length-1?'':'disabled'}>التالي ←</button></div>`;
+ document.getElementById('pgn').textContent=g.k<0?'':`الحقيبة ${PACKS[g.k].code}`;
+ document.getElementById('progBar').style.width=((i+1)/PG.length*100)+'%';
+ toc.querySelectorAll('a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.go===g.id));
+ document.title=(g.k<0?'':(g.st||g.t)+' · ')+'دليل الميسّر التفاعلي · قيادة المنظمة';
+ if(push&&location.hash!=='#'+g.id){try{history.replaceState(null,'','#'+g.id)}catch(e){location.hash=g.id}}
+ try{localStorage.setItem('qm-trainer-page',g.id)}catch(e){}
+ window.scrollTo({top:0});
+ initW(main);if(g.s)showAct(0);
+};
+const idx=id=>PG.findIndex(g=>g.id===id);
+document.addEventListener('click',e=>{
+ const go=e.target.closest('[data-go]');
+ if(go){e.preventDefault();const j=idx(go.dataset.go);if(j>-1){setToc(false);show(j,true)}return}
+ if(e.target.closest('#next')){show(cur+1,true);return}
+ if(e.target.closest('#prev')){show(cur-1,true);return}
+ const ac=e.target.closest('[data-act]');if(ac&&!ac.disabled){showAct(+ac.dataset.act);if(ac.closest('.actnav'))document.querySelector('.tline').scrollIntoView({behavior:'smooth',block:'start'});return}
+ const f=e.target.closest('.flip');if(f){f.setAttribute('aria-pressed',f.getAttribute('aria-pressed')!=='true');return}
+ const t=e.target.closest('[data-tab]');
+ if(t){const box=t.closest('.tabs'),n=+t.dataset.tab;box.querySelectorAll(':scope>.tl>button').forEach((x,k)=>x.setAttribute('aria-selected',k===n));box.querySelectorAll(':scope>.tp').forEach((x,k)=>x.hidden=k!==n);return}
+ const tb=e.target.closest('.tmr [data-t]');
+ if(tb){const el=tb.closest('.tmr'),s=TS.get(el);if(!s)return;const a=tb.dataset.t;
+  if(a==='go'){if(s.left===0&&!s.run)return;if(TA&&TA!==el&&TS.get(TA)){TS.get(TA).run=false;tDraw(TA)}s.run=!s.run;TA=el;if(s.run&&!TI)TI=setInterval(tick,1000)}
+  if(a==='skip'){tNext(el)}
+  if(a==='reset'){s.r=0;s.i=0;s.left=s.seq[0][1]*60;s.run=false}
+  tDraw(el);return}
+});
+btn.addEventListener('click',()=>setToc(!toc.classList.contains('open')));
+scrim.addEventListener('click',()=>setToc(false));
+document.addEventListener('keydown',e=>{
+ if(e.target.closest('input,textarea,[contenteditable]'))return;
+ if(e.key==='Escape')setToc(false);
+ if(e.key==='ArrowLeft')show(cur+1,true);
+ if(e.key==='ArrowRight')show(cur-1,true);
+});
+window.addEventListener('hashchange',()=>{const j=idx(location.hash.slice(1));if(j>-1&&j!==cur)show(j,false)});
+let start=idx(location.hash.slice(1));
+if(start<0){try{start=idx(localStorage.getItem('qm-trainer-page')||'')}catch(e){}}
+show(start<0?0:start,false);
+}
+}
+</script>
+</body></html>
